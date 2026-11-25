@@ -1,0 +1,19 @@
+{
+  "source_settings": {
+    "schema_version": 1,
+    "source_run": "syd_2025_fixed_lk_v1",
+    "source_manifest_sha256": "6ffec26dec9b9d17ef850d304a51fd0aa08c19e51b1dccfa507df63a45d82da1",
+    "source_pair_inventory_sha256": "89f156558e12eb3c6708e69c2c40e90be60fa7896264de935c0aa6e9d79beb65",
+    "weighting": "equal_valid_time",
+    "normalisation": "per_component_per_time_per_population_mean_and_std_ddof0",
+    "minimum_vectors": 2,
+    "constant_component_policy": "exclude_and_report",
+    "additional_support_filter": false,
+    "bootstrap_replicates": 1000,
+    "bootstrap_seed": 20261123,
+    "bootstrap_unit": "whole_storm; frame-weighted ratio in every replicate",
+    "z_bin_width": 0.004999999999999005,
+    "software_sha256": "40595f775ab8058ecd68c982893bcb1f6d843b567d1cecd35e3cc926cffe7234"
+  },
+  "render_software_sha256": "790db6b1a408d62139f0fb445e7cce16571065271a95df341f60c903b2bc8639"
+}

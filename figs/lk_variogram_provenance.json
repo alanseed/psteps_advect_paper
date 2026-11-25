@@ -1,0 +1,13 @@
+{
+  "analysis_directory": "/home/alanseed/data/alan/psteps_advect_data/runs/lk_variograms/spatial_structure_v1",
+  "sha256": {
+    "metadata.json": "d5bd9d0a84ca3ebd22f1c5d5de515fa2ef6c5e1213b49ad231517d669e09dc28",
+    "field_statistics.npz": "764da74f5c897033961e5433afc17772cd7e6b01c5748bc19a24e8dcd49e4c02",
+    "summary.json": "ae78a6269a2a3d8bb5b3553204d1584101026206d96d9cfeff52ff08da658156",
+    "sampling_check.json": "78e2a0cc4800eff81418f8d69da4d50a21ec3cdeef09cd3c61cc234876eacd65",
+    "geometry_samples.npz": "4dff3fd1312b3b4a7e0b1f59764399a68b307120e950180a265794320c934258",
+    "verification.json": "5c4a15b9a8d5a7e6998e4570291977b8788beb46c134424a76020cd3e02b8b5e"
+  },
+  "source_run": "syd_2025_fixed_lk_v1",
+  "render_software_sha256": "28b4926a6d566d2dc6ba66b532cc26e0f001520b18b5ab5da76f9569278fb774"
+}

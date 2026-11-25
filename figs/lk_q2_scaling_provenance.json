@@ -1,0 +1,14 @@
+{
+  "source_sha256": {
+    "summary.json": "ae78a6269a2a3d8bb5b3553204d1584101026206d96d9cfeff52ff08da658156",
+    "metadata.json": "d5bd9d0a84ca3ebd22f1c5d5de515fa2ef6c5e1213b49ad231517d669e09dc28",
+    "field_statistics.npz": "764da74f5c897033961e5433afc17772cd7e6b01c5748bc19a24e8dcd49e4c02"
+  },
+  "analysis_software_sha256": "cc95cbe50bb05f189955e0c903f80f5cefa3994e3adab350a74a145ae494876c",
+  "render_software_sha256": "4921e38fe08dc04acdc09d3ec3c164109aee86beb021257091287a98ba6ba32d",
+  "seed": 20261127,
+  "replicates": 1000,
+  "analysis_directory": "/home/alanseed/data/alan/psteps_advect_data/runs/lk_scaling/q2_scaling_v1",
+  "analysis_summary_sha256": "f47474f4f40272373374e31f314ea02fe55ed75406e489fc61829580a8a4d8d6",
+  "verification_sha256": "144d09423fd9973a11849cd75db7638bda8f3c38d7396b2ec1dfa63cbb26597a"
+}

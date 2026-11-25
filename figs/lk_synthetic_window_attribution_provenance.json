@@ -1,0 +1,25 @@
+{
+  "archive": "/home/alanseed/data/alan/psteps_advect_data/runs/synthetic_lk/window_attribution_v1",
+  "execution": {
+    "identity": "07bf09b43490d4bdad9c6ed08fc766a721028dd536478ecd4573cd907aa2407e",
+    "sources": {
+      "/home/alanseed/alan/pysteps_param_bom_cases/src/pysteps_param_bom_cases/synthetic_lk.py": "becdcbaf3a0bb99af88ea21538bd5aa05014e9dfe58a23e19d5a30dcaf39a0e0",
+      "/home/alanseed/data/alan/psteps_advect_data/runs/synthetic_lk/window_attribution_v1/stochastic_event_frozen.py": "a54c71e3c652f1d22fa92b48c2fe6b7995acbbc5759af6934f4c291a7a9cf716",
+      "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/stochastic_generator.py": "94c491e4fd90da0c733ce65b48227b6b73dc31a8fc6a23a44e211ad36b3f9343",
+      "/home/alanseed/miniconda3/envs/bom_cases/lib/python3.12/site-packages/pysteps/tracking/lucaskanade.py": "5d4c2d8e1b8a8d02b8019041139b859e8b095a1e8539850ee808a0425e859c4e",
+      "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/advection/_sparse_lk.py": "d53fea8a4bb2fd7bf4c59b35d686d12f9d7efb887344f05b9025fc0638045b2e"
+    },
+    "config_sha256": "f6451a4cc1e501fd991caa6ffbc7fe3bcad89909af37757f50c13004829c27c8"
+  },
+  "member_checksums": {
+    "member_01.sha256": "453a5e48560dddad952f8aac71973a7d923cb3256098f5e1e5829bd7281b7b2b",
+    "member_05.sha256": "af5238cbaa31daa4c947c89aa951bde0160d4634ff7e48c7c5eeb978957b3126",
+    "member_04.sha256": "b1ccc47442835b27ef838b349ac17316b7865d1fd1c33d8204bbb12f0e06efef",
+    "member_03.sha256": "798f9ed6a990eba999d3f4a39848a06520f2ba3ada05ab5da991cb8311734e11",
+    "member_02.sha256": "625bb7d2152a149cf7438598a3330496ffbe4879fb8afb4b75b70814b998f81d",
+    "member_00.sha256": "b083b82d6aaf5a1fb56aae84e2f71fb02c240a3e60a0218905a17c768e09bfa3"
+  },
+  "figure_script": "/home/alanseed/alan/pysteps_param_bom_cases/scripts/summarise_synthetic_lk_attribution.py",
+  "figure_script_sha256": "dd657703991593b525168dd598c626a270da20d1639f52c8616b1dff3e7696c4",
+  "numerical_cache_sha256": "282439393748684818f2b98a55a76dc062d4ac0198681bdf1bcd83b93eda09b7"
+}

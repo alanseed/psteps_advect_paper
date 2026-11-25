@@ -1,0 +1,26 @@
+{
+  "archive": "/home/alanseed/data/alan/psteps_advect_data/runs/lk_inverse/q2_chi30_v1",
+  "execution": {
+    "config_sha256": "41f479cc91f2fa1f2e2f77b6b686b3da7e55e9d30c1368a0af91b1c9c550e2ca",
+    "source_sha256": {
+      "/home/alanseed/alan/pysteps_param_bom_cases/src/pysteps_param_bom_cases/lk_inverse.py": "593b85888ed2d33a29f670c5c876984d260e828e84401b53e4370229b81a6f3b",
+      "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/advection/_sparse_lk.py": "d53fea8a4bb2fd7bf4c59b35d686d12f9d7efb887344f05b9025fc0638045b2e",
+      "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/stochastic_generator.py": "94c491e4fd90da0c733ce65b48227b6b73dc31a8fc6a23a44e211ad36b3f9343",
+      "/home/alanseed/miniconda3/envs/bom_cases/lib/python3.12/site-packages/pysteps/tracking/lucaskanade.py": "5d4c2d8e1b8a8d02b8019041139b859e8b095a1e8539850ee808a0425e859c4e",
+      "/home/alanseed/alan/pysteps_param_bom_cases/src/pysteps_param_bom_cases/synthetic_lk.py": "becdcbaf3a0bb99af88ea21538bd5aa05014e9dfe58a23e19d5a30dcaf39a0e0",
+      "/mnt/project/alan/psteps_advect_data/runs/lk_inverse/q2_chi30_v1/stochastic_event_frozen.py": "a54c71e3c652f1d22fa92b48c2fe6b7995acbbc5759af6934f4c291a7a9cf716",
+      "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/steps_params.py": "2790f35637cb1ffa37627f50ad7ac187a0d55f1c9cf7161aa8a25dbad5be151d",
+      "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/shared_utils.py": "4e7346cda389b99971246e4cf060adeec9c51cc9444704446a071ccc44a5288f"
+    },
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "pysteps": "1.21.5",
+      "pysteps-param": "2.0.post1.dev10+gb67c30833",
+      "opencv-python": "5.0.0"
+    }
+  },
+  "summary_sha256": "81ffaa2b2907f78c50c653a296be4cf877d8e28a80330d31a809ad1185793fb5",
+  "engineering_smoke": false,
+  "figure_function_sha256": "2aa6c445abb2d9db11af804a2e9d4e9a576b77f88f0810f3c9fcad3e9b752950"
+}

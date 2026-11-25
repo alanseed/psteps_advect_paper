@@ -49,3 +49,15 @@ projection requires an explicit, independently checked remapping method.
 Acquisition must not fill outages or replace missing pixels with zero. Rain-rate
 fields must not undergo the WRNZ timestep-depth conversion. Keep CC BY-NC 4.0
 data terms separate from code licensing; retain source attribution and licence.
+
+## Processing status at the 24 November repository migration
+
+The earlier audit and pending choices above describe initial study setup.
+Ingestion, the 107-storm catalogue, fixed-LK processing and field-parameter
+processing have since completed. See the cases
+[ingestion/storm acceptance](../../pysteps_param_bom_cases/docs/2025_ingestion_and_storms.md)
+and [LK/field-parameter acceptance](../../pysteps_param_bom_cases/docs/2025_lk_and_field_parameters.md)
+for the actual processing contracts, domain, missing-data policy and results.
+Scientific analysis now lives here; those operational products and completed
+external runs retain their original identities. See the
+[migration record](repository_migration.md).

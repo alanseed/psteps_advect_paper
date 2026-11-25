@@ -1,52 +1,92 @@
 # Hybrid rainfall advection experiments
 
-Reproducible experiments for a scientific paper evaluating hybrid global translation
-and Lucas–Kanade advection. The earlier classified-advection worktree is a source
-of methods and provenance; its full experiment history is not imported here.
+Reproducible experiments for a scientific paper evaluating rainfall apparent
+motion, stochastic latent transport and classification of egregious tracking
+errors. Apparent rainfall motion includes pattern evolution; it is not wind
+velocity. The original classified-advection worktree supplies methods and
+provenance rather than a history-wide merge.
 
-## Layout
+## Ownership and layout
 
-- `src/psteps_advect/` — paper-specific experiment and verification code (add when needed).
-- `scripts/` — paper experiment and figure-generation entry points (add when needed).
-- `configs/` — versioned data, domain and method settings.
-- `experiments/` — frozen experiment definitions, train/development/test splits,
-  random seeds and run specifications.
-- `docs/` — scientific protocol, data provenance and design decisions.
-- `tests/` — targeted correctness and scientific-contract checks.
-- `results/figures/`, `results/tables/` — selected paper outputs with run identifiers.
+The [Bureau cases repository](../pysteps_param_bom_cases/README.md) owns acquisition,
+remapping/ingestion, the storm catalogue, archive LK extraction and rainfall
+field-parameter processing. This repository consumes those versioned products
+and owns study selection, statistics, synthetic experiments, evaluation and paper
+outputs. Reusable runtime algorithms remain in pysteps_param and pySTEPS.
 
-Bulk data live outside Git at `~/data/alan/psteps_advect_data/`:
+- `src/psteps_advect/`: installable paper analysis and experiment package.
+- `scripts/`: analysis, experiment and figure entry points.
+- `configs/experiments/`: scientific settings and inherited configuration records.
+- `experiments/`: frozen specifications and migration inventories.
+- `docs/`: methods, findings, provenance and next-experiment designs.
+- `tests/`: numerical and scientific-contract checks.
+- `figs/`: selected greyscale PDF/PNG figures, captions and provenance sidecars.
 
-```text
-psteps_advect_data/
-├── metadata/nci_rainfields3/                 # source guide, README, licence
-├── raw/nci_rainfields3/71/YYYY/prcp-crate/   # original daily ZIPs
-├── rainfields/nci_rainfields3/71/YYYY/MM/DD/ # native NetCDF files
-├── manifests/nci_rainfields3/71/YYYY/        # catalogue, inventory, daily hashes/gaps
-├── processed/                              # future versioned grid/mask products
-└── runs/<experiment>/<run-id>/              # future arrays, diagnostics and logs
+Bulk inputs and run payloads stay outside Git under
+`~/data/alan/psteps_advect_data/`. Pre-migration archives retain their exact
+sources, manifests and adoption outcomes. New paper outputs default to
+`runs/paper/`, leaving original archives as read-only inputs. Missing rainfall
+is never converted to observed dry. Preserve data attribution/licence separately
+from code licensing.
+
+## Environment and use
+
+Initially share the existing `bom_cases` environment with editable installs of
+the native core and Bureau cases package. Install this package without changing
+resolved dependencies:
+
+```bash
+conda activate bom_cases
+python -m pip install --no-deps --no-build-isolation -e /home/alanseed/alan/psteps_advect_paper
+cd /home/alanseed/alan/psteps_advect_paper
+python -m pytest -q
+python scripts/analyse_lk_variograms.py --help
 ```
 
-Keep the raw archives immutable. Native NetCDFs can be regenerated from them.
-Processed products must record source hashes, grid transformations, units and masks.
-Run records should include the Git revision, environment, configuration hash and
-input manifest. Preserve unavailable data as missing, never as observed dry.
-Select event splits before tuning; keep independent evaluation separate from
-classifier training and development. Publish compact manifests and selected outputs
-with the paper; do not commit the rainfall archive.
+Run from this checkout for the relative script paths. The installed `psteps_advect`
+package also imports from other working directories. Current scientific library
+versions are captured in the external migration recovery archive; see the
+[migration record](docs/repository_migration.md). Declared runtime dependencies
+are in [pyproject.toml](pyproject.toml).
 
-## Bureau acquisition and processing
+New synthetic pilot configuration requires `--cases-config PATH` and
+`--generator-source PATH`; new legacy temporal calibration requires
+`--temporal-source PATH`. Existing configuration JSON files are retained as
+historical records, not edited to claim a new run. Paper source identity and
+cases source identity are recorded for newly published configuration/execution
+metadata. Source renaming does not authorise resuming old runs.
 
-The [pysteps_param_bom_cases repository](https://github.com/alanseed/pysteps_param_bom_cases)
-owns NCI acquisition, Bureau source decoding, domain processing and future archive
-runners. Follow its README to run the downloader with `--year 2025`; it defaults
-to the external data directory above. The downloader and its tests live there.
-The study owner accepted 2025 coverage. Retain the native Albers projection,
-with a likely 1 km analysis grid pending aggregation validation.
+## Scientific work
 
-This repository owns study event selection, frozen method configurations,
-independent verification and paper outputs. Record the Bureau cases revision and
-input manifest in each experiment. Reusable algorithms belong in their runtime
-packages rather than being duplicated between cases and paper repositories.
+Start with the [paper synthesis and evidence plan](docs/paper_synthesis_and_evidence_plan.md)
+for the current paper outline, completed evidence, outstanding questions and
+prioritised experiments. Historical plans below retain their original scope;
+the synthesis explains which directions are complete, superseded or optional.
 
-See [data provenance and study decisions](docs/data.md).
+- [Storm-based characterisation strategy](docs/storm_characterisation_strategy.md).
+- [Marginal diagnostics](docs/lk_marginal_diagnostics.md),
+  [spatial structure](docs/lk_spatial_structure.md),
+  [q=2 scaling](docs/lk_q2_scaling.md) and [q sweep](docs/lk_q_sweep.md).
+- [Generator validation](docs/motion_generator_250_validation.md) and
+  [sampling/tracking attribution](docs/lk_sampling_attribution.md).
+- [Staged latent generator](docs/staged_latent_advection_generator.md) and
+  [affine inverse findings](docs/affine_inverse_calibration.md).
+- **Next:** [calibrate the forward spatial response of LK](docs/small_scale_motion_power_proposal.md).
+  [Step 1 engineering findings](docs/lk_response_engineering.md) are complete;
+  Gaussian8/unit gain is now the working response candidate; the prospective
+  scientific matrix has not started.
+  [Stage A filter-distortion findings](docs/filter_distortion_stage_a.md) are
+  complete under the [joint response-and-residual plan](docs/lk_joint_response_residual_plan.md).
+  [Stage B response and residual findings](docs/lk_joint_response_stage_b.md)
+  now separate effective smoothing, ordinary residuals and rare large errors.
+  [Stage C findings](docs/lk_stage_c_findings.md) provide known-response controls,
+  a conditional stochastic-field prototype and prior/residual sensitivity tests.
+  Field evolution is deferred until review of these results.
+  The [concrete experiment plan](docs/lk_response_experiment_plan.md) specifies
+  multi-environment calibration/validation and the later conditional motion
+  perturbation application for nowcast ensembles.
+
+The [migration plan](docs/experiment_repository_migration_plan.md) and
+[migration record](docs/repository_migration.md) document the move from cases.
+See [data provenance](docs/data.md) for the initial source decisions; the cases
+acceptance documents provide the subsequent completed ingestion and processing.

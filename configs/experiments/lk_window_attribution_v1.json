@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "members": 6,
+  "seed": 20261123,
+  "generator_source": "/home/alanseed/alan/psteps_param_wrnz_cases-classified-advection/src/pysteps_param_wrnz_cases/workflows/stochastic_event.py",
+  "generator_sha256": "a54c71e3c652f1d22fa92b48c2fe6b7995acbbc5759af6934f4c291a7a9cf716",
+  "selection_sha256": "256731af6c53082ed4034bfff1b2e823668af2950f3b43eba13b1a48665c1d03",
+  "model": {
+    "kind": "stochastic_event",
+    "name": "stochastic_event_v1",
+    "domain": "syd_1km",
+    "output_product": "synthetic_qpe",
+    "description": "Synthetic rain event with a static latent apparent-motion field",
+    "generator": {
+      "schema_version": 1,
+      "timestep": 300,
+      "output_timesteps": 2,
+      "parent_domain": {
+        "n_rows": 1000,
+        "n_cols": 1000,
+        "crop": "center"
+      },
+      "rainfield": {
+        "transform": "dbr",
+        "rain_threshold": 1.0,
+        "cascade_name": "standard",
+        "stochastic_generator": "inverse_calibrated_v2",
+        "ar_order": 2,
+        "alpha": 2.72,
+        "ht": 0.81,
+        "lzero": 256,
+        "tzero": 420,
+        "synthetic_corl_zero_bounds_minutes": {
+          "minimum": 60,
+          "maximum": 1500,
+          "basis": "The maximum is the rounded, 1000-km scale equivalent of the equal-storm p90 event-median corl_zero from 241 psteps_param storms."
+        },
+        "burn_in_timesteps": 24
+      },
+      "advection": {
+        "marginal_distribution": "normal",
+        "spatial_spectrum": "single_power_law",
+        "shared_component_exponent": true,
+        "component_dependence": "independent",
+        "isotropy": "isotropic",
+        "high_frequency_policy": "extrapolate_to_grid_nyquist",
+        "temporal_evolution": "fixed"
+      }
+    }
+  },
+  "domain": {
+    "kind": "domain",
+    "name": "syd_1km",
+    "n_rows": 250,
+    "n_cols": 250,
+    "p_size": 1000.0,
+    "start_x": -124500.0,
+    "start_y": -124500.0,
+    "projection": {
+      "epsg": "PROJCRS[\"undefined\",BASEGEOGCRS[\"undefined\",DATUM[\"undefined\",ELLIPSOID[\"undefined\",6378137,298.257222096042,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8901]]],CONVERSION[\"unknown\",METHOD[\"Albers Equal Area\",ID[\"EPSG\",9822]],PARAMETER[\"Latitude of false origin\",-33.7008,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8821]],PARAMETER[\"Longitude of false origin\",151.2094,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8822]],PARAMETER[\"Latitude of 1st standard parallel\",-32.2,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8823]],PARAMETER[\"Latitude of 2nd standard parallel\",-35.2,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8824]],PARAMETER[\"Easting at false origin\",0,LENGTHUNIT[\"Metre\",1],ID[\"EPSG\",8826]],PARAMETER[\"Northing at false origin\",0,LENGTHUNIT[\"Metre\",1],ID[\"EPSG\",8827]]],CS[Cartesian,2],AXIS[\"(E)\",east,ORDER[1],LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]],AXIS[\"(N)\",north,ORDER[2],LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]]",
+      "name": "albers_conical_equal_area",
+      "standard_parallel": [
+        -32.2,
+        -35.2
+      ],
+      "longitude_of_central_meridian": 151.2094,
+      "latitude_of_projection_origin": -33.7008,
+      "false_easting": 0.0,
+      "false_northing": 0.0,
+      "semi_major_axis": 6378137.0,
+      "semi_minor_axis": 6356752.31414
+    }
+  },
+  "cascade": {
+    "name": "standard",
+    "n_cascade_levels": 7,
+    "scale_break_km": 15
+  },
+  "rain_parameters": {
+    "run_id": "syd_2025_fields_v1",
+    "storm_id": "6b02748b146d6af5e47fae33",
+    "valid_time": "2025-04-29 18:25:00",
+    "source": {
+      "filename": "syd_1km_qpe_2025-04-29T18:25:00.nc",
+      "metadata": {
+        "domain": "syd_1km",
+        "product": "qpe",
+        "valid_time": "2025-04-29 18:25:00",
+        "base_time": null,
+        "ensemble": null,
+        "units": "mm/h",
+        "threshold_mmph": 1.0,
+        "valid_fraction": 1.0,
+        "wetted_area_ratio": 0.126048,
+        "source": {
+          "path": "/mnt/project/alan/psteps_advect_data/rainfields/nci_rainfields3/71/2025/04/29/71_20250429_182500.prcp-crate.nc",
+          "sha256": "715fea7d169d610395c67994c7655a03f6589b3a4acfae8440037ba9a1e3e3c1",
+          "source_valid_time": "2025-04-29T18:25:00+00:00",
+          "offset_seconds": 0.0
+        },
+        "ingestion_signature": "4fcdc9d35c5465a4a0f2182306c8ead611170119c5c6643d8201cb5b5e669969",
+        "storage_policy": {
+          "kind": "rainfield_storage_policy",
+          "name": "negligible_rain_v1",
+          "version": 1,
+          "default": true,
+          "rain_threshold_mmph": 0.1,
+          "minimum_fraction": 0.01,
+          "comparison": "greater_than",
+          "denominator": "entire_domain",
+          "classification_stage": "after_regridding_before_encoding",
+          "wet_pixel_count": 13507,
+          "domain_pixel_count": 62500,
+          "wet_fraction": 0.216112,
+          "valid_fraction": 1.0,
+          "classification": "retained"
+        }
+      },
+      "status": "data",
+      "updated_at": "2026-11-22 04:09:43.244000",
+      "payload_id": "6b026b077fa94c2c9434a927"
+    },
+    "status": "data",
+    "valid_fraction": 1.0,
+    "rain_fraction": 0.128928,
+    "rain_fraction_valid": 0.128928,
+    "ordinary_mean_db": 5.050437778711411,
+    "ordinary_stdev_db": 3.5369077930859034,
+    "latent_mean_db": 3.429629388150677,
+    "latent_stdev_db": 4.651462769259524,
+    "mean_rain_mm_h": 0.6594032000000001,
+    "stdev_rain_mm_h": 2.7498775645162388,
+    "max_rain_mm_h": 91.80000000000001,
+    "wet_mean_rain_mm_h": 4.784648796227351,
+    "wet_quantiles_mm_h": [
+      3.0,
+      9.700000000000001,
+      32.08600000000006
+    ],
+    "nonzero_fit": {
+      "family": "normal",
+      "method": "lower_truncated_maximum_likelihood",
+      "lower_limit_dbr": 1.25,
+      "sample_count": 6820,
+      "status": "available"
+    },
+    "transform": {
+      "transform": "dB",
+      "threshold": 0.0,
+      "zerovalue": -0.1
+    },
+    "scale_break_km": 15.0,
+    "beta_1": -1.7929147599394617,
+    "beta_2": -3.114863425716741,
+    "metadata": {
+      "parameter_role": "estimation",
+      "domain": "syd_1km",
+      "product": "qpe",
+      "valid_time": "2025-04-29 18:25:00"
+    }
+  },
+  "motion": {
+    "mean_velocity_m_s": [
+      4.219145419209336,
+      3.416157982124929
+    ],
+    "stdev_velocity_m_s": [
+      2.1478831533455245,
+      2.0503448319911017
+    ]
+  },
+  "motion_spectral_exponent": 2.562662,
+  "motion_exponent_basis": "Exploratory observed accepted shared 30-100km zeta2+2; prescribed single spectral power law at all resolved frequencies, no imposed30km break.",
+  "tracking_parameters": {
+    "lk_kwargs": {
+      "winsize": [
+        31,
+        31
+      ],
+      "nr_levels": 3,
+      "min_eig_thr": 3e-05
+    },
+    "fd_method": "shitomasi",
+    "fd_kwargs": {
+      "max_corners": 1000,
+      "quality_level": 0.025,
+      "min_distance": 5
+    },
+    "interp_method": "idwinterp2d",
+    "interp_kwargs": {
+      "k": 8,
+      "power": 1.25
+    },
+    "nr_std_outlier": 3.5,
+    "k_outlier": 20,
+    "decl_scale": 8,
+    "size_opening": 3
+  },
+  "tracking_settings": [
+    {
+      "window": 15,
+      "max_level": 2
+    },
+    {
+      "window": 31,
+      "max_level": 2
+    },
+    {
+      "window": 61,
+      "max_level": 2
+    },
+    {
+      "window": 31,
+      "max_level": 3
+    }
+  ],
+  "conditions": [
+    "transport_only",
+    "evolving"
+  ],
+  "design": "Six independent one-pair members after24step AR burn-in; same initial parent rain and motion across conditions; same images across tracking settings. Common-successful-track and each-setting populations; common accepted subset retained as sensitivity.",
+  "no_database_writes": true
+}

@@ -432,3 +432,11 @@ FodyWeavers.xsd
 /results/**
 !/results/**/
 !/results/**/.gitkeep
+
+# Python scientific package build/cache files.
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "psteps-advect-paper"
+version = "0.1.0"
+description = "Reproducible rainfall apparent-motion experiments and paper analyses"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "pysteps-param-bom-cases", "pysteps-param", "pysteps", "numpy", "scipy",
+  "pymongo>=4", "matplotlib", "opencv-python", "scikit-learn",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,12 @@
+{
+  "analysis_directory": "/home/alanseed/data/alan/psteps_advect_data/runs/lk_q_sweep/q_sweep_v1",
+  "sha256": {
+    "metadata.json": "5610fbf7ec876756512d3b071a235d5ba56b53802889fc0abc47fd8642417e5b",
+    "storm_moments.npz": "ba0c60013cd12ec924b5757f09a5f66f74b4ee29b5da27d84e21cc2036e77882",
+    "summary.json": "2e5bfcaa7cb1504f349d0775a9d63df690f68cfa2f95ce34ec4132faa55e7923",
+    "bootstrap_exponents.npz": "0965680ebb6aa3802bb004fe41b71c2e4b67181470507a8151debc9a5812d6c5",
+    "verification.json": "4bae13b312bdf14f4336ed08fed845c640f834f2e2dcd11b786f5e3a7f705450",
+    "dependencies.json": "40322febc10d8ea49577984521da431d69190e95da5b35dcd0ca651cf21e357b"
+  },
+  "render_software_sha256": "a070d943b9dd95372f9ed91e86e7a3ea66d8a290415b580409a978c3c997f685"
+}

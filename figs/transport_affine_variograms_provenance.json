@@ -1,0 +1,7 @@
+{
+  "archive": "/home/alanseed/data/alan/psteps_advect_data/runs/lk_inverse/transport_affine_v1",
+  "config_sha256": "bfce545970099bcea16c4d937da214c0c693864596b60de18b39e1b2bbe255e3",
+  "summary_sha256": "1f418fe5f2e135c3cf2eaca3b44b9d9c730a46822bdcb7b2afa99426feac5f31",
+  "analysis_sha256": "66b226d0aa403b20eadd1db8f4f97e0aafa324ac773d10e69f7a77bfdb3d5108",
+  "payload_inventory_sha256": "d8112a8e1ead8201c18410ec92ed23311f34c9903625d6941412760c2ba580c8"
+}
