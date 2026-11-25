@@ -1,0 +1,37 @@
+{
+  "storm_id": "6b02748b146d6af5e47fae42",
+  "source_run": "syd_2025_characterisation_v1",
+  "source_archive": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/event_characterisation/syd_2025_characterisation_v1",
+  "time_slots": 810,
+  "credible_global": 809,
+  "source_outcomes": {
+    "unavailable": 1,
+    "vectors": 809
+  },
+  "first_utc": "2025-06-30T03:55:00+00:00",
+  "last_utc": "2025-07-02T23:20:00+00:00",
+  "global_ranges": {
+    "u": [
+      -11.323191324869791,
+      12.065051396687826
+    ],
+    "v": [
+      -1.7292121052742004,
+      27.978108723958332
+    ]
+  },
+  "source_sha256": {
+    "per_time.jsonl": "38f756ee451b66a610959227ab8779154914597b61bb1ab683949f251b797a11",
+    "experiment.json": "bb7cbc10fc397a1194a1f0191c5c1ed0d3d7ff5331b699921525a27361c67d37",
+    "summary.json": "87f182646117d181e03c4636888454bc265874f3c14854b47b35f712033882ac"
+  },
+  "plotting_source_sha256": "3093ae67b86df18f953b6d26860dbcddab1f70262f80a2aa78dd6cd3f9e0eb27",
+  "timeseries_csv_sha256": "c2ef2ae6f6f404a33bc0f5661fb02a9a388d83cb12d5d400940f112d5197a25b",
+  "outputs": {
+    "e1_july_motion_timeseries.pdf": "f35b3ad741feeb7a672874a8fc9f474cd02df231f01b1a6bfabdd20f43876303",
+    "e1_july_motion_timeseries.png": "6ddfb4c7bc7a6b63312d8be5b15e71e7e9f006206072b5ac31cce9faea0c4f6c",
+    "e1_july_motion_timeseries_caption.txt": "462026ec8765b2a6aaa41585526bd9db755e4c0bce9aaa38994d6de902b3b247"
+  },
+  "database_writes": false,
+  "verification": "source hashes, counts, missingness and UTC endpoints passed"
+}

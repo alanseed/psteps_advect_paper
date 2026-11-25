@@ -44,7 +44,7 @@ fields and geometries and must not be pooled as independent confirmations.
 | --- | --- | --- |
 | Observed LK marginal distributions | All 107 storms; standardized density, PIT and Q–Q diagnostics for accepted and pre-filter tracks | Synthesis of between-frame/event variation, component dependence and physical amplitudes; Gaussian bulk approximation is not exact normality or latent Gaussianity |
 | Observed spatial structure | Physical/standardized variograms, directional sensitivity, descriptive Matérn fits, held-out-storm curve comparison, q=2 scaling and q sweep | Environment/temporal stratification and bounded interpretation through the observation model; no direct latent-beta inference from the pooled curve |
-| Statistical climatology and global U/V | Frozen year/storm population, complete sparse LK and rainfall-field parameters | Consolidated event descriptors, distributions and persistence; a separately defined global-translation product and comparison with LK means |
+| Statistical climatology and global U/V | E1 now publishes all per-time/event descriptors, global translation, descriptive persistence, monthly summaries and candidate strata | Interpret as a one-year storm-conditioned characterisation; calibrated scale-dependent rainfall-evolution estimates remain separate |
 | LK smoothing | Window attribution pilot, direct-domain controls, sampling attribution, response engineering, Stages A and B | Fresh multi-environment extraction, independent transfer tests and sensitivity to motion amplitude, mean motion and evolution |
 | Egregious-error mitigation | Existing classified replacement plus OK and independent legacy classifier validation; rare accepted errors remain visible in new studies | Transfer to the current domain/truth conventions; robust conditioning and common global-error treatment; false alarms and coherent failures |
 | Rainfall evolution and LK error | Legacy persistence sweep, paired synthetic pilot/sampling controls, completed evolving inverse study | Controlled response/residual decomposition over Sydney-relevant evolution levels; no conclusion that evolution only adds variance |
@@ -79,8 +79,10 @@ claim of latent multifractality or infer latent beta by adding two to the
 observed exponent.
 
 These analyses substantially complete the initial descriptive questions.
-What is missing is a coherent storm/environment summary and the distinction
-between local LK mean motion and independently estimated global translation.
+The subsequent [E1 publication](event_characterisation_findings.md) supplies
+the coherent storm/environment summaries and distinguishes local LK mean
+motion from separately estimated global translation. The estimates share input
+imagery, so statistical independence is not asserted.
 This is a one-year, one-radar, storm-conditioned statistical characterisation;
 “climatology” must carry those limits, not imply a long-term regional climate.
 
@@ -244,6 +246,21 @@ claiming experiments represent its observed frequency of environments.
 summaries and a frozen development/test storm split. This finishes the
 outstanding empirical component rather than initiating a new LK tuning sweep.
 
+**Support decision, 25 November 2026:** use the
+[LK box-occupancy support plan](lk_feature_support_plan.md). Retain occupied-box
+fractions at 5, 10, 25 and 50 km, fixed to the domain origin, counting complete
+boxes only. The 10-km fraction is the primary support metric alongside feature
+count. This supersedes the unexecuted dimension/thinning proposal; no fitted
+dimension or minimum-count study is required for E1 support characterisation.
+The [support calculation is complete](lk_feature_support_findings.md) for all
+107 storms. Subsequently, the [E1 motion/global characterisation](event_characterisation_findings.md)
+published all 23,134 per-time descriptors and 107 event summaries, including
+global translation, rainfall links, descriptive persistence and candidate
+environment strata. The [database contract](event_characterisation_database.md)
+defines query/status conventions. Cadence-scaled rainfall-evolution calibration
+remains follow-up; descriptor persistence/global correlation must not be relabelled
+as latent/error persistence or a Sydney chi30 estimate.
+
 ### E2. Validate response and residuals across environments
 
 **Purpose:** determine whether Gaussian8 is adequate beyond the pilot. Use
@@ -268,6 +285,14 @@ explicitly before generalising beyond the fixed pilot mean/periodic geometry.
 **Gate:** either demonstrate adequate transfer with bounded uncertainty or
 declare the response/residual dependence on environment. Do not adopt a universal
 kernel from a close single-environment fit.
+
+The [severe-weather challenge shortlist](sydney_2025_severe_weather_candidates.md)
+now includes 12 December slow-moving thunderstorms and the 1–3 July coastal-low
+episode, alongside 10 February, 29 April and 10–11 September. These purposive
+cases target possible local/background-motion differences and rotation. The
+mechanisms remain hypotheses for radar review; this panel complements the E1
+WAR/texture selection and is not an independent frequency sample or a change
+to frozen synthetic trial settings.
 
 ### E3. Identify a defensible latent-prior strategy
 
@@ -391,7 +416,10 @@ improvement. Do not guarantee skill as a condition for retaining valid results.
 
 ## Order, dependencies and stopping rules
 
-1. Finish E1 and freeze a common empirical descriptor/selection contract.
+1. **E1 metadata completed, 25 November 2026:** review its published descriptors
+   and candidate source environments before freezing the next trial selection.
+   Calibrate a Sydney rainfall-evolution diagnostic before claiming observed
+   cadence-scaled evolution terciles; this is not supplied by global correlation.
 2. Specify one shared advection-only extraction bank for E2 and E4, with
    untouched environmental/member validation. Run E3's cheaper known-model
    identifiability controls alongside design work for that bank.

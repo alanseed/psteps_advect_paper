@@ -1,0 +1,15 @@
+{
+  "archive": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/event_characterisation/syd_2025_characterisation_v1",
+  "source_summary_sha256": "87f182646117d181e03c4636888454bc265874f3c14854b47b35f712033882ac",
+  "outputs": {
+    "e1_local_global_motion.pdf": "dbce9950b9bb317c80fee2a8d66e287f061c0a87880e539e315e670e1a772606",
+    "e1_local_global_motion.png": "227718a10491b252c8ee97421b455dbdf7769fa06b8858818d1f0032d8ce0aed",
+    "e1_local_global_motion_caption.txt": "fed8f0fd76c35e99e8af7d5847631d3f0b1efea643bbf2cd8e8d8f538c7744e1",
+    "e1_motion_variability.pdf": "d77c0aa86bbb5ce96d70052123b9a414413cc605dacfcf71b00c4c25cf4ec082",
+    "e1_motion_variability.png": "604c8d4db10e02b19c81edeb8b5b5270cbfe6ec7494dc41b1acdff2e40deb38d",
+    "e1_motion_variability_caption.txt": "84dae83c2470684815614bf5a2ef417174fa52b037e03d3e82113e81e5a2b6bc",
+    "e1_motion_persistence.pdf": "7d1bdebfdc20330b920bb1846fcb706de0f5169918029dbe3a15a31960ad6962",
+    "e1_motion_persistence.png": "3ead3074582003dcab5a76a5e0ef00f7b7b59b916e33dcd263b4878e1386a96f",
+    "e1_motion_persistence_caption.txt": "72a7d01d956cc934e65a64db3e0fa2496177e0347affd75606557c848e125607"
+  }
+}

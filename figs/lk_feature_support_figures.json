@@ -1,0 +1,13 @@
+{
+  "archive": "/mnt/project/alan/psteps_advect_data/runs/paper/feature_support/syd_2025_support_v1",
+  "summary_sha256": "cc4c9421220417e4541b1906f3b234c59dda206c7ff0768509fa29b52c33faef",
+  "render_source_sha256": "cf0fd5e6070f7856db93b627e4e9cb6f258c1325f7f65f0a0d96ae5c8770bd7b",
+  "outputs": {
+    "lk_feature_support_occupancy.pdf": "37b8e7bea483340d2f2f87ce6bba8b40597f2ed5ef74cf5150d8eecb66996bb7",
+    "lk_feature_support_occupancy.png": "e963b91f313fa7aaec7e335f0c6e01d6bc41297d95962c2d8a82bbd454dda091",
+    "lk_feature_support_occupancy_caption.txt": "1fc9ed9364c6c9332690f79a287d04abcfd85b9d86b15d54a573f2c5b9442f9d",
+    "lk_feature_support_examples.pdf": "89535428882b79f3637a31cc63b863664affc306bfe229c18526b79d4afb6315",
+    "lk_feature_support_examples.png": "d29af40689fe2f9840f710ab9cb3590309a200f2df3f3c10b25aa89fb662602a",
+    "lk_feature_support_examples_caption.txt": "0eec0041a8845653ac5a1b7334a4b4fb035d973bc312324bb8384c0a3c7c51a3"
+  }
+}

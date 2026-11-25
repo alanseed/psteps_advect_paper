@@ -64,6 +64,13 @@ prioritised experiments. Historical plans below retain their original scope;
 the synthesis explains which directions are complete, superseded or optional.
 
 - [Storm-based characterisation strategy](docs/storm_characterisation_strategy.md).
+- [E1 event/global-motion findings](docs/event_characterisation_findings.md) and
+  [research database contract](docs/event_characterisation_database.md): completed
+  per-time metadata, event summaries, descriptor strata and observed persistence.
+- [LK feature support plan](docs/lk_feature_support_plan.md): fixed-origin
+  occupancy at 5, 10, 25 and 50 km, with the 10-km fraction primary for E1.
+  The [full-population support findings](docs/lk_feature_support_findings.md)
+  include per-time/event records and publication figures.
 - [Marginal diagnostics](docs/lk_marginal_diagnostics.md),
   [spatial structure](docs/lk_spatial_structure.md),
   [q=2 scaling](docs/lk_q2_scaling.md) and [q sweep](docs/lk_q_sweep.md).
