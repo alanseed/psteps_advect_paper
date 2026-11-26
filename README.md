@@ -79,6 +79,23 @@ the synthesis explains which directions are complete, superseded or optional.
 - [Staged latent generator](docs/staged_latent_advection_generator.md) and
   [affine inverse findings](docs/affine_inverse_calibration.md).
 - **Next:** [calibrate the forward spatial response of LK](docs/small_scale_motion_power_proposal.md).
+  The [E2 transfer protocol](docs/e2_gaussian_response_protocol.md) now proposes
+  fresh advection-only Gaussian8 validation across E1 rainfall environments,
+  generating rainfall and motion directly on the 250-km target, with separate
+  residual accounting and boundary verification. Its outcome is bounded
+  Gaussian8 transfer or dependence on rainfall environment, latent beta or
+  fluctuation amplitude. The [advection-magnitude discussion](docs/lk_advection_magnitude_followup.md)
+  is banked for a separate error-prediction study.
+  The [E2 implementation and pilot](docs/e2_implementation_and_pilot.md) preserve
+  the original pilots and centring diagnostic. Centring is now standard rainfall
+  preprocessing, followed by native NaN-inflow transport and backward LK with
+  direct map truth. The accepted centred pilot has 63/72 common-support pairs.
+  The [main experiment](docs/e2_main_findings.md) contains all 1,152 pairs, audited
+  with a 10-km endpoint buffer and maximum Gaussian12 comparator. Development
+  calibration was frozen before transfer generation.
+  The [Matérn/OK beta distribution](docs/matern_ok_beta_distribution.md) checks
+  the prescribed motion-beta range against the corrected native dense fields,
+  with component, storm-weighting and spectral-band sensitivity.
   [Step 1 engineering findings](docs/lk_response_engineering.md) are complete;
   Gaussian8/unit gain is now the working response candidate; the prospective
   scientific matrix has not started.

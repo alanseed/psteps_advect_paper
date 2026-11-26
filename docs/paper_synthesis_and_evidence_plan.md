@@ -263,10 +263,41 @@ as latent/error persistence or a Sydney chi30 estimate.
 
 ### E2. Validate response and residuals across environments
 
+The [detailed E2 protocol](e2_gaussian_response_protocol.md), proposed
+26 November 2026 after E1 and native archive completion, specifies source
+selection, a development-only pilot, paired-vector comparisons, signed error
+budgets, boundary verification and prospective adequacy
+criteria. Both rainfall and latent motion are generated directly on the 250-km
+target domain; larger-domain generation is deferred.
+The [implementation and 72-pair development pilot](e2_implementation_and_pilot.md)
+have now resolved and frozen the source inventory. A backward revision retracks
+all 72 existing image pairs from the transported image to the original image,
+recalculating features and outlier decisions. It uses the saved destination-to-
+source displacement directly as truth, requiring no forward-map inversion.
+The latest replay enforces a pragmatic 10-km distance at both tracked endpoints
+from image edges and NaNs, replacing the infeasible pyramid exclusion, and caps
+Gaussian widths at 12 km. Numerical checks pass; 66/72 pairs support Gaussian8-only
+summaries and 54/72 support every filter on common locations. Complete Gaussian
+support makes the 10-km buffer redundant on those scoring populations. At that revision the main
+matrix remained pending support review because environment 2 had only 2/4
+common-support members in each beta/amplitude condition. The completed centred
+main run below supersedes that gate. These are development
+pilot findings, not evidence for or against Gaussian8 environmental transfer.
+
+The [Matérn/OK beta distribution](matern_ok_beta_distribution.md) now describes
+the corrected native dense fields across all 107 storms, using the standard
+rainfall radial-power estimator separately for U and V, with a labelled
+high-frequency exclusion. The report supersedes the initial custom Hann
+calculation and makes the signed-slope/positive-exponent conversion explicit.
+It provides reconstruction-aware context, not an independent latent prior.
+
 **Purpose:** determine whether Gaussian8 is adequate beyond the pilot. Use
 fresh advection-only rainfall pairs with actual fixed-parameter LK extraction,
-known finite-interval truth, multiple rainfall environments and at least the
-roughness/amplitude challenges that materially affect identification.
+known finite-interval truth, multiple rainfall environments and prescribed
+latent-beta/fluctuation-amplitude challenges. The outcome is bounded support for
+Gaussian8 transfer or identified dependence on those axes, with unresolved
+support/precision reported explicitly. Generator beta is known truth here;
+sensitivity to a misspecified inference prior remains E3/E4.
 
 The original six-environment, three-beta, two-amplitude, 32-block design gives
 1,152 pairs and remains a candidate maximum design, not an instruction to launch
@@ -274,16 +305,21 @@ it unchanged. Retain its development/held-out environment principle, revise its
 allocation after E1 and a throughput/support pilot, and freeze before final
 testing. Pair methods and relevant conditions within independent blocks.
 
-Compare Gaussian8 with calibrated nearby widths, identity, the frozen hybrid
-baseline and a limited shape sensitivity. There is no need to restart an open
+Compare Gaussian8 with calibrated nearby widths, identity and a limited shape
+sensitivity; dense-field/hybrid comparisons remain E4. There is no need to restart an open
 filter search unless independent evidence warrants it. Estimate response using
 paired vectors; validate curves and exact error decompositions on matched
 support. Retain ordinary residual covariance, cross terms, biases and tails,
-U/V dependence, failures and runtime. Test mean-speed and boundary sensitivity
-explicitly before generalising beyond the fixed pilot mean/periodic geometry.
+U/V dependence, failures and runtime. Verify non-wrapping NaN boundaries and
+report valid/interior support. Keep one fixed mean vector for E2; transfer over
+mean speed is not established. The
+[advection-magnitude/error-prediction discussion](lk_advection_magnitude_followup.md)
+is banked separately, including the Bowler derivative-mask result and a possible
+uniform-translation LK control. No displacement sweep is an E2 requirement.
 
 **Gate:** either demonstrate adequate transfer with bounded uncertainty or
-declare the response/residual dependence on environment. Do not adopt a universal
+declare response/residual dependence on rainfall environment, true latent beta
+or fluctuation amplitude. Do not adopt a universal
 kernel from a close single-environment fit.
 
 The [severe-weather challenge shortlist](sydney_2025_severe_weather_candidates.md)
@@ -448,3 +484,27 @@ Keep acquisition and archive processing in the cases repository, scientific
 selection/evaluation and paper outputs here, and reusable runtime algorithms
 in the core libraries. New work requires new immutable run identities. No
 historical output or published protocol is overwritten by this consolidation.
+
+
+Supplementary E2 placement diagnostic: translating each of environment 2's four
+rainfall blocks toward the centre with zero-rainfall placement fill increases
+common-support coverage from 12/24 to 21/24 paired conditions and Gaussian8-only
+coverage from 18/24 to 24/24. The unchanged motion fields and fresh LK extractions
+support a placement explanation, but 8–27% of rainfall mass is clipped, so this
+is not a pure translation control or independent Gaussian8 validation. Original
+pilot cases were preserved; centring was subsequently adopted for the main run. See the [pilot findings](e2_implementation_and_pilot.md).
+
+
+## Completed centred-rainfall E2 main run
+
+The [main findings](e2_main_findings.md) supersede the pilot execution gates above.
+All 1,152 planned pairs (192 blocks) are generated and audited, with rainfall
+centring adopted consistently before transport. Development CV selects sigma8 km
+and gain0.9834; Gaussian8 is the best tested unit-gain width in all 18 transfer
+conditions. All 18 pass the declared vector-loss margin against the frozen
+calibrated model, with no resolved beta dependence in that adequacy contrast.
+Absolute residual errors can still depend on beta. Full variogram support is
+available in only six conditions; spatial claims in the other twelve remain
+unresolved. Signed distortion/residual budgets, dependence and clipping metadata
+are preserved. These are bounded advection-only results, not a growth/decay or
+latent-beta-prior validation.
