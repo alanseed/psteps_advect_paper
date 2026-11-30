@@ -508,3 +508,64 @@ available in only six conditions; spatial claims in the other twelve remain
 unresolved. Signed distortion/residual budgets, dependence and clipping metadata
 are preserved. These are bounded advection-only results, not a growth/decay or
 latent-beta-prior validation.
+
+
+## Implemented E5 evolution comparison
+
+The [E5 protocol](e5_evolution_protocol.md) records the agreed common seed,
+slow/median/fast temporal branches, exactly 12 updates and one scored adjacent
+pair on the 250-km domain, with Gaussian8 and LK fixed. Each branch additionally
+forks its own post-burn-in transport control. The [implementation/pilot findings](e5_implementation_and_pilot.md)
+report 432 numerically audited pairs and 39 passing targeted tests. Typical
+residual MSE increases with evolution rate, but accepted LK false matches in
+both controls and evolving pairs dominate ordinary means. These pilot results
+do not establish width invariance under evolution or justify truth-based
+rejection. The subsequent [main experiment](e5_main_findings.md) is complete;
+source-frozen E2 remains unchanged.
+
+
+E5 scoring now includes the agreed per-field top-5% vector-residual censoring
+with shared U/V masks, while retaining ordinary scores, uncensored quantiles and
+removed error energy. The [pilot findings](e5_implementation_and_pilot.md) show
+increasing evolving-field P95/P99 and P99/P50 across slow/median/fast settings;
+95%-retained mean MSE remains non-monotonic. Tail growth remains a response of
+interest, rather than being silently removed. Identifying egregious residuals
+without truth is deferred. The new analysis preserves all original pilot data.
+
+
+## Completed E5 main findings
+
+The [E5 main report](e5_main_findings.md) contains all 6,912 pairs from 192
+independent blocks, with exactly 12 updates on the 250-km domain. All pairs
+passed the numerical audit and remain scorable before and after the agreed
+5% censoring. Independent saved-mask/budget readback passed, including full-grid
+truth normalization and signed closure.
+
+Gaussian8 smoothing distortion stays near 0.20. In evolving 95%-retained fields,
+the median field residual/smoothing ratio rises 0.82 → 1.45 → 4.49 across
+slow/median/fast; smoothing exceeds the residual in 59.55%, 35.76%, 8.68% of
+fields. This supports an increasingly residual-dominated typical budget.
+Ensemble means tell a different story: rare severe cases dominate even after
+within-field censoring, and smoothing is only 4.52%, 4.22%, 3.49% of retained
+mean total second moment. Typical and mean statements must not be conflated.
+
+Evolving median field P99 rises 6.02 → 8.60 → 16.04 m/s and median within-field
+P99/P50 rises 6.84 → 8.64 → 10.74. Relative tail broadening and concentration of
+roughly 61–63% of residual energy in the removed ranks are scientific outcomes
+for later reliability/censoring work. Removed energy fractions are not monotonic;
+removed counts are fixed by design. Fresh native LK reproduces the largest
+accepted failures, including a 200-pixel estimate with interval-truth
+magnitudes below 1.74 pixels in that eligible population.
+
+Ordinary and retained paired mean changes against own post-burn-in controls are
+not monotonic. Exact-location support falls to 167/1,152 fast branches, limiting
+fixed-location attribution. This fixed-width experiment does not establish
+Gaussian8 optimality under evolution or an independent additive noise model.
+
+The [banked residual-mixture discussion](e5_residual_mixture_followup.md) separates
+observed tail behavior from the hypothesis of ordinary tracking errors mixed
+with gross mismatches. Pooled rainfall/motion heterogeneity remains an alternative
+explanation. The next bounded diagnostic would stratify existing residuals by
+rainfall environment at fixed motion beta/amplitude and inspect independent
+fields. That diagnostic and formal mixture/classifier work have not been run.
+The unscaled exceedance is the primary paper figure; median scaling is secondary.

@@ -163,3 +163,102 @@ and checksum in `analysis_verification.json`; the motion inputs were unchanged.
 Four focused tests passed: constant-field exclusion, direct API identity and
 low-variance eligibility, recovery of a known power-density slope, and unequal
 storm weighting with missing values. No E2 advected-rainfall pairs were generated.
+
+## Publication figure: 29 November 2026
+
+The two-panel greyscale [figure](../figs/motion_power_spectra_2025.pdf) shows
+the equal-storm-weighted pointwise median spectrum separately for $U$ and $V$.
+Its [editable caption](../figs/motion_power_spectra_2025_caption.txt) accompanies
+the figure. The dashed reference uses the median of individual positive-beta
+estimates, not a regression on the median spectrum. Grey envelopes show the
+pointwise equal-storm-weighted 25th–75th percentiles of the observed reconstructed
+spectral power, describing variability across the spectra rather than fitted
+slopes or confidence intervals. The horizontal axis is wavelength in km,
+decreasing from left to right on a logarithmic scale. The reference amplitude
+is selected by least squares in log power for the median-beta reference.
+Reference curves are displayed only over the native
+regression interval, with the observed spectrum also shown outside it down to
+the axial Nyquist wavelength of 2 km.
+
+The smooth reconstructed structure and steeper spectra at wavelengths above
+approximately 20 km are affected by interpolating sparse LK features onto a
+regular grid. That contribution cannot readily be separated from the motion
+structure. The coarse-band fit is therefore not used to infer a latent beta or
+to correct the displayed spectrum. The figure retains the standard estimator
+without tapering or alternative radial bins.
+
+Following comparison with `psteps_param_paper/workflows/illustrate_power_spectra.py`
+and `workflows/summarize_power_spectra.py`, the displayed power uses the same
+Parseval normalisation: for $M=250\times250$ pixels and a zero-mean,
+unit-variance dense component grid $z$, the mode power is
+$|\mathrm{FFT}(z)|^2/M^2$. The sum over the complete Fourier plane is one;
+radial means do not themselves sum to one. The native API's cached decibel
+power is reduced by $20\log_{10}(M)$ before aggregation. This is a constant
+scaling, so it changes neither spectral shape nor beta. Only frequencies at
+or below 0.5 cycles/km are displayed, matching the rainfall paper and excluding
+the previously displayed sub-2-km corner modes. No taper or visual smoothing
+has been introduced.
+
+The rainfall population workflow weights individual fields equally and uses
+0.1-dB histogram approximations to its quantiles; this motion figure retains
+the agreed equal-storm weighting and exact weighted empirical quantiles.
+Its dashed line retains the median of individual-field beta estimates, while
+the rainfall population figure fits its median spectrum. These are explicit
+aggregation/model-summary differences, not differences in the grid-level FFT.
+
+Reproduce using the `bom_cases` environment:
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=src \
+  /home/alanseed/miniconda3/envs/bom_cases/bin/python \
+  scripts/figure_motion_power_spectra.py --workers 8
+```
+
+The initial calculation requires a new `data/motion_power_spectra_2025_v1/`
+directory in this checkout. This ignored derived cache stores all returned
+spectra, positive slopes, field/storm identities, copied analysis and estimator
+sources, and a verification record. It does not modify the source archive or
+MongoDB. Every available field is checksum-verified and its eligibility and
+slope compared with the previous per-time CSV. The entire checkpoint inventory
+must match the previous analysis. Missing outcomes remain missing.
+
+Use `--render-only` to redraw from the completed cache without recalculating
+the spectra. Outputs under `figs/motion_power_spectra_2025*` include PDF,
+400-dpi PNG, editable SVG, caption text, plotted-curve CSV and provenance JSON.
+The provenance records the exact fit limits, shading definition, source identities,
+eligibility counts and checksums of the figure products.
+
+Completed checks: all 23,112 field checksums and the full checkpoint inventory
+matched; regenerated component eligibility and beta estimates agreed exactly
+with the earlier CSV (maximum beta difference zero). Independent CDF-inequality
+checks verified every plotted observed 25th, 50th and 75th percentile bin;
+wavelength values decrease from left to right. Regression of the
+reference curves recovered their declared positive beta values within
+$10^{-12}$. The 2880 × 1400 PNG has identical RGB channels throughout. A visual
+inspection confirmed readable labels and legends; the native spectral
+oscillations and high-frequency behaviour are retained without cosmetic
+smoothing. These checks are recorded in
+`figs/motion_power_spectra_2025_validation.json`.
+
+Rainfall-paper consistency was checked directly with that paper's
+`radial_spectrum` function on six evenly spaced available dense fields
+(12 component grids). The full-plane normalised power sums were one to
+floating-point precision. Displayed radial powers agreed with the corrected
+native-API spectra after division by $M^2$, with maximum relative discrepancy
+below $7\times10^{-10}$. The same radial oscillations occur with the rainfall
+paper's routine on these motion inputs; normalisation changes their amplitude
+scale but not their shape. Re-run this parity comparison and all plotted
+quantile checks using:
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=src \
+  /home/alanseed/miniconda3/envs/bom_cases/bin/python \
+  scripts/verify_motion_power_spectra.py
+```
+
+The subsequent [interpolation audit](motion_interpolation_audit.md) compares
+three full-grid reconstructions with an independent direct-kernel solver and
+includes a noise-free known-truth sampling control. It finds no implementation
+error in those cases, but reproduces the spectral oscillations after kriging
+the known truth. This strengthens the interpretation of beta as a descriptor
+of the reconstruction and its finite-domain Fourier analysis.

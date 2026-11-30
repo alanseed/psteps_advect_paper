@@ -52,8 +52,15 @@ def prepare(output, inventory, stage, pilot=None):
     if output.exists():
         raise ValueError('New execution requires a new output directory')
     source = json.loads((inventory/'inventory.json').read_text())
+    amplitudes = source.get('motion_amplitude_factors', [.75, 1.5])
+    if (not amplitudes or not np.isfinite(amplitudes).all() or min(amplitudes) <= 0
+            or len({f'{a:.2f}' for a in amplitudes}) != len(amplitudes)):
+        raise ValueError('Motion amplitude factors must be finite, positive and have distinct archive keys')
     if checksum(inventory/'source_documents.bson') != source['source_documents_sha256']:
         raise ValueError('Selected source snapshot changed')
+    for name, expected in source.get('motion_revision', {}).get('evidence_sha256', {}).items():
+        if checksum(inventory/name) != expected:
+            raise ValueError(f'OK motion evidence changed: {name}')
     if stage == 'main':
         if pilot is None:
             raise ValueError('Main requires a completed development pilot')
@@ -86,7 +93,7 @@ def prepare(output, inventory, stage, pilot=None):
         truth_reference='saved destination-to-source backward displacement, m/s, no sign reversal',
         inventory_sha256=checksum(inventory/'inventory.json'), sources=source,
         protocol_sha256=checksum(ROOT/'docs/e2_gaussian_response_protocol.md'),
-        software=software(), jobs=jobs, betas=[2.3, 2.7, 3.1], amplitudes=[.75, 1.5],
+        software=software(), jobs=jobs, betas=[2.3, 2.7, 3.1], amplitudes=amplitudes,
         interval_seconds=300., pixel_metres=1000., shape=[250,250], widths=WIDTHS,
         kernel_truncate_sigma=4., kernel_tail_l1_bound=.000127,
         truth_tolerance_pixels=None, truth_maximum_updates=None, inverse_solver_used=False,
@@ -105,6 +112,9 @@ def prepare(output, inventory, stage, pilot=None):
             choice='rainfall alone, before transport or LK; no seed replacement',
             provenance='retain raw generated field, shift, clipping, and before/after rainfall descriptors'),
         pilot_reference=None if stage == 'pilot' else dict(path=str(pilot.resolve()), report_sha256=checksum(pilot/'pilot_report.json')))
+    if 'motion_revision' in source:
+        settings['motion_protocol_sha256'] = checksum(ROOT/'docs/e2_ok_motion_revision.md')
+        shutil.copyfile(ROOT/'docs/e2_ok_motion_revision.md', output/'frozen_motion_protocol.md')
     atomic_json(output/'experiment.json', serial(settings))
     shutil.copyfile(ROOT/'docs/e2_gaussian_response_protocol.md', output/'frozen_protocol.md')
     source_dir = output/'software'; source_dir.mkdir()
@@ -128,6 +138,11 @@ def validate(output):
         raise ValueError('Frozen protocol changed')
     if checksum(Path(c['inventory'])/'source_documents.bson') != c['sources']['source_documents_sha256']:
         raise ValueError('Frozen source documents changed')
+    if 'motion_protocol_sha256' in c and checksum(output/'frozen_motion_protocol.md') != c['motion_protocol_sha256']:
+        raise ValueError('Frozen OK motion protocol changed')
+    for name, expected in c['sources'].get('motion_revision', {}).get('evidence_sha256', {}).items():
+        if checksum(Path(c['inventory'])/name) != expected:
+            raise ValueError(f'OK motion evidence changed: {name}')
     return c
 
 

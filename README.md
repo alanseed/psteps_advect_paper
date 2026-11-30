@@ -78,9 +78,9 @@ the synthesis explains which directions are complete, superseded or optional.
   [sampling/tracking attribution](docs/lk_sampling_attribution.md).
 - [Staged latent generator](docs/staged_latent_advection_generator.md) and
   [affine inverse findings](docs/affine_inverse_calibration.md).
-- **Next:** [calibrate the forward spatial response of LK](docs/small_scale_motion_power_proposal.md).
-  The [E2 transfer protocol](docs/e2_gaussian_response_protocol.md) now proposes
-  fresh advection-only Gaussian8 validation across E1 rainfall environments,
+- **Forward response and evolution:** [experiment proposal](docs/small_scale_motion_power_proposal.md).
+  The [E2 transfer protocol](docs/e2_gaussian_response_protocol.md) defines
+  the completed advection-only Gaussian8 validation across E1 rainfall environments,
   generating rainfall and motion directly on the 250-km target, with separate
   residual accounting and boundary verification. Its outcome is bounded
   Gaussian8 transfer or dependence on rainfall environment, latent beta or
@@ -93,19 +93,32 @@ the synthesis explains which directions are complete, superseded or optional.
   The [main experiment](docs/e2_main_findings.md) contains all 1,152 pairs, audited
   with a 10-km endpoint buffer and maximum Gaussian12 comparator. Development
   calibration was frozen before transfer generation.
+  The [E5 evolution protocol](docs/e5_evolution_protocol.md) fixes 12 burn-in
+  updates on the 250-km domain, shared seed rainfall and innovations across
+  slow/median/fast branches, and the Gaussian8 response. The
+  [implementation and pilot](docs/e5_implementation_and_pilot.md) contain 432
+  audited pairs and document accepted LK tails that dominate ordinary scores.
+  E5 now reports 95%-retained MSE/RMSE alongside ordinary scores and uncensored
+  P95/P99, preserving tail growth as part of the evolution response.
+  The [E5 main findings](docs/e5_main_findings.md) report all 6,912 audited pairs,
+  ordinary/retained normalized budgets and relative tail broadening. Typical
+  retained fields shift toward residual dominance as evolution increases;
+  even retained ensemble means remain affected by extreme fields.
+  The [banked mixture discussion](docs/e5_residual_mixture_followup.md) records
+  alternative explanations for the shoulder and a bounded conditional follow-up.
   The [Matérn/OK beta distribution](docs/matern_ok_beta_distribution.md) checks
   the prescribed motion-beta range against the corrected native dense fields,
   with component, storm-weighting and spectral-band sensitivity.
   [Step 1 engineering findings](docs/lk_response_engineering.md) are complete;
-  Gaussian8/unit gain is now the working response candidate; the prospective
-  scientific matrix has not started.
+  Gaussian8/unit gain was banked for the completed E2 validation and fixed-width
+  E5 comparison linked above.
   [Stage A filter-distortion findings](docs/filter_distortion_stage_a.md) are
   complete under the [joint response-and-residual plan](docs/lk_joint_response_residual_plan.md).
   [Stage B response and residual findings](docs/lk_joint_response_stage_b.md)
   now separate effective smoothing, ordinary residuals and rare large errors.
   [Stage C findings](docs/lk_stage_c_findings.md) provide known-response controls,
   a conditional stochastic-field prototype and prior/residual sensitivity tests.
-  Field evolution is deferred until review of these results.
+  Controlled field evolution is reported in the E5 main findings linked above.
   The [concrete experiment plan](docs/lk_response_experiment_plan.md) specifies
   multi-environment calibration/validation and the later conditional motion
   perturbation application for nowcast ensembles.

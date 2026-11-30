@@ -79,6 +79,22 @@ def test_main_requires_explicit_invertibility_review(tmp_path):
     assert not (tmp_path/'main').exists()
 
 
+def test_prepare_freezes_configured_ok_sd_levels(tmp_path, monkeypatch):
+    inventory=tmp_path/'inventory';inventory.mkdir()
+    (inventory/'source_documents.bson').write_bytes(b'fake')
+    factors=[.7/1.1,1.,1.9/1.1]
+    doc=dict(source_documents_sha256=checksum(inventory/'source_documents.bson'),
+             environments=[],motion_amplitude_factors=factors)
+    (inventory/'inventory.json').write_text(json.dumps(doc))
+    monkeypatch.setattr('psteps_advect.e2_experiment.software',lambda:dict(sources={}))
+    result=prepare(tmp_path/'pilot',inventory,'pilot')
+    np.testing.assert_allclose(np.array(result['amplitudes'])*1.1,[.7,1.1,1.9])
+    doc['motion_amplitude_factors']=[1.,1.001]
+    (inventory/'inventory.json').write_text(json.dumps(doc))
+    with pytest.raises(ValueError,match='distinct archive keys'):
+        prepare(tmp_path/'invalid',inventory,'pilot')
+
+
 def test_grid_variogram_matches_explicit_nonwrapping_pairs():
     from scipy.spatial.distance import pdist
     from psteps_advect.spatial_structure import EDGES

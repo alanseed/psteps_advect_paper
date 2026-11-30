@@ -160,6 +160,10 @@ def audit_centred(output, split=None):
                     np.testing.assert_array_equal(z['gaussian8_eligible'],h8&buffer)
                     dense=z['interval_velocity'][:,valid]
                     np.testing.assert_allclose(record['variance_truth_m2_s2'],dense.var(axis=1),atol=1e-12)
+                    np.testing.assert_allclose(z['prescribed_velocity'].mean(axis=(1,2)),
+                                               c['sources']['mean_velocity_m_s'],atol=1e-12)
+                    np.testing.assert_allclose(z['prescribed_velocity'].std(axis=(1,2)),
+                                               np.array(c['sources']['sd_reference_m_s'])*amp,atol=1e-12)
                     for mask,budget_key in [('eligible','gaussian8_budget'),('gaussian8_eligible','gaussian8_only_budget')]:
                         use=z[mask]
                         if use.sum()>=20:
@@ -171,7 +175,7 @@ def audit_centred(output, split=None):
                                 np.testing.assert_array_equal(z['pair_counts'],counts)
                                 for name,value in curves.items():
                                     np.testing.assert_allclose(z['gamma_'+name],value,atol=1e-12,equal_nan=True)
-                    if job['block']==0 and beta==2.7 and amp==.75:
+                    if job['block']==0 and beta==2.7 and amp==c['amplitudes'][0]:
                         fresh=extract_sparse_vectors(np.stack([after,before]),parameters=c['sources']['lk_parameters'])
                         for name,actual in [('detected_xy',fresh.detected_xy),('xy',fresh.xy),('tracked_uv_pixels',fresh.uv),('outlier_mask',fresh.outlier_mask)]:
                             np.testing.assert_array_equal(z[name],actual)

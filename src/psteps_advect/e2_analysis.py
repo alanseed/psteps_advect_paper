@@ -338,14 +338,22 @@ def figures(out,summary,fields):
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
     plt.rcParams.update({'font.size':9,'axes.spines.top':False,'axes.spines.right':False,'pdf.fonttype':42})
+    c=json.loads((Path(out).parent/'experiment.json').read_text())
+    amplitudes=c['amplitudes']
+    representative=min(amplitudes,key=lambda a:abs(a-1.))
+    reference=np.asarray(c['sources']['sd_reference_m_s'])
+    def amplitude_label(a):
+        sd=reference*a
+        return f'SD {sd[0]:g} m/s' if np.allclose(sd,sd[0]) else f'SD × {a:g}'
     environments=sorted({r['environment'] for r in summary['conditions']})
     fig,axes=plt.subplots(1,3,figsize=(10,3.4),layout='constrained',sharey=True)
     for ax,e in zip(axes,environments):
-        for amp,marker,offset in [(.75,'o',-.035),(1.5,'s',.035)]:
+        for i,amp in enumerate(amplitudes):
+            marker=['o','s','^'][i%3];offset=(i-(len(amplitudes)-1)/2)*.035
             rows=[r for r in summary['conditions'] if r['environment']==e and r['amplitude']==amp and r['D']['mean'] is not None]
             x=np.array([r['beta'] for r in rows])+offset
             y=np.array([r['D']['mean'] for r in rows]);lo=np.array([r['D']['lower'] for r in rows]);hi=np.array([r['D']['upper'] for r in rows])
-            ax.errorbar(x,y,yerr=np.array([y-lo,hi-y]),fmt=marker,color='black',mfc='white' if amp==.75 else 'black',label=f'SD × {amp:g}')
+            ax.errorbar(x,y,yerr=np.array([y-lo,hi-y]),fmt=marker,color='black',mfc='white' if i==0 else 'black',label=amplitude_label(amp))
         ax.axhline(.05,color='.5',ls='--');ax.axhline(0,color='.7',lw=.5)
         ax.set(xlabel='Prescribed beta',title=f'Transfer environment {e}')
     axes[0].set_ylabel('(MSE Gaussian8 − calibrated) / truth variance');axes[-1].legend(fontsize=8)
@@ -353,12 +361,13 @@ def figures(out,summary,fields):
     save_figure(fig,'transfer_adequacy',out,caption)
     fig,axes=plt.subplots(1,3,figsize=(10,3.4),layout='constrained')
     for ax,e in zip(axes,environments):
-        for amp,style in [(.75,'-'),(1.5,'--')]:
+        for i,amp in enumerate(amplitudes):
+            style=['-','--',':'][i%3]
             rows=[r for r in summary['conditions'] if r['environment']==e and r['amplitude']==amp]
             for beta,shade in [(2.3,'.15'),(2.7,'.45'),(3.1,'.7')]:
                 r=next(r for r in rows if r['beta']==beta)
                 vals=[r['profiles'][f'gaussian_{w:g}'] for w in WIDTHS]
-                ax.plot(WIDTHS,vals,style,color=shade,label=f'β {beta:g}, SD×{amp:g}')
+                ax.plot(WIDTHS,vals,style,color=shade,label=f'β {beta:g}, {amplitude_label(amp)}')
         ax.set(xlabel='Gaussian sigma (km)',ylabel='Residual MSE / truth variance',title=f'Environment {e}')
     axes[-1].legend(fontsize=6)
     save_figure(fig,'heldout_width_profiles',out,'Held-out unit-gain Gaussian width profiles on identical eligible observations. Descriptive only: no replacement is selected from transfer truth.')
@@ -368,16 +377,16 @@ def figures(out,summary,fields):
                                ('mse_r',':','Estimation residual'),('cross_dr','-.','Signed cross term')]:
             values=[]
             for beta in [2.3,2.7,3.1]:
-                rows=[r for r in fields if r['environment']==e and r['beta']==beta and r['amplitude']==.75 and 'budgets' in r]
+                rows=[r for r in fields if r['environment']==e and r['beta']==beta and r['amplitude']==representative and 'budgets' in r]
                 values.append(np.mean([np.mean(r['budgets']['gaussian_8'][key]/r['variance_truth']) for r in rows]) if rows else np.nan)
             ax.plot([2.3,2.7,3.1],values,style,color='black',label=label)
         ax.set(xlabel='Prescribed beta',ylabel='Second moment / truth variance',title=f'Environment {e}')
     axes[-1].legend(fontsize=6)
-    save_figure(fig,'signed_error_budget',out,'Equal-field/component Gaussian8 signed error budgets at SD multiplier 0.75. Total error equals distortion plus residual plus signed cross term. These quantities retain physical dependence; no independence assumption is made.')
+    save_figure(fig,'signed_error_budget',out,f'Equal-field/component Gaussian8 signed error budgets at {amplitude_label(representative)}. Total error equals distortion plus residual plus signed cross term. These quantities retain physical dependence; no independence assumption is made.')
     fig,axes=plt.subplots(1,3,figsize=(10,3.4),layout='constrained')
     midpoint=(EDGES[:-1]+EDGES[1:])/2
     for ax,e in zip(axes,environments):
-        condition=next(r for r in summary['conditions'] if r['environment']==e and r['beta']==2.7 and r['amplitude']==.75)
+        condition=next(r for r in summary['conditions'] if r['environment']==e and r['beta']==2.7 and r['amplitude']==representative)
         for key,style,label in [('t','-','Sampled truth'),('p','--','Gaussian8 prediction'),('y',':','LK'),('r','-.','Residual')]:
             curve=condition['gaussian8_normalized_curves'].get(key)
             if curve:
@@ -385,30 +394,30 @@ def figures(out,summary,fields):
                 ax.plot(midpoint[FIT_BINS],value[FIT_BINS],style,color='black',label=label)
         ax.set(xlabel='Separation (km)',ylabel='Semivariance / truth variance',title=f'Environment {e}')
     axes[-1].legend(fontsize=6)
-    save_figure(fig,'sparse_spatial_structure',out,'Matched-location physical semivariograms normalized by the same full-grid truth component variance, shown at beta 2.7 and SD multiplier 0.75. Formal claims require the condition support checks; all component curves and member-bootstrap intervals are in the summary.')
+    save_figure(fig,'sparse_spatial_structure',out,f'Matched-location physical semivariograms normalized by the same full-grid truth component variance, shown at beta 2.7 and {amplitude_label(representative)}. Formal claims require the condition support checks; all component curves and member-bootstrap intervals are in the summary.')
     fig,axes=plt.subplots(1,3,figsize=(10,3.4),layout='constrained')
     for ax,e in zip(axes,environments):
         for key,style,label in [('cov_rt','-','Cov(residual, truth)'),('cov_rp','--','Cov(residual, prediction)'),('cov_dr',':','Cov(distortion, residual)')]:
             values=[]
             for beta in [2.3,2.7,3.1]:
-                rows=[r for r in fields if r['environment']==e and r['beta']==beta and r['amplitude']==.75 and 'budgets' in r]
+                rows=[r for r in fields if r['environment']==e and r['beta']==beta and r['amplitude']==representative and 'budgets' in r]
                 values.append(np.mean([np.mean(r['budgets']['gaussian_8'][key]/r['variance_truth']) for r in rows]) if rows else np.nan)
             ax.plot([2.3,2.7,3.1],values,style,color='black',label=label)
         ax.axhline(0,color='.7',lw=.5)
         ax.set(xlabel='Prescribed beta',ylabel='Covariance / truth variance',title=f'Environment {e}')
     axes[-1].legend(fontsize=6)
-    save_figure(fig,'residual_dependence',out,'Equal-field/component centred residual-dependence summaries at SD multiplier 0.75. Full U/V cross covariance, directional curves and development-defined rainfall/gradient bins are retained in per-field scores.')
+    save_figure(fig,'residual_dependence',out,f'Equal-field/component centred residual-dependence summaries at {amplitude_label(representative)}. Full U/V cross covariance, directional curves and development-defined rainfall/gradient bins are retained in per-field scores.')
     fig,axes=plt.subplots(1,3,figsize=(10,3.4),layout='constrained')
     for ax,e in zip(axes,environments):
         for quantile,style,label in [(2,'-','P95'),(3,'--','P99'),(4,':','Maximum')]:
             values=[]
             for beta in [2.3,2.7,3.1]:
-                rows=[r for r in fields if r['environment']==e and r['beta']==beta and r['amplitude']==.75 and 'budgets' in r]
+                rows=[r for r in fields if r['environment']==e and r['beta']==beta and r['amplitude']==representative and 'budgets' in r]
                 values.append(np.median([np.mean(r['budgets']['gaussian_8']['absolute_residual_quantiles'][quantile]) for r in rows]) if rows else np.nan)
             ax.plot([2.3,2.7,3.1],values,style,color='black',label=label)
         ax.set(xlabel='Prescribed beta',ylabel='Median field residual-tail statistic (m/s)',title=f'Environment {e}')
     axes[-1].legend(fontsize=6)
-    save_figure(fig,'residual_tails',out,'Medians across supported fields of each field\'s equal-component absolute-residual P95, P99 and maximum, at SD multiplier 0.75. These are field-level tail summaries, not pooled-vector quantiles or independent observations; no trimming is applied.')
+    save_figure(fig,'residual_tails',out,f'Medians across supported fields of each field\'s equal-component absolute-residual P95, P99 and maximum, at {amplitude_label(representative)}. These are field-level tail summaries, not pooled-vector quantiles or independent observations; no trimming is applied.')
 
 
 def save_figure(fig,name,out,caption):

@@ -373,7 +373,7 @@ def report(output):
     if any(r['common_scorable']<3 for r in support):
         review.append('Some conditions have fewer than 3/4 common-support pilot members. Revisit paired-comparator support before main freeze; this is a pilot warning, not a formal main-power test.')
 
-    result=dict(complete=len(rows)==72,pairs=len(rows),independent_blocks=12,tracking_direction='backward',
+    result=dict(complete=len(rows)==len(keys),pairs=len(rows),independent_blocks=len(c['jobs']),tracking_direction='backward',
         numerical_checks_passed=numeric,truth_reference_checks_passed=numeric,
         renderer_unique_map_check='not_required_for_direct_backward_reference',inverse_solver_used=False,
         inverse_ambiguity_resolved_for_estimand=True,images_and_motion_reused=bool(c.get("inputs")),

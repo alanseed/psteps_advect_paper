@@ -1,5 +1,9 @@
 # E2 centred-rainfall main experiment
 
+This file records the original sparse-LK-amplitude experiment. For the revised
+observed-OK-grid motion target and current results, see
+[the OK-based E2 analysis](e2_ok_motion_main_findings.md).
+
 Completed 26 November 2026. **All dates and times are UTC.**
 
 The main run supports **Gaussian8 as a near-optimal sparse LK forward response
