@@ -1,0 +1,6 @@
+# Preserve scientific artifact bytes and avoid treating PDF streams as text.
+*.pdf binary
+*.png binary
+*.mp4 binary
+*.zip binary
+*.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol

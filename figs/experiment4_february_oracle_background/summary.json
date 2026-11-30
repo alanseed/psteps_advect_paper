@@ -1,0 +1,178 @@
+{
+  "run_id": "e4_oracle_background_february10_v1",
+  "created_utc": "2026-11-30T02:34:09.767790+00:00",
+  "planned_issues": 197,
+  "scored_issues": 182,
+  "unavailable_issues": [
+    0,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95
+  ],
+  "primary_score": "spatial Pearson correlation of rain rate (mm/h) at +3600 s",
+  "models": {
+    "frozen_background": {
+      "n": 182,
+      "mean": 0.1755099548668868,
+      "median": 0.16498664255020828,
+      "sd": 0.11564883261927851,
+      "min": -0.016328187438070095,
+      "max": 0.6066365414929882
+    },
+    "frozen_total": {
+      "n": 182,
+      "mean": 0.17015823523162193,
+      "median": 0.14816096381360028,
+      "sd": 0.12885577344324883,
+      "min": -0.015641537173944158,
+      "max": 0.6469510201903035
+    },
+    "oracle_background": {
+      "n": 182,
+      "mean": 0.17899579986412217,
+      "median": 0.16593805103648812,
+      "sd": 0.12588342159226262,
+      "min": -0.028357288026572544,
+      "max": 0.5595175814714712
+    },
+    "oracle_total": {
+      "n": 182,
+      "mean": 0.16941193146634728,
+      "median": 0.14021296289739638,
+      "sd": 0.13923587731052958,
+      "min": -0.019522626621654198,
+      "max": 0.7250765604817605
+    }
+  },
+  "paired_delta": {
+    "n": 182,
+    "mean": -0.000746303765274686,
+    "median": -0.00255430557024508,
+    "sd": 0.0497116375086137,
+    "min": -0.1284015959306575,
+    "max": 0.28994691852118937
+  },
+  "positive_delta_fraction": 0.45054945054945056,
+  "negative_delta_fraction": 0.5494505494505495,
+  "common_fraction": {
+    "n": 183,
+    "mean": 0.8028822732240436,
+    "median": 0.801552,
+    "sd": 0.0907903983328712,
+    "min": 0.020992,
+    "max": 0.91808
+  },
+  "valid_fraction_per_model": {
+    "frozen_background": {
+      "n": 182,
+      "mean": 0.8640574065934066,
+      "median": 0.872352,
+      "sd": 0.05647577896165294,
+      "min": 0.73216,
+      "max": 0.968256
+    },
+    "frozen_total": {
+      "n": 182,
+      "mean": 0.8370776263736264,
+      "median": 0.8456,
+      "sd": 0.06377123866644745,
+      "min": 0.671072,
+      "max": 0.932272
+    },
+    "oracle_background": {
+      "n": 182,
+      "mean": 0.8695447032967033,
+      "median": 0.881688,
+      "sd": 0.05630527810033159,
+      "min": 0.756,
+      "max": 0.988032
+    },
+    "oracle_total": {
+      "n": 182,
+      "mean": 0.8371287912087912,
+      "median": 0.83928,
+      "sd": 0.06421775621227817,
+      "min": 0.654256,
+      "max": 0.942976
+    }
+  },
+  "source_future_motion_used": true,
+  "retrospective_oracle_benchmark": true,
+  "case_stride_minutes": 5,
+  "forecast_lead_minutes": 60,
+  "time_series_axis": "verification_valid_time_UTC",
+  "interpretation": "Single replication event; overlapping cases are serially dependent",
+  "six_hour_blocks": [
+    {
+      "block_start_utc": "2025-02-09T12:00:00+00:00",
+      "n": 46,
+      "mean_delta": -0.0014902977953463552,
+      "median_delta": 0.0035383963870119425,
+      "positive_fraction": 0.5869565217391305
+    },
+    {
+      "block_start_utc": "2025-02-09T18:00:00+00:00",
+      "n": 58,
+      "mean_delta": -0.010184990066959127,
+      "median_delta": -0.014307792909589202,
+      "positive_fraction": 0.2413793103448276
+    },
+    {
+      "block_start_utc": "2025-02-10T00:00:00+00:00",
+      "n": 72,
+      "mean_delta": 0.006059328345280215,
+      "median_delta": 0.0005010353353947714,
+      "positive_fraction": 0.5277777777777778
+    },
+    {
+      "block_start_utc": "2025-02-10T06:00:00+00:00",
+      "n": 6,
+      "mean_delta": 0.014530699388232248,
+      "median_delta": 0.0032623089817138753,
+      "positive_fraction": 0.5
+    }
+  ],
+  "background_endpoint_shift_difference_km": {
+    "n": 182,
+    "mean": 6.584722562373036,
+    "median": 3.331252009654876,
+    "sd": 8.344983104408655,
+    "min": 0.24546454350413524,
+    "max": 46.40574921468832
+  },
+  "oracle_background_only_minus_frozen_background_only": {
+    "n": 182,
+    "mean": 0.003485844997235322,
+    "median": 0.0031277233845180413,
+    "sd": 0.059716552023576855,
+    "min": -0.1864348876884647,
+    "max": 0.22839823653470842
+  },
+  "plot_source_sha256": "1f3889373674c4f5e403bff0208037e8f4f01dc010a1ae8c794873ac15265e91",
+  "outputs": {
+    "nowcast_case_0175.png": "d7bcbc7c9879df6f5cb5cc06a1fbd80c7433a42eebc51cdb3203f8a6b37705e6",
+    "nowcast_case_0110.pdf": "e35421a263285a670a2f688ef3d6ce01d69794ba7df0335891da3d885073ad04",
+    "correlation_timeseries.png": "49f695de1a14eed2ae26b354fd0414b0764fa299ecf3ce51de5eda9d04a14842",
+    "per_issue_scores.csv": "66ab407e68a7eb3e26ebbe28fc3460a767a50d85f7fad0615b452d0778de80d8",
+    "nowcast_case_0175.pdf": "6e741b70b542418fbe0fea2d9a517a2b151241bfd48cc3f99411a65cee2142b5",
+    "paired_comparison.png": "26f2201730c0f46dccff75383f1df7d53d0e4d6829e8768c1cab3a33c4db5fe6",
+    "nowcast_case_0060.pdf": "292b4b8f0b054ba89565ed55be2cd47b8eaed6357f57a23430e8cd7c548cd999",
+    "nowcast_case_0110.png": "f65d704f3517a47d33e7dbd7be558bc966a661aab71216ece7ceaecf1b66468d",
+    "paired_comparison.pdf": "2e2185cf2e2560fe00d0ed81c80660548f4fda8696c74f06fb4db5c275565050",
+    "correlation_timeseries.pdf": "9f8985b2c71d244b325e7b3406a46a08be7e3c00544ad0b3239bd9afd80a2106",
+    "nowcast_case_0060.png": "8b5810ca97b4dfccb19381c9bd8827a8cf6ef6ae50f464f7478029a469abd5ad",
+    "caption.txt": "0b53efa1a6de7c161c00f9c80971a291c2fa77d3ae687488f68909e6fa6a8cc0",
+    "six_hour_blocks.csv": "5259ff043e2f69522333abc1ef21ee33398e141928ca371efbdcf56f06208cf1"
+  }
+}

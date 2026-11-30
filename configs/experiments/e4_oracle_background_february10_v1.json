@@ -1,0 +1,47 @@
+{
+  "run_id": "e4_oracle_background_february10_v1",
+  "source_run": "e4_hierarchical_february10_v1",
+  "source_database": "BOM",
+  "output_database": "BOM_motion_evolution",
+  "lead_seconds": 3600,
+  "integration_step_seconds": 60,
+  "convergence_step_seconds": 30,
+  "convergence_indices": [
+    1,
+    25,
+    60,
+    110,
+    145,
+    175,
+    196
+  ],
+  "convergence_correlation_tolerance": 0.001,
+  "convergence_departure_p99_tolerance_pixels": 0.05,
+  "primary_score": "spatial_Pearson_correlation_rain_rate_mm_h",
+  "score_mask": "common_finite_observation_and_all_four_forecasts",
+  "include_dry_pixels": true,
+  "models": [
+    "frozen_background",
+    "frozen_total",
+    "oracle_background",
+    "oracle_total"
+  ],
+  "future_motion_information": true,
+  "background_during_forecast": "original_full_domain_analyses_piecewise_constant_in_12_future_intervals",
+  "rainfall_evolution": "none",
+  "integration": "explicit_midpoint_with_all_stage_domain_validity",
+  "rainfall_interpolation": "single_final_bilinear_sampling",
+  "boundary": "invalid_outside_available_velocity_or_rain_source",
+  "issue_stride_minutes": 5,
+  "temporal_summary_block_hours": 6,
+  "illustration_issue_indices": [
+    60,
+    110,
+    175
+  ],
+  "retrospective_oracle_benchmark": true,
+  "residual_during_forecast": "fixed_Eulerian_initial_grid",
+  "analysed_background_spatial_policy": "uniform_full_domain; never recomputed from forecast or verification masks",
+  "analysed_background_timestamp_alignment": "G(t0+5min) covers first future interval through G(t0+60min) for last",
+  "control_reference_run": "e4_residual_transport_february10_v1"
+}

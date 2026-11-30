@@ -1,0 +1,93 @@
+{
+  "status": "complete",
+  "created_utc": "2026-11-30T00:25:54.341124+00:00",
+  "source_run_id": "e1_hierarchical_july_v1",
+  "source_configuration_sha256": "4a3ee5aa536bc06532b2d2b7f9a08c31f9511ab7399eaf8c0dd2619bdbe133cb",
+  "archive": "/home/alanseed/data/alan/psteps_advect_data/runs/motion_evolution/e1_hierarchical_july_v1/animations_fixed_grid_v1",
+  "settings": {
+    "width": 1920,
+    "height": 1080,
+    "dpi": 120,
+    "fps": 10,
+    "frames": 810,
+    "residual_speed_range_m_s": [
+      0,
+      15
+    ],
+    "total_speed_range_m_s": [
+      0,
+      40
+    ],
+    "arrow_stride_pixels": 10,
+    "arrow_first_pixel": 5,
+    "arrow_length_seconds": 900,
+    "rain_contour_mm_h": 1,
+    "coordinate_frame": "fixed_Eulerian_native_Albers",
+    "temporal_smoothing": false,
+    "frame_interpolation": false,
+    "extra_spatial_smoothing": false,
+    "colour_map": "viridis",
+    "encoder": "libx264",
+    "crf": 18,
+    "preset": "fast"
+  },
+  "videos": {
+    "comparison.mp4": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "10/1",
+      "duration": "81.000000",
+      "nb_read_frames": "810",
+      "sha256": "7be79597dc0ab987daf57768cbcfcb260dce5515a45dc616d43436d0d6f9b521",
+      "bytes": 116796668
+    },
+    "relative_motion.mp4": {
+      "codec_name": "h264",
+      "width": 960,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "10/1",
+      "duration": "81.000000",
+      "nb_read_frames": "810",
+      "sha256": "61dab101862904593180c5336f5ac257a9a16dcaed6202bea459b712c51a0561",
+      "bytes": 54574029
+    },
+    "total_motion.mp4": {
+      "codec_name": "h264",
+      "width": 960,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "10/1",
+      "duration": "81.000000",
+      "nb_read_frames": "810",
+      "sha256": "ff542d5b8a15ccd20545852dd9373c6a15d2ce842bf5df1dc5da183ff497b605",
+      "bytes": 61863821
+    }
+  },
+  "frames": 810,
+  "data_frames": 809,
+  "unavailable_frames": [
+    0
+  ],
+  "first_utc": "2025-06-30T03:55:00+00:00",
+  "last_utc": "2025-07-02T23:20:00+00:00",
+  "maximum_residual_speed_m_s": 57.736106872558594,
+  "maximum_total_speed_m_s": 70.01730346679688,
+  "frames_above_residual_colour_scale": 160,
+  "frames_above_total_colour_scale": 2,
+  "database_writes": false,
+  "source_estimator_changed": false,
+  "outputs": {
+    "total_motion_preview.png": "addc136712c211f1c9766c6cdc4f93dd3e9f2c57677eba6cd46bbf43309f607f",
+    "initial_missing_frame.png": "15c363cc9f9f0ad9ccae7dd85871923ef8efa0e4154020a57cdf12c1a968b7a7",
+    "comparison_preview.png": "c9223e77a38f9084afdd1c469130487435b78307e15956a142767a6735aaa759",
+    "relative_motion.mp4": "61dab101862904593180c5336f5ac257a9a16dcaed6202bea459b712c51a0561",
+    "relative_motion_preview.png": "5ba95cef2c32ef6f42b002d6dbf7cd7044c5d011dc9a9a1ed01704b971fe1c27",
+    "comparison.mp4": "7be79597dc0ab987daf57768cbcfcb260dce5515a45dc616d43436d0d6f9b521",
+    "watch.html": "26c29d48f1541a071ffd239c7c971c067ec78952abd8203f9d4e173b52124f40",
+    "total_motion.mp4": "ff542d5b8a15ccd20545852dd9373c6a15d2ce842bf5df1dc5da183ff497b605",
+    "caption.txt": "261e68248043eedefc442a553d233de5ad69318751fa49a8faf890e37ec07036"
+  }
+}

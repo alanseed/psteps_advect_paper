@@ -1,0 +1,187 @@
+{
+  "run_id": "e2_residual_transport_july_v1",
+  "created_utc": "2026-11-30T00:59:20.001132+00:00",
+  "planned_issues": 798,
+  "scored_issues": 797,
+  "unavailable_issues": [
+    0
+  ],
+  "primary_score": "spatial Pearson correlation of rain rate (mm/h) at +3600 s",
+  "models": {
+    "background_only": {
+      "n": 797,
+      "mean": 0.2910560480256711,
+      "median": 0.26422012723958205,
+      "sd": 0.15793580423269515,
+      "min": -3.6363546184168935e-05,
+      "max": 0.6589657087071358
+    },
+    "frozen_total": {
+      "n": 797,
+      "mean": 0.33501626669569484,
+      "median": 0.35303149068725237,
+      "sd": 0.15897359896662483,
+      "min": 0.021141618412523776,
+      "max": 0.6596843832440307
+    },
+    "transported_residual": {
+      "n": 797,
+      "mean": 0.32253910664574004,
+      "median": 0.3233294969402463,
+      "sd": 0.16336915632379187,
+      "min": -0.0008958921949828609,
+      "max": 0.6778231145099006
+    }
+  },
+  "paired_delta": {
+    "n": 797,
+    "mean": -0.012477160049954718,
+    "median": -0.0025638417969676836,
+    "sd": 0.051007919746215484,
+    "min": -0.25269555086881634,
+    "max": 0.16032140811568046
+  },
+  "positive_delta_fraction": 0.4604767879548306,
+  "negative_delta_fraction": 0.5395232120451694,
+  "common_fraction": {
+    "n": 797,
+    "mean": 0.7446214303638644,
+    "median": 0.756,
+    "sd": 0.09635250088813847,
+    "min": 0.522096,
+    "max": 0.937744
+  },
+  "valid_fraction_per_model": {
+    "background_only": {
+      "n": 797,
+      "mean": 0.7636429410288582,
+      "median": 0.767968,
+      "sd": 0.10045828155051827,
+      "min": 0.522096,
+      "max": 0.952432
+    },
+    "frozen_total": {
+      "n": 797,
+      "mean": 0.7853258720200753,
+      "median": 0.803728,
+      "sd": 0.09184105647126165,
+      "min": 0.584592,
+      "max": 0.965664
+    },
+    "transported_residual": {
+      "n": 797,
+      "mean": 0.747588617314931,
+      "median": 0.758912,
+      "sd": 0.09576519318693512,
+      "min": 0.522096,
+      "max": 0.938128
+    }
+  },
+  "source_future_motion_used": false,
+  "case_stride_minutes": 5,
+  "forecast_lead_minutes": 60,
+  "time_series_axis": "verification_valid_time_UTC",
+  "interpretation": "Single development event; overlapping cases are serially dependent",
+  "six_hour_blocks": [
+    {
+      "block_start_utc": "2025-06-30T00:00:00+00:00",
+      "n": 24,
+      "mean_delta": 0.0006444123878153567,
+      "median_delta": 0.0028280565117465017,
+      "positive_fraction": 0.75
+    },
+    {
+      "block_start_utc": "2025-06-30T06:00:00+00:00",
+      "n": 72,
+      "mean_delta": 0.0035633345768134625,
+      "median_delta": 0.005061325292772145,
+      "positive_fraction": 0.6388888888888888
+    },
+    {
+      "block_start_utc": "2025-06-30T12:00:00+00:00",
+      "n": 72,
+      "mean_delta": 0.008164965616510977,
+      "median_delta": 0.007715074869386829,
+      "positive_fraction": 0.7361111111111112
+    },
+    {
+      "block_start_utc": "2025-06-30T18:00:00+00:00",
+      "n": 72,
+      "mean_delta": 0.01741060882957533,
+      "median_delta": 0.026390969473744946,
+      "positive_fraction": 0.7361111111111112
+    },
+    {
+      "block_start_utc": "2025-07-01T00:00:00+00:00",
+      "n": 72,
+      "mean_delta": -0.05551257303994292,
+      "median_delta": -0.04607375214740281,
+      "positive_fraction": 0.20833333333333334
+    },
+    {
+      "block_start_utc": "2025-07-01T06:00:00+00:00",
+      "n": 72,
+      "mean_delta": -0.025418676602032744,
+      "median_delta": -0.022281706706892668,
+      "positive_fraction": 0.2222222222222222
+    },
+    {
+      "block_start_utc": "2025-07-01T12:00:00+00:00",
+      "n": 72,
+      "mean_delta": -0.03338679167100257,
+      "median_delta": -0.029456557186975124,
+      "positive_fraction": 0.06944444444444445
+    },
+    {
+      "block_start_utc": "2025-07-01T18:00:00+00:00",
+      "n": 72,
+      "mean_delta": -0.06341626394893783,
+      "median_delta": -0.04596507589063632,
+      "positive_fraction": 0.25
+    },
+    {
+      "block_start_utc": "2025-07-02T00:00:00+00:00",
+      "n": 72,
+      "mean_delta": 0.0033892845817425836,
+      "median_delta": -0.0008616235078803339,
+      "positive_fraction": 0.4861111111111111
+    },
+    {
+      "block_start_utc": "2025-07-02T06:00:00+00:00",
+      "n": 72,
+      "mean_delta": 0.011361128317588688,
+      "median_delta": 0.0056092347654874974,
+      "positive_fraction": 0.5972222222222222
+    },
+    {
+      "block_start_utc": "2025-07-02T12:00:00+00:00",
+      "n": 72,
+      "mean_delta": -0.0035532518758685486,
+      "median_delta": 0.002683928465198375,
+      "positive_fraction": 0.5972222222222222
+    },
+    {
+      "block_start_utc": "2025-07-02T18:00:00+00:00",
+      "n": 53,
+      "mean_delta": -0.0012658400302193265,
+      "median_delta": -0.0025638417969676836,
+      "positive_fraction": 0.41509433962264153
+    }
+  ],
+  "plot_source_sha256": "59fdcdfc25948b4bf6345a63567cb0493000ff14b948b34a3772a65cf3eead9e",
+  "outputs": {
+    "nowcast_case_0385.png": "ba70ce7a556e4688d7a8548abf5a7dda2983591e99673eaf822331fb1c871acb",
+    "nowcast_case_0385.pdf": "d83983446895a57fa0151fb13d6c0959345b6fe23d8f2e9347178ea415195d68",
+    "nowcast_case_0097.png": "6d871640a0205dcc4feb013ace5ca55416d8ab386ae9be01fc0bc3304e075258",
+    "correlation_timeseries.png": "3778bd5074da3986955522f1b4a0b718d70df6cad6de7b10b03ff2e663d47fb0",
+    "per_issue_scores.csv": "16c2409bb48629fb16bd0a39640b42421adba7d987c564dd9b777810ce772238",
+    "paired_comparison.png": "657289f9536c167d0d33cc11ae859f09677195e2e61d3ef889a3de357b5e2a9c",
+    "nowcast_case_0673.png": "5b0f514da1a84fc712ecbd20ac8bbf4ee34078cd0c1fc2e81061909297ef8be2",
+    "nowcast_case_0097.pdf": "a690598949dfdf36df6a3189f550a1ba60370e3d53b4eb005f252ed7917ad8dd",
+    "nowcast_case_0673.pdf": "6c99093714a5e50da8b2a7a4705d53873e4220ccf440c8ae3a0992bb217b3dfd",
+    "paired_comparison.pdf": "f969272ea8c39b4f55a43065b648826f03ca086decbee2bb2beff9e8f678e151",
+    "correlation_timeseries.pdf": "94912b0673bfb0aa4d5928375c305293590937c1af59cb2e54b9cb4ea6419e06",
+    "caption.txt": "e4ef8dbe2173df12964d86e3d782147f323a5cb01b2ef4630114ba551f91fbad",
+    "six_hour_blocks.csv": "103dea58281fd873b835f38d0268b0c0ad8b29163353666cd33fce23c9e61d09"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "created_utc": "2026-11-29T23:00:01.056824+00:00",
+  "source_worktree": "/home/alanseed/alan/psteps_advect_paper",
+  "source_head": "164ff44318ac1f78794961cc04c17fd34e448abe",
+  "branch": "experiment/motion-evolution",
+  "selection": "Two-point Eulerian diagnostic scripts and outputs; relevant experiment context only.",
+  "source_uncommitted_changes_preserved": true,
+  "files": [
+    {
+      "path": "scripts/plot_e1_july_eulerian.py",
+      "sha256": "66570b74b1d3a74ecf4bfbfa4f67de6cf492d93e26188adcd51f33c4c9d8b213"
+    },
+    {
+      "path": "scripts/plot_e1_july_duration_map.py",
+      "sha256": "e8dd91a0a235ada827cab237a40c245ea9c6d8e13ad75b1160a5818957a35c2c"
+    },
+    {
+      "path": "figs/e1_july_eulerian_caption.txt",
+      "sha256": "109e07a1ecbde01468870a7a7236f1abc766ddcb5714aeb5b9a2655c2c9b5a19"
+    },
+    {
+      "path": "figs/e1_july_eulerian_rain_duration.pdf",
+      "sha256": "b68a7ba480562f2a54b9c89c7001366eda7c38a17bcb3ebbc784b84289d2b5dc"
+    },
+    {
+      "path": "figs/e1_july_eulerian_rain_duration.png",
+      "sha256": "1d05e6cd33c4aad2f2c8cf849a9826df78bbfcedac1273e6c5fd1c37af4521f1"
+    },
+    {
+      "path": "figs/e1_july_eulerian_southwest_caption.txt",
+      "sha256": "ccc493f30d92aaf5140176843a7013cb92a7cb6105df2db2e8c2510987778857"
+    },
+    {
+      "path": "figs/e1_july_eulerian_southwest_summary.json",
+      "sha256": "a4f01082221a65d663bfcfa17ec5170709cfe15b517061c056370d60bc5af77b"
+    },
+    {
+      "path": "figs/e1_july_eulerian_southwest_timeseries.csv",
+      "sha256": "2dd1b43a7923e08c54c6bfebadbe6c2ea0e3776382d4198dc785ff74066f6e17"
+    },
+    {
+      "path": "figs/e1_july_eulerian_southwest_timeseries.pdf",
+      "sha256": "f1b2307b07eba49a5d9171bac59921563bcebdf7d0be6febfa9e21ddde28fa12"
+    },
+    {
+      "path": "figs/e1_july_eulerian_southwest_timeseries.png",
+      "sha256": "d527fcbcd097a479fba22c909e3a1064687cb49bfe8da4a2380b0d6997f0216c"
+    },
+    {
+      "path": "figs/e1_july_eulerian_summary.json",
+      "sha256": "5b34ac6870ce0b736cfad93ddf738a6d223b92d1b2cc096c144241ff8cc91ea8"
+    },
+    {
+      "path": "figs/e1_july_eulerian_timeseries.csv",
+      "sha256": "8297fffe034fbf08d9625a7df6c36862676ae68f59dc9c085f64bb3691b3dc21"
+    },
+    {
+      "path": "figs/e1_july_eulerian_timeseries.pdf",
+      "sha256": "51334d61dca9c7377668a868d668241b205096530534fdc111ca19da79469bc5"
+    },
+    {
+      "path": "figs/e1_july_eulerian_timeseries.png",
+      "sha256": "a352e18716837d2c5a01c4647b68c823149c6c452b697553b610e32802ab1c46"
+    },
+    {
+      "path": "docs/e2_ok_motion_revision.md",
+      "sha256": "e9850bb22eeac57e58a6b0840a36e968412e744d733c75bf6f08e476afbc135e"
+    },
+    {
+      "path": "docs/e2_ok_motion_main_findings.md",
+      "sha256": "abb085b308a3bc3dd5064d3f9c5110130b1a852367822c07b40303ee502b924a"
+    },
+    {
+      "path": "docs/e5_main_findings.md",
+      "sha256": "2219f4c4c6fc7a6969dcbd3c6108d4f2d63714291b2d8d8c31a022d806d1fdbd"
+    },
+    {
+      "path": "docs/motion_interpolation_audit.md",
+      "sha256": "b17baa76b394385d5eedd0e953dbcbf068558cf4759d2364601e988cc62ee78f"
+    }
+  ],
+  "external_archives": [
+    "/home/alanseed/alan/psteps_advect_paper/results/july_eulerian_20261129T213303Z",
+    "/home/alanseed/alan/psteps_advect_paper/results/e1_july_eulerian_southwest_20261129T223901Z"
+  ]
+}

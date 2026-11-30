@@ -1,0 +1,252 @@
+{
+  "storm_id": "6b02748b146d6af5e47fae42",
+  "first_utc": "2025-06-30T03:55:00+00:00",
+  "last_utc": "2025-07-02T23:20:00+00:00",
+  "time_slots": 810,
+  "selection": "southwest",
+  "selection_bounds_km": {
+    "x_min_km": -85,
+    "x_max_km": -25,
+    "y_min_km": -125,
+    "y_max_km": -80
+  },
+  "selected_point": {
+    "row": 7,
+    "column": 67,
+    "x_m": -57500.0,
+    "y_m": -117500.0,
+    "longitude": 150.58125566092528,
+    "latitude": -34.758180905242256,
+    "wet_samples": 462,
+    "wet_duration_hours": 38.5,
+    "valid_rain_samples": 810,
+    "tied_maxima": [
+      [
+        7,
+        67
+      ]
+    ],
+    "tie_rule": "smallest row, then column"
+  },
+  "domain_valid_count_range": [
+    810,
+    810
+  ],
+  "method": "dense_lucaskanade_1000_matern_ok_v1",
+  "configuration_sha256": "947aa742033085e093fd43c45899c9f338a876574628b2e0c75be9c1f769ceab",
+  "database_writes": false,
+  "archive": "/home/alanseed/alan/psteps_advect_paper/results/e1_july_eulerian_southwest_20261129T223901Z",
+  "coastline": {
+    "source": "Natural Earth 1:10 million coastline",
+    "source_path": "/home/alanseed/.local/share/cartopy/shapefiles/natural_earth/physical/ne_10m_coastline.shp",
+    "source_shp_sha256": "459a4a97c09db19aadf5244026612de9d43748be27f83a360242b99f7fabb3c1",
+    "projection": "Transformed from EPSG:4326 to the BOM Terry Hills Albers CRS",
+    "selected_point_nearest_coastline_km": 27.809771772272736
+  },
+  "variability": {
+    "all": {
+      "u_m_s": {
+        "n": 809,
+        "mean": -2.3527935723114957,
+        "sd": 4.99195656081933,
+        "median": -3.19,
+        "p05": -9.686,
+        "p95": 6.53,
+        "min": -14.86,
+        "max": 8.290000000000001
+      },
+      "v_m_s": {
+        "n": 809,
+        "mean": 11.579530284301606,
+        "sd": 7.473377570004514,
+        "median": 12.86,
+        "p05": -0.32799999999999985,
+        "p95": 21.245999999999995,
+        "min": -12.97,
+        "max": 23.6
+      },
+      "nearest_lk_km": {
+        "n": 809,
+        "mean": 29.269336493701253,
+        "sd": 38.06852059711107,
+        "median": 16.278820596099706,
+        "p05": 2.23606797749979,
+        "p95": 115.73577287316719,
+        "min": 0.0,
+        "max": 187.41664813991312
+      }
+    },
+    "rain_gt_1": {
+      "u_m_s": {
+        "n": 462,
+        "mean": -4.765043290043289,
+        "sd": 4.159785199363835,
+        "median": -5.115,
+        "p05": -10.8185,
+        "p95": 3.1774999999999998,
+        "min": -14.86,
+        "max": 7.66
+      },
+      "v_m_s": {
+        "n": 462,
+        "mean": 10.809826839826838,
+        "sd": 6.096040211532644,
+        "median": 11.155000000000001,
+        "p05": 1.7625,
+        "p95": 20.7685,
+        "min": -2.98,
+        "max": 23.6
+      },
+      "nearest_lk_km": {
+        "n": 462,
+        "mean": 10.53195285231081,
+        "sd": 8.857760269332912,
+        "median": 7.280109889280518,
+        "p05": 2.0,
+        "p95": 27.6550131256981,
+        "min": 1.0,
+        "max": 52.15361924162119
+      }
+    },
+    "rain_le_1": {
+      "u_m_s": {
+        "n": 347,
+        "mean": 0.8589048991354469,
+        "sd": 4.126028259950766,
+        "median": 0.53,
+        "p05": -4.287,
+        "p95": 7.11,
+        "min": -7.18,
+        "max": 8.290000000000001
+      },
+      "v_m_s": {
+        "n": 347,
+        "mean": 12.604322766570608,
+        "sd": 8.892133647064396,
+        "median": 17.6,
+        "p05": -2.0060000000000002,
+        "p95": 21.569,
+        "min": -12.97,
+        "max": 22.98
+      },
+      "nearest_lk_km": {
+        "n": 347,
+        "mean": 54.21651586638823,
+        "sd": 46.76316495221576,
+        "median": 41.72529209005013,
+        "p05": 7.113078233584227,
+        "p95": 178.9871266344049,
+        "min": 0.0,
+        "max": 187.41664813991312
+      }
+    }
+  },
+  "adjacent_five_minute_changes": {
+    "all": {
+      "delta_u_m_s": {
+        "n": 808,
+        "mean": 0.011646039603960398,
+        "sd": 1.3035973061166763,
+        "median": -0.009999999999999787,
+        "p05": -2.0300000000000002,
+        "p95": 2.1465,
+        "min": -6.51,
+        "max": 9.77
+      },
+      "delta_v_m_s": {
+        "n": 808,
+        "mean": 0.023403465346534646,
+        "sd": 2.0627467342846777,
+        "median": 0.03999999999999959,
+        "p05": -2.916500000000001,
+        "p95": 2.9164999999999996,
+        "min": -14.23,
+        "max": 13.25
+      },
+      "vector_change_m_s": {
+        "n": 808,
+        "mean": 1.7796851952313284,
+        "sd": 1.6684633870083967,
+        "median": 1.3399591925340688,
+        "p05": 0.27566515476475795,
+        "p95": 4.433470071575622,
+        "min": 0.0,
+        "max": 14.474646800526775
+      }
+    },
+    "both_rain_gt_1": {
+      "delta_u_m_s": {
+        "n": 450,
+        "mean": -0.00917777777777778,
+        "sd": 1.5587174184554387,
+        "median": -0.07499999999999973,
+        "p05": -2.2855,
+        "p95": 2.366499999999998,
+        "min": -6.51,
+        "max": 9.77
+      },
+      "delta_v_m_s": {
+        "n": 450,
+        "mean": 0.008266666666666653,
+        "sd": 2.2709460799401526,
+        "median": 0.025000000000000355,
+        "p05": -3.2985000000000007,
+        "p95": 3.083999999999996,
+        "min": -11.9,
+        "max": 9.38
+      },
+      "vector_change_m_s": {
+        "n": 450,
+        "mean": 2.1494482339329464,
+        "sd": 1.7194567370796254,
+        "median": 1.751227064259241,
+        "p05": 0.472486061850034,
+        "p95": 5.035006684168633,
+        "min": 0.09433981132056649,
+        "max": 13.543902687187323
+      }
+    },
+    "both_rain_le_1": {
+      "delta_u_m_s": {
+        "n": 334,
+        "mean": 0.05476047904191615,
+        "sd": 0.8624811106228073,
+        "median": 0.06,
+        "p05": -1.1705000000000008,
+        "p95": 1.4169999999999994,
+        "min": -3.21,
+        "max": 4.2
+      },
+      "delta_v_m_s": {
+        "n": 334,
+        "mean": 0.04999999999999999,
+        "sd": 1.7049692431595709,
+        "median": 0.054999999999999716,
+        "p05": -2.16,
+        "p95": 2.1569999999999983,
+        "min": -14.23,
+        "max": 13.25
+      },
+      "vector_change_m_s": {
+        "n": 334,
+        "mean": 1.2636867269204903,
+        "sd": 1.4333908599103955,
+        "median": 0.920589781322922,
+        "p05": 0.215638274858872,
+        "p95": 3.5103075014044443,
+        "min": 0.0,
+        "max": 14.474646800526775
+      }
+    }
+  },
+  "source_sha256": "66570b74b1d3a74ecf4bfbfa4f67de6cf492d93e26188adcd51f33c4c9d8b213",
+  "outputs": {
+    "figs/e1_july_eulerian_southwest_timeseries.csv": "2dd1b43a7923e08c54c6bfebadbe6c2ea0e3776382d4198dc785ff74066f6e17",
+    "figs/e1_july_eulerian_southwest_timeseries.png": "d527fcbcd097a479fba22c909e3a1064687cb49bfe8da4a2380b0d6997f0216c",
+    "figs/e1_july_eulerian_southwest_timeseries.pdf": "f1b2307b07eba49a5d9171bac59921563bcebdf7d0be6febfa9e21ddde28fa12",
+    "figs/e1_july_eulerian_rain_duration.png": "1d05e6cd33c4aad2f2c8cf849a9826df78bbfcedac1273e6c5fd1c37af4521f1",
+    "figs/e1_july_eulerian_rain_duration.pdf": "b68a7ba480562f2a54b9c89c7001366eda7c38a17bcb3ebbc784b84289d2b5dc",
+    "figs/e1_july_eulerian_southwest_caption.txt": "ccc493f30d92aaf5140176843a7013cb92a7cb6105df2db2e8c2510987778857"
+  },
+  "inventory_sha256": "ef283c508c56375979d7bb168e91f6e042847996bf4a7b7e49564a2a8cd9dbf3"
+}

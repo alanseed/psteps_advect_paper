@@ -1,0 +1,51 @@
+{
+  "created_utc": "2026-11-30T01:52:37.486754+00:00",
+  "storm_id": "6b02748b146d6af5e47fae1c",
+  "catalogue_start_utc": "2025-02-09T14:05:00+00:00",
+  "catalogue_end_utc": "2025-02-10T07:25:00+00:00",
+  "rain_slots": 209,
+  "fully_observed_slots": 209,
+  "credible_global_pairs": 207,
+  "noncredible_global_times": [
+    "2025-02-09T14:05:00+00:00",
+    "2025-02-09T21:55:00+00:00"
+  ],
+  "archived_dense_available": 208,
+  "planned_plus60_issues": 197,
+  "initially_eligible_issues": {
+    "initial_background_only": 195,
+    "all_future_backgrounds": 183
+  },
+  "eligibility_note": "Based on old E1 global/sparse availability; new backward residual extraction still required",
+  "overview_times_utc": [
+    "2025-02-09T18:00:00+00:00",
+    "2025-02-10T00:00:00+00:00",
+    "2025-02-10T02:00:00+00:00",
+    "2025-02-10T04:00:00+00:00",
+    "2025-02-10T06:00:00+00:00",
+    "2025-02-10T07:00:00+00:00"
+  ],
+  "selection_basis": "Previously agreed significant-event shortlist and documented thunderstorms/flash flooding; no forecast scores inspected",
+  "sources": [
+    {
+      "url": "https://www.bom.gov.au/clim_data/IDCKGC1AR0/202502.summary.shtml",
+      "evidence": "Bureau reports 10 February Greater Sydney thunderstorm rainfall and flash flooding"
+    },
+    {
+      "url": "https://www.ses.nsw.gov.au/news/flash-flooding-sydney-thunderstorm-sweeps-city",
+      "evidence": "SES reports more than 20 metropolitan flood rescues on Monday 10 February"
+    }
+  ],
+  "forecast_experiments_run": false,
+  "database_writes": false,
+  "archive": "/home/alanseed/data/alan/psteps_advect_data/runs/motion_evolution/convective_case_review_20261130T015237Z",
+  "script_sha256": "c8a121dbc7a72acb3d6cbf11ebfbf830a0ae683372f6f5dda0ee71ad1780f518",
+  "outputs": {
+    "february10_activity.png": "c8a77205576647f8583852eef934f21ef0b3c322f1706f00b3907affd23d0219",
+    "february10_activity.pdf": "83cac6b80f9c1f60629b3b1d3ba1d825294b2c13ac6f38d1267874645234071d",
+    "caption.txt": "71caafa7cfc72a2b0b5ad351edce0ae7b947259d79458cf49c0899d603c8912e",
+    "february10_rain_overview.png": "50bbe6f548bfaa1f36aeb1624eacbd18f068fcf06863380bd259204f056b4422",
+    "february10_rain_overview.pdf": "bbfcf412f85283a32c96f3d7a0733d760f7b5692efcd22a215dc115747a89f60",
+    "february10_rainfall_timeseries.csv": "4fb80d85efe977039bb0528397a0c0b6886c4e0f390f147f1440b4ac9f43ef4e"
+  }
+}

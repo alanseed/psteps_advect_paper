@@ -1,0 +1,41 @@
+{
+  "run_id": "e4_residual_transport_february10_v1",
+  "source_run": "e4_hierarchical_february10_v1",
+  "source_database": "BOM",
+  "output_database": "BOM_motion_evolution",
+  "lead_seconds": 3600,
+  "integration_step_seconds": 60,
+  "convergence_step_seconds": 30,
+  "convergence_indices": [
+    1,
+    25,
+    60,
+    110,
+    145,
+    175,
+    196
+  ],
+  "convergence_correlation_tolerance": 0.001,
+  "convergence_departure_p99_tolerance_pixels": 0.05,
+  "primary_score": "spatial_Pearson_correlation_rain_rate_mm_h",
+  "score_mask": "common_finite_observation_and_all_three_forecasts",
+  "include_dry_pixels": true,
+  "models": [
+    "background_only",
+    "frozen_total",
+    "transported_residual"
+  ],
+  "future_motion_information": false,
+  "background_during_forecast": "constant_issue_time_vector",
+  "rainfall_evolution": "none",
+  "integration": "explicit_midpoint_with_all_stage_domain_validity",
+  "rainfall_interpolation": "single_final_bilinear_sampling",
+  "boundary": "invalid_outside_available_velocity_or_rain_source",
+  "issue_stride_minutes": 5,
+  "temporal_summary_block_hours": 6,
+  "illustration_issue_indices": [
+    60,
+    110,
+    175
+  ]
+}
