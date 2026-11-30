@@ -1,0 +1,23 @@
+{
+  "config_sha256": "081200164862c62afc86bd47ec75b534c22d9aa17a494372de3f8a20f0362ee4",
+  "sources": {
+    "/home/alanseed/alan/psteps_advect_perimeter/src/psteps_advect/cases_io.py": "bc146535e4d42a157318cea08e95523ce1731111e6d354faf821c3ee2dbff8c3",
+    "/home/alanseed/alan/psteps_advect_perimeter/src/psteps_advect/e2_backward.py": "415dd95958b16323eeb7ff6a15c976b791037f7240a636b6477afbd392c8a734",
+    "/home/alanseed/alan/psteps_advect_perimeter/src/psteps_advect/e2_numerics.py": "38a24fa558adb4495faa8faebe4cf62052e16a3536ba64effc45972db53dfe9c",
+    "/home/alanseed/alan/psteps_advect_perimeter/src/psteps_advect/e2_sources.py": "a00ef8ea29b7480ef883530704e93a26b0d7c6e2c5e2ac4b968d99050c8efdc9",
+    "/home/alanseed/alan/psteps_advect_perimeter/src/psteps_advect/enhanced_detection.py": "5ab7173685f5757be47974927c6e96ff1acf5b3816331ca143845615ec2a52f8",
+    "/home/alanseed/alan/psteps_advect_perimeter/src/psteps_advect/perimeter_experiment.py": "6d0af56cc6a0285f741b22ee2532d29e633078d223e6c60dbea0fe35a2aad939",
+    "/home/alanseed/miniconda3/envs/bom_cases/lib/python3.12/site-packages/pysteps/feature/shitomasi.py": "16d92edb135316320e2b43e064ba6c703cd61ce30d87dfc9205fbfd9dca3d26a",
+    "/home/alanseed/miniconda3/envs/bom_cases/lib/python3.12/site-packages/pysteps/tracking/lucaskanade.py": "5d4c2d8e1b8a8d02b8019041139b859e8b095a1e8539850ee808a0425e859c4e",
+    "/home/alanseed/miniconda3/envs/bom_cases/lib/python3.12/site-packages/pysteps/utils/cleansing.py": "5300783ee4fc22e4cebacaed914f64e7c079b82832a0e6a26ef83a30214fca3f",
+    "/home/alanseed/miniconda3/envs/bom_cases/lib/python3.12/site-packages/pysteps/utils/images.py": "6c5e39549d0e1f3d7a70a88cc0ae0093d49d5b83de508e8e9fc431a11b2b227d",
+    "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/advection/_sparse_lk.py": "d53fea8a4bb2fd7bf4c59b35d686d12f9d7efb887344f05b9025fc0638045b2e"
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pysteps": "1.21.5",
+    "pysteps-param": "2.0.post1.dev10+gb67c30833",
+    "opencv-python": "5.0.0"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "created_utc": "2026-11-30T20:58:40.177870+00:00",
+  "source_time_utc": "2025-08-09 08:25:00 UTC",
+  "source_filename": "syd_1km_qpe_2025-08-09T08:25:00.nc",
+  "source_parameter_id": "6b02814baa0559f2313fede6",
+  "storm_id": "6b02748b146d6af5e47fae4b",
+  "source_motion_key": "6b0695f1cbb7abeb3e08a906",
+  "source_motion_sha256": "41de34f9b33d52165af7a6e7bd47d1400128cb3d77bc1435aca1265dee9d97c5",
+  "source_field_sha256": "be31acc89d61854a5087608faaaeeb08f07ba1ef140aea403e72eb4f9089b5ca",
+  "source_files": {
+    "/home/alanseed/data/alan/psteps_advect_data/runs/paper/event_characterisation/syd_2025_characterisation_v1/per_time.jsonl": "38f756ee451b66a610959227ab8779154914597b61bb1ab683949f251b797a11",
+    "/home/alanseed/alan/psteps_advect_paper/results/ok_motion_moments_20261129T025620Z/per_field.csv": "36ca7344079d2ebb455173ace03d84abd15206c52416d41e5c652995a39cf0e0",
+    "/home/alanseed/data/alan/psteps_advect_data/runs/motion_reconstruction/syd_2025_matern_ok_motion_v1/manifest.json": "350ab47e76c1dcd24fa4024f6728c389404cffe5dfa463711ecb0d55354916f5"
+  },
+  "rain_parameters": {
+    "mean_db": 3.1880655379784457,
+    "stdev_db": 4.585910689368234,
+    "rain_fraction": 0.096,
+    "beta_1": -1.3315711366223264,
+    "beta_2": -2.47616968833462
+  },
+  "scale_break_km": 15.0,
+  "mean_velocity_m_s": [
+    -5.24050016,
+    6.06234304
+  ],
+  "sd_velocity_m_s": [
+    0.6318687099706508,
+    0.8034242563948131
+  ],
+  "motion_beta": 2.5,
+  "shape": [
+    250,
+    250
+  ],
+  "pixel_metres": 1000.0,
+  "interval_seconds": 300.0,
+  "thresholds_mm_h": [
+    1.0,
+    2.0,
+    5.0
+  ],
+  "contrasts_dbr": [
+    0.1,
+    3.0,
+    10.0
+  ],
+  "members": 16,
+  "seed": 2026120101,
+  "lk_parameters": {
+    "lk_kwargs": {
+      "winsize": [
+        31,
+        31
+      ],
+      "nr_levels": 3,
+      "min_eig_thr": 3e-05
+    },
+    "fd_method": "shitomasi",
+    "fd_kwargs": {
+      "max_corners": 1000,
+      "quality_level": 0.025,
+      "min_distance": 5
+    },
+    "interp_method": "idwinterp2d",
+    "interp_kwargs": {
+      "k": 8,
+      "power": 1.25
+    },
+    "nr_std_outlier": 3.5,
+    "k_outlier": 20,
+    "decl_scale": 8,
+    "size_opening": 3
+  },
+  "transport": "Native semi-Lagrangian rain-rate transport, n_iter=1, bilinear, NaN inflow, no evolution or wrapping",
+  "truth": "Forward finite-interval displacement from inversion of saved backward renderer map; no velocity-times-dt approximation",
+  "boundary_buffer_pixels": 20.0,
+  "perimeter_band_pixels": 2.0,
+  "novelty_radius_pixels": 2.0,
+  "attribution": "Contrast-induced perimeter candidates: accepted eligible points within 2 pixels of threshold contour and >2 pixels from weak-contrast accepted eligible points at SAME threshold. Operational attribution, not proof of exclusive boundary causation.",
+  "information": "New 10-km boxes, nearest-control distance, and error versus fixed IDW prediction from weak-contrast control at gained locations. No dense reconstruction validation.",
+  "units": "Velocity/error m/s; source x/y pixels with ascending array y; spacing 1 km; population SD ddof=0"
+}

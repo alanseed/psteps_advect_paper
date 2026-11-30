@@ -1,0 +1,105 @@
+{
+  "_id": "b979e9c22c96d9eac340370ca8d905176f713941c23b2cc24827600fc743d169",
+  "actual_interval_seconds": 300.0,
+  "actual_times": {
+    "current": "2025-08-09 08:25:00",
+    "previous": "2025-08-09 08:20:00"
+  },
+  "counts": {
+    "accepted": 156,
+    "detected": 161,
+    "rejected_outlier": 5,
+    "tracked": 161
+  },
+  "document_sha256": "c1ec774afbad105461f5d4f0fe226bdd70dc00f19aebcb38e32589427784ad9a",
+  "domain": "syd_1km",
+  "global_motion": {
+    "correlation": 0.8747891206915941,
+    "credible": true,
+    "displacement_xy_pixels": [
+      -1.4903330244123936,
+      1.8238695450127125
+    ],
+    "elapsed_seconds": 0.09234438800012867,
+    "evaluations": 163,
+    "message": "Optimization terminated successfully.",
+    "status": "available",
+    "success": true,
+    "u": -4.967776748041312,
+    "v": 6.079565150042375,
+    "valid_pixels": 43264
+  },
+  "lk": {
+    "corr_uv": 0.4773085297349493,
+    "cov_uv": 0.5731280372295782,
+    "mad_sd_u": 0.7845745916690535,
+    "mad_sd_v": 0.7613297525040976,
+    "mean_u": -4.949595541016671,
+    "mean_v": 6.329569266392634,
+    "median_u": -4.716313680013021,
+    "median_v": 6.1616770426432295,
+    "n": 156,
+    "sd_u": 1.0609169795077633,
+    "sd_v": 1.1318035684163685,
+    "status": "available"
+  },
+  "local_global": {
+    "mean_u_minus_global": 0.01818120702464388,
+    "mean_v_minus_global": 0.2500041163502599,
+    "rms_departure_m_s": 1.571418712300719
+  },
+  "nominal_previous_time": "2025-08-09 08:20:00",
+  "occupancy_10km": 0.1904,
+  "product": "qpe",
+  "rainfall": {
+    "beta_1": -1.3315711366223264,
+    "beta_2": -2.47616968833462,
+    "latent_mean_db": 3.1880655379784457,
+    "latent_stdev_db": 4.585910689368234,
+    "max_rain_mm_h": 93.2,
+    "mean_rain_mm_h": 0.4633872,
+    "ordinary_mean_db": 4.739555406630055,
+    "ordinary_stdev_db": 3.4799459262546657,
+    "rain_fraction": 0.096,
+    "stdev_rain_mm_h": 2.136344949411532
+  },
+  "rainfall_parameter_id": "6b02814baa0559f2313fede6",
+  "rainfall_parameter_run": "syd_2025_fields_v1",
+  "rainfall_parameter_sha256": "be31acc89d61854a5087608faaaeeb08f07ba1ef140aea403e72eb4f9089b5ca",
+  "rainfall_spectrum_status": "available",
+  "rejected_fraction": 0.031055900621118012,
+  "run_id": "syd_2025_characterisation_v1",
+  "source_lk_run": "syd_2025_fixed_lk_v1",
+  "source_outcome": "vectors",
+  "source_pair_id": "6b027cbeaa0559f2313f8e80",
+  "source_pair_sha256": "ce6c87b3e8f9460d83d9245bf4509c01580817af45e8e3ae38fa3f09ca02e9db",
+  "source_payload_id": "6b027cbe2bac80cf50c64597",
+  "source_payload_sha256": "acd4d3073a49f848c8ae944336e78cbfaef49a0197fa6546d4fa8f897c1f9db6",
+  "status": "complete",
+  "storm_generation": "2417c6c4be66438caac46c416efe770a",
+  "storm_id": "6b02748b146d6af5e47fae4b",
+  "support": {
+    "10": {
+      "fraction": 0.1904,
+      "occupied": 119,
+      "total": 625
+    },
+    "25": {
+      "fraction": 0.45,
+      "occupied": 45,
+      "total": 100
+    },
+    "5": {
+      "fraction": 0.0624,
+      "occupied": 156,
+      "total": 2500
+    },
+    "50": {
+      "fraction": 0.64,
+      "occupied": 16,
+      "total": 25
+    }
+  },
+  "support_status": "available",
+  "valid_time": "2025-08-09 08:25:00"
+}

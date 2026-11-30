@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "members": 16,
+  "conditions": 22,
+  "evaluations": 352,
+  "native_detector_reruns": 10,
+  "native_tracking_and_outlier_reruns": 22,
+  "baseline_matches_experiment1_exactly": true,
+  "max_transport_closure_pixels": 9.999854623288229e-05,
+  "max_shared_track_velocity_difference_m_s": 0.0,
+  "frozen_grid_and_gap_subsets_verified": true,
+  "independent_idw_and_grid_error_readback": true,
+  "source_and_payload_hashes_verified": true
+}

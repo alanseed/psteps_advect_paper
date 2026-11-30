@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "members": 16,
+  "conditions": 144,
+  "full_lk_reruns": 9,
+  "max_renderer_readback_error_mm_h": 0.0,
+  "max_transport_inversion_residual_pixels": 9.995427854647687e-05,
+  "minimum_pullback_map_jacobian_determinant": 0.6830193496794565,
+  "observed_moments_and_joint_middle_tercile_verified": true,
+  "payload_hashes_verified": true,
+  "limitations": "Positive sampled Jacobian is a local diagnostic, not a global injectivity proof; 20/40-km buffers are sensitivity checks, not full-pyramid support guarantees."
+}

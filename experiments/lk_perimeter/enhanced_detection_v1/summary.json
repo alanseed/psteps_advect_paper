@@ -1,0 +1,1393 @@
+{
+  "conditions": [
+    {
+      "condition": "baseline",
+      "means": {
+        "detected": 129.0625,
+        "tracked": 128.8125,
+        "accepted": 123.625,
+        "eligible": 91.0,
+        "occupied_boxes": 74.1875,
+        "added_boxes": 0.0,
+        "lost_boxes": 0.0,
+        "baseline_tracks_lost": 0.0,
+        "gained_perimeter": 0.0,
+        "sparse_rmse_m_s": 0.5820743110941861,
+        "grid_rmse_m_s": 0.6017574259521743,
+        "grid_gaps_rmse_m_s": 0.8465493399798678,
+        "grid_oracle_rmse_m_s": 0.4738124295056004,
+        "grid40_rmse_m_s": 0.5903804813815152
+      },
+      "gained": {
+        "n": 0,
+        "rmse_m_s": null
+      },
+      "gained_baseline_prediction": {
+        "n": 0,
+        "rmse_m_s": null
+      },
+      "common_current": {
+        "n": 1456,
+        "rmse_m_s": 0.5808129648368625
+      },
+      "common_baseline": {
+        "n": 1456,
+        "rmse_m_s": 0.5808129648368625
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "members_improved": 0
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "members_improved": 0
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "members_improved": 0
+      }
+    },
+    {
+      "condition": "dbr_t1_d3",
+      "means": {
+        "detected": 137.875,
+        "tracked": 137.625,
+        "accepted": 132.4375,
+        "eligible": 97.875,
+        "occupied_boxes": 77.375,
+        "added_boxes": 6.125,
+        "lost_boxes": 2.9375,
+        "baseline_tracks_lost": 10.875,
+        "gained_perimeter": 17.75,
+        "sparse_rmse_m_s": 0.5907860108868893,
+        "grid_rmse_m_s": 0.6027250394748564,
+        "grid_gaps_rmse_m_s": 0.8493196368650954,
+        "grid_oracle_rmse_m_s": 0.46601582972024813,
+        "grid40_rmse_m_s": 0.5909054661105706
+      },
+      "gained": {
+        "n": 284,
+        "rmse_m_s": 0.5757026805632172
+      },
+      "gained_baseline_prediction": {
+        "n": 284,
+        "rmse_m_s": 0.571911381119386
+      },
+      "common_current": {
+        "n": 990,
+        "rmse_m_s": 0.5997744032921521
+      },
+      "common_baseline": {
+        "n": 990,
+        "rmse_m_s": 0.5997744032921521
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": 0.000967613522682223,
+        "bootstrap95": [
+          -0.0017703419696603704,
+          0.0036435005220045646
+        ],
+        "members_improved": 4
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.00277029688522739,
+        "bootstrap95": [
+          -0.006754968007716329,
+          0.01388670580304832
+        ],
+        "members_improved": 8
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": 0.0005249847290552875,
+        "bootstrap95": [
+          -0.002304598701641433,
+          0.003072432464876589
+        ],
+        "members_improved": 7
+      }
+    },
+    {
+      "condition": "dbr_t1_d10",
+      "means": {
+        "detected": 143.9375,
+        "tracked": 143.6875,
+        "accepted": 138.5,
+        "eligible": 101.4375,
+        "occupied_boxes": 80.3125,
+        "added_boxes": 9.875,
+        "lost_boxes": 3.75,
+        "baseline_tracks_lost": 20.5,
+        "gained_perimeter": 30.9375,
+        "sparse_rmse_m_s": 0.5847619971923471,
+        "grid_rmse_m_s": 0.6009114134915892,
+        "grid_gaps_rmse_m_s": 0.8406736029374919,
+        "grid_oracle_rmse_m_s": 0.46463185990475164,
+        "grid40_rmse_m_s": 0.5893111686161998
+      },
+      "gained": {
+        "n": 495,
+        "rmse_m_s": 0.5482373942462022
+      },
+      "gained_baseline_prediction": {
+        "n": 495,
+        "rmse_m_s": 0.5528307616928475
+      },
+      "common_current": {
+        "n": 673,
+        "rmse_m_s": 0.6348409287445279
+      },
+      "common_baseline": {
+        "n": 673,
+        "rmse_m_s": 0.6348409287445279
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": -0.0008460124605851119,
+        "bootstrap95": [
+          -0.004404909946450352,
+          0.002282718403715648
+        ],
+        "members_improved": 9
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": -0.005875737042376004,
+        "bootstrap95": [
+          -0.023920016406626003,
+          0.009222319678488588
+        ],
+        "members_improved": 8
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": -0.00106931276531547,
+        "bootstrap95": [
+          -0.005361905200899444,
+          0.002877779335121967
+        ],
+        "members_improved": 8
+      }
+    },
+    {
+      "condition": "dbr_t2_d3",
+      "means": {
+        "detected": 93.125,
+        "tracked": 93.0,
+        "accepted": 90.75,
+        "eligible": 67.375,
+        "occupied_boxes": 55.5625,
+        "added_boxes": 3.5,
+        "lost_boxes": 22.125,
+        "baseline_tracks_lost": 34.125,
+        "gained_perimeter": 10.5,
+        "sparse_rmse_m_s": 0.5290559708966318,
+        "grid_rmse_m_s": 0.6230439542501266,
+        "grid_gaps_rmse_m_s": 0.8682546576621475,
+        "grid_oracle_rmse_m_s": 0.5351557464024311,
+        "grid40_rmse_m_s": 0.6077718778439282
+      },
+      "gained": {
+        "n": 168,
+        "rmse_m_s": 0.5164615471515293
+      },
+      "gained_baseline_prediction": {
+        "n": 168,
+        "rmse_m_s": 0.5325683575650384
+      },
+      "common_current": {
+        "n": 513,
+        "rmse_m_s": 0.5360438178202948
+      },
+      "common_baseline": {
+        "n": 513,
+        "rmse_m_s": 0.5360438178202948
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": 0.021286528297952405,
+        "bootstrap95": [
+          0.00874747748237532,
+          0.03603248323189482
+        ],
+        "members_improved": 3
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.02170531768227954,
+        "bootstrap95": [
+          -0.008620954175885313,
+          0.05323423261064432
+        ],
+        "members_improved": 6
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": 0.01739139646241286,
+        "bootstrap95": [
+          0.011691435521465012,
+          0.02305778893469172
+        ],
+        "members_improved": 2
+      }
+    },
+    {
+      "condition": "dbr_t2_d10",
+      "means": {
+        "detected": 99.125,
+        "tracked": 98.875,
+        "accepted": 96.3125,
+        "eligible": 71.75,
+        "occupied_boxes": 57.9375,
+        "added_boxes": 5.0,
+        "lost_boxes": 21.25,
+        "baseline_tracks_lost": 36.1875,
+        "gained_perimeter": 16.9375,
+        "sparse_rmse_m_s": 0.5271978906904096,
+        "grid_rmse_m_s": 0.6213703878537032,
+        "grid_gaps_rmse_m_s": 0.877473068515964,
+        "grid_oracle_rmse_m_s": 0.5299570799973019,
+        "grid40_rmse_m_s": 0.6062858330133272
+      },
+      "gained": {
+        "n": 271,
+        "rmse_m_s": 0.5167913164409048
+      },
+      "gained_baseline_prediction": {
+        "n": 271,
+        "rmse_m_s": 0.5242174474922415
+      },
+      "common_current": {
+        "n": 430,
+        "rmse_m_s": 0.5304709853134895
+      },
+      "common_baseline": {
+        "n": 430,
+        "rmse_m_s": 0.5304709853134895
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": 0.019612961901528954,
+        "bootstrap95": [
+          0.007299909742707161,
+          0.03384485066747377
+        ],
+        "members_improved": 2
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.030923728536096123,
+        "bootstrap95": [
+          0.004054858131914725,
+          0.060314374601277455
+        ],
+        "members_improved": 4
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": 0.015905351631811872,
+        "bootstrap95": [
+          0.009972696756709644,
+          0.02183909642941228
+        ],
+        "members_improved": 1
+      }
+    },
+    {
+      "condition": "dbr_t5_d3",
+      "means": {
+        "detected": 37.9375,
+        "tracked": 37.9375,
+        "accepted": 37.0625,
+        "eligible": 26.875,
+        "occupied_boxes": 23.75,
+        "added_boxes": 1.4375,
+        "lost_boxes": 51.875,
+        "baseline_tracks_lost": 73.4375,
+        "gained_perimeter": 9.25,
+        "sparse_rmse_m_s": 0.524257379957399,
+        "grid_rmse_m_s": 0.7246597809806135,
+        "grid_gaps_rmse_m_s": 0.9367934429358552,
+        "grid_oracle_rmse_m_s": 0.7046731075704684,
+        "grid40_rmse_m_s": 0.7082844913787484
+      },
+      "gained": {
+        "n": 149,
+        "rmse_m_s": 0.4983936749214767
+      },
+      "gained_baseline_prediction": {
+        "n": 149,
+        "rmse_m_s": 0.5028776525442104
+      },
+      "common_current": {
+        "n": 78,
+        "rmse_m_s": 0.5754279949001936
+      },
+      "common_baseline": {
+        "n": 78,
+        "rmse_m_s": 0.5754279949001936
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": 0.12290235502843913,
+        "bootstrap95": [
+          0.09413507936625477,
+          0.1530431826587153
+        ],
+        "members_improved": 0
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.09024410295598731,
+        "bootstrap95": [
+          0.04810947106114926,
+          0.1334898165825237
+        ],
+        "members_improved": 2
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": 0.11790400999723313,
+        "bootstrap95": [
+          0.08813522963326115,
+          0.1497049550876172
+        ],
+        "members_improved": 0
+      }
+    },
+    {
+      "condition": "dbr_t5_d10",
+      "means": {
+        "detected": 40.0625,
+        "tracked": 40.0625,
+        "accepted": 39.0625,
+        "eligible": 28.625,
+        "occupied_boxes": 24.5,
+        "added_boxes": 1.6875,
+        "lost_boxes": 51.375,
+        "baseline_tracks_lost": 71.875,
+        "gained_perimeter": 9.5,
+        "sparse_rmse_m_s": 0.5167119305426515,
+        "grid_rmse_m_s": 0.7251093276188407,
+        "grid_gaps_rmse_m_s": 0.941238130027394,
+        "grid_oracle_rmse_m_s": 0.7010976688865085,
+        "grid40_rmse_m_s": 0.7098417025349415
+      },
+      "gained": {
+        "n": 152,
+        "rmse_m_s": 0.502381923128556
+      },
+      "gained_baseline_prediction": {
+        "n": 152,
+        "rmse_m_s": 0.5065265816508487
+      },
+      "common_current": {
+        "n": 89,
+        "rmse_m_s": 0.5442435667293671
+      },
+      "common_baseline": {
+        "n": 89,
+        "rmse_m_s": 0.5442435667293671
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": 0.12335190166666643,
+        "bootstrap95": [
+          0.09396066348640432,
+          0.15322592138590224
+        ],
+        "members_improved": 0
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.09468879004752617,
+        "bootstrap95": [
+          0.052219808931023376,
+          0.13817748358117618
+        ],
+        "members_improved": 2
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": 0.11946122115342621,
+        "bootstrap95": [
+          0.08880076063978344,
+          0.15331274666944636
+        ],
+        "members_improved": 0
+      }
+    },
+    {
+      "condition": "binary_t1",
+      "means": {
+        "detected": 153.4375,
+        "tracked": 153.0,
+        "accepted": 147.75,
+        "eligible": 107.8125,
+        "occupied_boxes": 83.0,
+        "added_boxes": 14.5625,
+        "lost_boxes": 5.75,
+        "baseline_tracks_lost": 31.9375,
+        "gained_perimeter": 48.625,
+        "sparse_rmse_m_s": 0.5830033998096082,
+        "grid_rmse_m_s": 0.5992047414327673,
+        "grid_gaps_rmse_m_s": 0.8376353075607958,
+        "grid_oracle_rmse_m_s": 0.4640777901557927,
+        "grid40_rmse_m_s": 0.5889359338605547
+      },
+      "gained": {
+        "n": 780,
+        "rmse_m_s": 0.5454409039006508
+      },
+      "gained_baseline_prediction": {
+        "n": 780,
+        "rmse_m_s": 0.5537081053215623
+      },
+      "common_current": {
+        "n": 422,
+        "rmse_m_s": 0.6637544196868896
+      },
+      "common_baseline": {
+        "n": 422,
+        "rmse_m_s": 0.6637544196868896
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": -0.0025526845194070863,
+        "bootstrap95": [
+          -0.005711104521702613,
+          0.0002922645349295119
+        ],
+        "members_improved": 11
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": -0.008914032419072022,
+        "bootstrap95": [
+          -0.028481768204350316,
+          0.00675158947182105
+        ],
+        "members_improved": 8
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": -0.0014445475209606436,
+        "bootstrap95": [
+          -0.005864893537515543,
+          0.0026742129754108576
+        ],
+        "members_improved": 10
+      }
+    },
+    {
+      "condition": "binary_t2",
+      "means": {
+        "detected": 106.125,
+        "tracked": 105.9375,
+        "accepted": 103.0,
+        "eligible": 76.8125,
+        "occupied_boxes": 61.25,
+        "added_boxes": 8.0,
+        "lost_boxes": 20.9375,
+        "baseline_tracks_lost": 40.1875,
+        "gained_perimeter": 26.0,
+        "sparse_rmse_m_s": 0.5331180870124034,
+        "grid_rmse_m_s": 0.6210212260856834,
+        "grid_gaps_rmse_m_s": 0.8658209224350415,
+        "grid_oracle_rmse_m_s": 0.5266429753834239,
+        "grid40_rmse_m_s": 0.6082502026895396
+      },
+      "gained": {
+        "n": 416,
+        "rmse_m_s": 0.5284757795410685
+      },
+      "gained_baseline_prediction": {
+        "n": 416,
+        "rmse_m_s": 0.5432441955353513
+      },
+      "common_current": {
+        "n": 306,
+        "rmse_m_s": 0.542456945229386
+      },
+      "common_baseline": {
+        "n": 306,
+        "rmse_m_s": 0.542456945229386
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": 0.01926380013350911,
+        "bootstrap95": [
+          0.008625695589860104,
+          0.03309252148817026
+        ],
+        "members_improved": 1
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.019271582455173623,
+        "bootstrap95": [
+          -0.007753747700435163,
+          0.049685899241290264
+        ],
+        "members_improved": 6
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": 0.017869721308024264,
+        "bootstrap95": [
+          0.010234139811654396,
+          0.027436036165741008
+        ],
+        "members_improved": 1
+      }
+    },
+    {
+      "condition": "binary_t5",
+      "means": {
+        "detected": 42.25,
+        "tracked": 42.25,
+        "accepted": 41.375,
+        "eligible": 30.5,
+        "occupied_boxes": 25.9375,
+        "added_boxes": 2.1875,
+        "lost_boxes": 50.4375,
+        "baseline_tracks_lost": 71.1875,
+        "gained_perimeter": 10.6875,
+        "sparse_rmse_m_s": 0.5192631225630009,
+        "grid_rmse_m_s": 0.7240988167410431,
+        "grid_gaps_rmse_m_s": 0.9363494040063577,
+        "grid_oracle_rmse_m_s": 0.691795278548129,
+        "grid40_rmse_m_s": 0.7086623219843262
+      },
+      "gained": {
+        "n": 171,
+        "rmse_m_s": 0.5276110344883587
+      },
+      "gained_baseline_prediction": {
+        "n": 171,
+        "rmse_m_s": 0.535219191325842
+      },
+      "common_current": {
+        "n": 67,
+        "rmse_m_s": 0.5643322526280149
+      },
+      "common_baseline": {
+        "n": 67,
+        "rmse_m_s": 0.5643322526280149
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": 0.12234139078886887,
+        "bootstrap95": [
+          0.0925111295999045,
+          0.1525861516045397
+        ],
+        "members_improved": 0
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.08980006402648974,
+        "bootstrap95": [
+          0.0503209258685321,
+          0.1297638344178801
+        ],
+        "members_improved": 2
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": 0.11828184060281088,
+        "bootstrap95": [
+          0.08624870185753272,
+          0.15362345948929798
+        ],
+        "members_improved": 0
+      }
+    },
+    {
+      "condition": "union_dbr_t1_d3",
+      "means": {
+        "detected": 137.0625,
+        "tracked": 136.8125,
+        "accepted": 131.3125,
+        "eligible": 97.125,
+        "occupied_boxes": 76.375,
+        "added_boxes": 2.4375,
+        "lost_boxes": 0.25,
+        "baseline_tracks_lost": 0.25,
+        "gained_perimeter": 6.375,
+        "sparse_rmse_m_s": 0.5802477388989684,
+        "grid_rmse_m_s": 0.6015360096207102,
+        "grid_gaps_rmse_m_s": 0.8520906370406565,
+        "grid_oracle_rmse_m_s": 0.4676901356860719,
+        "grid40_rmse_m_s": 0.5895349221499011
+      },
+      "gained": {
+        "n": 102,
+        "rmse_m_s": 0.5582228954153476
+      },
+      "gained_baseline_prediction": {
+        "n": 102,
+        "rmse_m_s": 0.5430669281399858
+      },
+      "common_current": {
+        "n": 1452,
+        "rmse_m_s": 0.5787531131943628
+      },
+      "common_baseline": {
+        "n": 1452,
+        "rmse_m_s": 0.5787531131943628
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": -0.00022141633146408046,
+        "bootstrap95": [
+          -0.0018759902916896433,
+          0.0015138799883271917
+        ],
+        "members_improved": 10
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.005541297060788604,
+        "bootstrap95": [
+          -0.003224038627453859,
+          0.01593089328181518
+        ],
+        "members_improved": 6
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": -0.0008455592316140709,
+        "bootstrap95": [
+          -0.002911053302226222,
+          0.0012700885744665665
+        ],
+        "members_improved": 10
+      }
+    },
+    {
+      "condition": "union_dbr_t1_d10",
+      "means": {
+        "detected": 141.25,
+        "tracked": 140.9375,
+        "accepted": 135.5,
+        "eligible": 99.6875,
+        "occupied_boxes": 77.5,
+        "added_boxes": 3.5625,
+        "lost_boxes": 0.25,
+        "baseline_tracks_lost": 0.25,
+        "gained_perimeter": 8.9375,
+        "sparse_rmse_m_s": 0.5795953463715959,
+        "grid_rmse_m_s": 0.6009015784252525,
+        "grid_gaps_rmse_m_s": 0.8506208511389107,
+        "grid_oracle_rmse_m_s": 0.4646456872787099,
+        "grid40_rmse_m_s": 0.5885873441624101
+      },
+      "gained": {
+        "n": 143,
+        "rmse_m_s": 0.5603637146409279
+      },
+      "gained_baseline_prediction": {
+        "n": 143,
+        "rmse_m_s": 0.5538317476533264
+      },
+      "common_current": {
+        "n": 1452,
+        "rmse_m_s": 0.5787531131943628
+      },
+      "common_baseline": {
+        "n": 1452,
+        "rmse_m_s": 0.5787531131943628
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": -0.0008558475269218255,
+        "bootstrap95": [
+          -0.0026509458216238137,
+          0.0010102745858538381
+        ],
+        "members_improved": 12
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.004071511159042786,
+        "bootstrap95": [
+          -0.003315198856096473,
+          0.013044958182749202
+        ],
+        "members_improved": 6
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": -0.0017931372191052133,
+        "bootstrap95": [
+          -0.0038792739430239284,
+          -2.3249173381037392e-05
+        ],
+        "members_improved": 10
+      }
+    },
+    {
+      "condition": "union_dbr_t2_d3",
+      "means": {
+        "detected": 130.6875,
+        "tracked": 130.4375,
+        "accepted": 125.125,
+        "eligible": 92.125,
+        "occupied_boxes": 74.4375,
+        "added_boxes": 0.3125,
+        "lost_boxes": 0.0625,
+        "baseline_tracks_lost": 0.0625,
+        "gained_perimeter": 1.1875,
+        "sparse_rmse_m_s": 0.5808085337376445,
+        "grid_rmse_m_s": 0.6016627627196424,
+        "grid_gaps_rmse_m_s": 0.8473821020863945,
+        "grid_oracle_rmse_m_s": 0.4721161912726995,
+        "grid40_rmse_m_s": 0.5902725528001773
+      },
+      "gained": {
+        "n": 19,
+        "rmse_m_s": 0.5566912465411366
+      },
+      "gained_baseline_prediction": {
+        "n": 19,
+        "rmse_m_s": 0.5709180368805636
+      },
+      "common_current": {
+        "n": 1455,
+        "rmse_m_s": 0.5798483736119301
+      },
+      "common_baseline": {
+        "n": 1455,
+        "rmse_m_s": 0.5798483736119301
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": -9.466323253193992e-05,
+        "bootstrap95": [
+          -0.0006046743265297916,
+          0.0004014891305485125
+        ],
+        "members_improved": 8
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.0008327621065266147,
+        "bootstrap95": [
+          -0.0012005337160119068,
+          0.002865147537936058
+        ],
+        "members_improved": 5
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": -0.00010792858133795713,
+        "bootstrap95": [
+          -0.0009398918843815422,
+          0.000506101426332202
+        ],
+        "members_improved": 7
+      }
+    },
+    {
+      "condition": "union_dbr_t2_d10",
+      "means": {
+        "detected": 132.625,
+        "tracked": 132.3125,
+        "accepted": 126.9375,
+        "eligible": 93.6875,
+        "occupied_boxes": 75.0,
+        "added_boxes": 0.9375,
+        "lost_boxes": 0.125,
+        "baseline_tracks_lost": 0.125,
+        "gained_perimeter": 2.8125,
+        "sparse_rmse_m_s": 0.5788543587572905,
+        "grid_rmse_m_s": 0.6015296327288323,
+        "grid_gaps_rmse_m_s": 0.8477457702669077,
+        "grid_oracle_rmse_m_s": 0.47024012564571505,
+        "grid40_rmse_m_s": 0.5903252215907516
+      },
+      "gained": {
+        "n": 45,
+        "rmse_m_s": 0.49543611257537984
+      },
+      "gained_baseline_prediction": {
+        "n": 45,
+        "rmse_m_s": 0.5035370509983513
+      },
+      "common_current": {
+        "n": 1454,
+        "rmse_m_s": 0.5799713846557765
+      },
+      "common_baseline": {
+        "n": 1454,
+        "rmse_m_s": 0.5799713846557765
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": -0.00022779322334201546,
+        "bootstrap95": [
+          -0.001163872251191116,
+          0.0007215749861792383
+        ],
+        "members_improved": 10
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.0011964302870397722,
+        "bootstrap95": [
+          -0.0008886350471887265,
+          0.003340420481333686
+        ],
+        "members_improved": 7
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": -5.525979076363707e-05,
+        "bootstrap95": [
+          -0.0014430210546253527,
+          0.0013186145531123663
+        ],
+        "members_improved": 9
+      }
+    },
+    {
+      "condition": "union_dbr_t5_d3",
+      "means": {
+        "detected": 129.5625,
+        "tracked": 129.3125,
+        "accepted": 124.125,
+        "eligible": 91.3125,
+        "occupied_boxes": 74.1875,
+        "added_boxes": 0.0,
+        "lost_boxes": 0.0,
+        "baseline_tracks_lost": 0.0,
+        "gained_perimeter": 0.3125,
+        "sparse_rmse_m_s": 0.5814328458247561,
+        "grid_rmse_m_s": 0.6017136306210011,
+        "grid_gaps_rmse_m_s": 0.8468941947282931,
+        "grid_oracle_rmse_m_s": 0.473720802686172,
+        "grid40_rmse_m_s": 0.5904162980459186
+      },
+      "gained": {
+        "n": 5,
+        "rmse_m_s": 0.3537697420602568
+      },
+      "gained_baseline_prediction": {
+        "n": 5,
+        "rmse_m_s": 0.353540730534765
+      },
+      "common_current": {
+        "n": 1456,
+        "rmse_m_s": 0.5808129648368625
+      },
+      "common_baseline": {
+        "n": 1456,
+        "rmse_m_s": 0.5808129648368625
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": -4.37953311731229e-05,
+        "bootstrap95": [
+          -0.0005216294928390569,
+          0.00031496477044864
+        ],
+        "members_improved": 2
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.000344854748425133,
+        "bootstrap95": [
+          -0.0002491872867282502,
+          0.001099267800565469
+        ],
+        "members_improved": 1
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": 3.581666440331116e-05,
+        "bootstrap95": [
+          -0.00039977343567176166,
+          0.000495524760680488
+        ],
+        "members_improved": 2
+      }
+    },
+    {
+      "condition": "union_dbr_t5_d10",
+      "means": {
+        "detected": 129.75,
+        "tracked": 129.5,
+        "accepted": 124.3125,
+        "eligible": 91.4375,
+        "occupied_boxes": 74.1875,
+        "added_boxes": 0.0,
+        "lost_boxes": 0.0,
+        "baseline_tracks_lost": 0.0,
+        "gained_perimeter": 0.4375,
+        "sparse_rmse_m_s": 0.5813942290371836,
+        "grid_rmse_m_s": 0.6015511692608766,
+        "grid_gaps_rmse_m_s": 0.8468252901983275,
+        "grid_oracle_rmse_m_s": 0.47313425853361846,
+        "grid40_rmse_m_s": 0.5901471301936929
+      },
+      "gained": {
+        "n": 7,
+        "rmse_m_s": 0.4180564179947915
+      },
+      "gained_baseline_prediction": {
+        "n": 7,
+        "rmse_m_s": 0.44659269132965274
+      },
+      "common_current": {
+        "n": 1456,
+        "rmse_m_s": 0.5808129648368625
+      },
+      "common_baseline": {
+        "n": 1456,
+        "rmse_m_s": 0.5808129648368625
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": -0.00020625669129774316,
+        "bootstrap95": [
+          -0.000877955153527243,
+          0.000239307433513955
+        ],
+        "members_improved": 4
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.00027595021845957385,
+        "bootstrap95": [
+          -0.00021867286906084027,
+          0.0010127203919301914
+        ],
+        "members_improved": 3
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": -0.00023335118782229908,
+        "bootstrap95": [
+          -0.0009796790210094845,
+          0.00031233590083421664
+        ],
+        "members_improved": 4
+      }
+    },
+    {
+      "condition": "union_binary_t1",
+      "means": {
+        "detected": 147.8125,
+        "tracked": 147.375,
+        "accepted": 141.8125,
+        "eligible": 104.0625,
+        "occupied_boxes": 79.5625,
+        "added_boxes": 5.625,
+        "lost_boxes": 0.25,
+        "baseline_tracks_lost": 0.3125,
+        "gained_perimeter": 13.3125,
+        "sparse_rmse_m_s": 0.5761571146383201,
+        "grid_rmse_m_s": 0.599957592234189,
+        "grid_gaps_rmse_m_s": 0.8460309188500459,
+        "grid_oracle_rmse_m_s": 0.4598178113337259,
+        "grid40_rmse_m_s": 0.5893242669479278
+      },
+      "gained": {
+        "n": 214,
+        "rmse_m_s": 0.5377479366387191
+      },
+      "gained_baseline_prediction": {
+        "n": 214,
+        "rmse_m_s": 0.5458619831127848
+      },
+      "common_current": {
+        "n": 1451,
+        "rmse_m_s": 0.5787887910881265
+      },
+      "common_baseline": {
+        "n": 1451,
+        "rmse_m_s": 0.5787887910881265
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": -0.0017998337179853455,
+        "bootstrap95": [
+          -0.0037184865815352137,
+          -0.0001021764510005124
+        ],
+        "members_improved": 9
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": -0.0005184211298219776,
+        "bootstrap95": [
+          -0.008564525844482676,
+          0.006005842720553791
+        ],
+        "members_improved": 5
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": -0.0010562144335874886,
+        "bootstrap95": [
+          -0.0036555404127780705,
+          0.001140909150044505
+        ],
+        "members_improved": 10
+      }
+    },
+    {
+      "condition": "union_binary_t2",
+      "means": {
+        "detected": 136.5625,
+        "tracked": 136.25,
+        "accepted": 130.6875,
+        "eligible": 96.8125,
+        "occupied_boxes": 76.125,
+        "added_boxes": 2.1875,
+        "lost_boxes": 0.25,
+        "baseline_tracks_lost": 0.25,
+        "gained_perimeter": 6.0625,
+        "sparse_rmse_m_s": 0.574663284019817,
+        "grid_rmse_m_s": 0.6013653978119804,
+        "grid_gaps_rmse_m_s": 0.8491582412600005,
+        "grid_oracle_rmse_m_s": 0.4681079045308645,
+        "grid40_rmse_m_s": 0.5903055214154305
+      },
+      "gained": {
+        "n": 97,
+        "rmse_m_s": 0.48664706725194573
+      },
+      "gained_baseline_prediction": {
+        "n": 97,
+        "rmse_m_s": 0.5002638192146761
+      },
+      "common_current": {
+        "n": 1452,
+        "rmse_m_s": 0.5787531131943628
+      },
+      "common_baseline": {
+        "n": 1452,
+        "rmse_m_s": 0.5787531131943628
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": -0.0003920281401939285,
+        "bootstrap95": [
+          -0.0015796399837077666,
+          0.0007929514811274973
+        ],
+        "members_improved": 9
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.002608901280132553,
+        "bootstrap95": [
+          -0.0008320651717351513,
+          0.006085854329708543
+        ],
+        "members_improved": 5
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": -7.495996608475677e-05,
+        "bootstrap95": [
+          -0.0014800922923093613,
+          0.001232543870926181
+        ],
+        "members_improved": 7
+      }
+    },
+    {
+      "condition": "union_binary_t5",
+      "means": {
+        "detected": 129.875,
+        "tracked": 129.625,
+        "accepted": 124.375,
+        "eligible": 91.5,
+        "occupied_boxes": 74.3125,
+        "added_boxes": 0.1875,
+        "lost_boxes": 0.0625,
+        "baseline_tracks_lost": 0.0625,
+        "gained_perimeter": 0.5625,
+        "sparse_rmse_m_s": 0.5810408580342274,
+        "grid_rmse_m_s": 0.6017854951310883,
+        "grid_gaps_rmse_m_s": 0.8468550255694174,
+        "grid_oracle_rmse_m_s": 0.47339466148168996,
+        "grid40_rmse_m_s": 0.5905144609679474
+      },
+      "gained": {
+        "n": 9,
+        "rmse_m_s": 0.334048599099205
+      },
+      "gained_baseline_prediction": {
+        "n": 9,
+        "rmse_m_s": 0.3553265843815649
+      },
+      "common_current": {
+        "n": 1455,
+        "rmse_m_s": 0.5809363494961555
+      },
+      "common_baseline": {
+        "n": 1455,
+        "rmse_m_s": 0.5809363494961555
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": 2.8069178913923964e-05,
+        "bootstrap95": [
+          -0.0006158787666461021,
+          0.0006922177986574838
+        ],
+        "members_improved": 4
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.0003056855895495342,
+        "bootstrap95": [
+          -0.0007287718497352644,
+          0.00154663366764279
+        ],
+        "members_improved": 5
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": 0.00013397958643209668,
+        "bootstrap95": [
+          -0.0005861689444629642,
+          0.001013868139407529
+        ],
+        "members_improved": 4
+      }
+    },
+    {
+      "condition": "union_dbr_all",
+      "means": {
+        "detected": 144.8125,
+        "tracked": 144.4375,
+        "accepted": 138.8125,
+        "eligible": 102.125,
+        "occupied_boxes": 78.25,
+        "added_boxes": 4.3125,
+        "lost_boxes": 0.25,
+        "baseline_tracks_lost": 0.3125,
+        "gained_perimeter": 11.4375,
+        "sparse_rmse_m_s": 0.57847238385197,
+        "grid_rmse_m_s": 0.6004913894002355,
+        "grid_gaps_rmse_m_s": 0.8515167818601197,
+        "grid_oracle_rmse_m_s": 0.4621343249190927,
+        "grid40_rmse_m_s": 0.5883265604918564
+      },
+      "gained": {
+        "n": 183,
+        "rmse_m_s": 0.555032324673422
+      },
+      "gained_baseline_prediction": {
+        "n": 183,
+        "rmse_m_s": 0.5524434090693046
+      },
+      "common_current": {
+        "n": 1451,
+        "rmse_m_s": 0.578740128075199
+      },
+      "common_baseline": {
+        "n": 1451,
+        "rmse_m_s": 0.578740128075199
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": -0.0012660365519387984,
+        "bootstrap95": [
+          -0.0034285493757177684,
+          0.0008338946694400516
+        ],
+        "members_improved": 12
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.004967441880251798,
+        "bootstrap95": [
+          -0.0029603631287105775,
+          0.014361658571307723
+        ],
+        "members_improved": 7
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": -0.0020539208896587606,
+        "bootstrap95": [
+          -0.0045242410098081925,
+          6.109669944981676e-05
+        ],
+        "members_improved": 10
+      }
+    },
+    {
+      "condition": "union_binary_all",
+      "means": {
+        "detected": 151.4375,
+        "tracked": 151.0,
+        "accepted": 145.375,
+        "eligible": 106.8125,
+        "occupied_boxes": 80.3125,
+        "added_boxes": 6.375,
+        "lost_boxes": 0.25,
+        "baseline_tracks_lost": 0.3125,
+        "gained_perimeter": 16.0625,
+        "sparse_rmse_m_s": 0.5748322001146567,
+        "grid_rmse_m_s": 0.5994561979718597,
+        "grid_gaps_rmse_m_s": 0.8466797060973208,
+        "grid_oracle_rmse_m_s": 0.45710347122467704,
+        "grid40_rmse_m_s": 0.5888114016449669
+      },
+      "gained": {
+        "n": 258,
+        "rmse_m_s": 0.5357368820056471
+      },
+      "gained_baseline_prediction": {
+        "n": 258,
+        "rmse_m_s": 0.5459629743316244
+      },
+      "common_current": {
+        "n": 1451,
+        "rmse_m_s": 0.5787887910881265
+      },
+      "common_baseline": {
+        "n": 1451,
+        "rmse_m_s": 0.5787887910881265
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": -0.002301227980314624,
+        "bootstrap95": [
+          -0.0044524479515456695,
+          -0.0004015527308954903
+        ],
+        "members_improved": 12
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.00013036611745285975,
+        "bootstrap95": [
+          -0.00836554692419988,
+          0.007342686809922318
+        ],
+        "members_improved": 6
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": -0.001569079736548365,
+        "bootstrap95": [
+          -0.004391747597286799,
+          0.0008541473904161927
+        ],
+        "members_improved": 11
+      }
+    },
+    {
+      "condition": "union_all",
+      "means": {
+        "detected": 153.1875,
+        "tracked": 152.75,
+        "accepted": 147.125,
+        "eligible": 107.9375,
+        "occupied_boxes": 80.4375,
+        "added_boxes": 6.625,
+        "lost_boxes": 0.375,
+        "baseline_tracks_lost": 0.4375,
+        "gained_perimeter": 17.375,
+        "sparse_rmse_m_s": 0.5737899806153886,
+        "grid_rmse_m_s": 0.5994799579479984,
+        "grid_gaps_rmse_m_s": 0.8470161184488606,
+        "grid_oracle_rmse_m_s": 0.4564456656176596,
+        "grid40_rmse_m_s": 0.588995220544705
+      },
+      "gained": {
+        "n": 278,
+        "rmse_m_s": 0.5293393160745536
+      },
+      "gained_baseline_prediction": {
+        "n": 278,
+        "rmse_m_s": 0.5378765559480414
+      },
+      "common_current": {
+        "n": 1449,
+        "rmse_m_s": 0.5791225817493038
+      },
+      "common_baseline": {
+        "n": 1449,
+        "rmse_m_s": 0.5791225817493038
+      },
+      "max_common_velocity_difference_m_s": 0.0,
+      "paired_grid": {
+        "n": 16,
+        "mean_change_m_s": -0.0022774680041758866,
+        "bootstrap95": [
+          -0.004399609256546424,
+          -0.0003759254363130234
+        ],
+        "members_improved": 12
+      },
+      "paired_grid_gaps": {
+        "n": 16,
+        "mean_change_m_s": 0.00046677846899265824,
+        "bootstrap95": [
+          -0.007574397173487357,
+          0.0072955871039620465
+        ],
+        "members_improved": 6
+      },
+      "paired_grid40": {
+        "n": 16,
+        "mean_change_m_s": -0.0013852608368102662,
+        "bootstrap95": [
+          -0.0041114963568736635,
+          0.0008520942231652627
+        ],
+        "members_improved": 10
+      }
+    }
+  ],
+  "members": 16,
+  "weighting": "Equal member means; gained/common subset RMSE pooled over vectors; paired bootstrap over 16 members",
+  "limitation": "Exploratory, one parameter environment, same synthetic pairs as experiment 1, no evolution or independent holdout; fixed IDW reconstruction only"
+}

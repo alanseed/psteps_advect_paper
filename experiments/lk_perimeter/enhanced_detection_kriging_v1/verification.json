@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "members": 16,
+  "conditions": 22,
+  "models": 2,
+  "evaluations": 704,
+  "independent_direct_augmented_checks": 8,
+  "max_direct_vs_lookup_difference_m_s": 3.0880188086612748e-06,
+  "all_payload_hashes_and_prediction_rmse_verified": true
+}

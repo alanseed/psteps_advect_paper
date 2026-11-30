@@ -1,0 +1,14 @@
+{
+  "config_sha256": "dac6e894847a3394712abec1f2c5ad5a781a3cb30e1242e965d33f99f62c112b",
+  "sources": {
+    "/home/alanseed/alan/psteps_advect_perimeter/scripts/analyse_detection_kriging.py": "38dd1f0682890ef5b37524b0956b7fad95f6b908fd6ec6a668da8cedbc03e1bc",
+    "/home/alanseed/alan/psteps_advect_perimeter/src/psteps_advect/e2_sources.py": "a00ef8ea29b7480ef883530704e93a26b0d7c6e2c5e2ac4b968d99050c8efdc9",
+    "/home/alanseed/alan/psteps_advect_perimeter/src/psteps_advect/perimeter_experiment.py": "6d0af56cc6a0285f741b22ee2532d29e633078d223e6c60dbea0fe35a2aad939",
+    "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/advection/_kriging.py": "f3172f9375288880e3ca1dab7109bf36bddb76ddf5e992a336868076bbfc43e9"
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pysteps-param": "2.0.post1.dev10+gb67c30833"
+  }
+}

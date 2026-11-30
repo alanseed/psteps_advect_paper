@@ -1,0 +1,467 @@
+{
+  "conditions": [
+    {
+      "threshold_mm_h": 1.0,
+      "contrast_dbr": 0.1,
+      "members": 16,
+      "means": {
+        "detected": 129.0625,
+        "detected_perimeter": 127.5625,
+        "eligible": 91.0,
+        "perimeter_eligible": 89.8125,
+        "gained_perimeter": 0.0,
+        "occupied_boxes": 74.1875,
+        "added_boxes_vs_control": 0.0,
+        "lost_boxes_vs_control": 0.0,
+        "gained_perimeter_new_boxes": 0.0,
+        "added_boxes_vs_original": 0.0,
+        "control_tracks_lost": 0.0,
+        "gained_farther_than_5km": 0.0,
+        "rmse_m_s": 0.5820743110941861,
+        "median_m_s": 0.4574764874647359,
+        "p90_m_s": 0.8773041877482345
+      },
+      "paired_rmse_change_m_s": 0.0,
+      "paired_rmse_change_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "gained": {
+        "n": 0,
+        "rmse_m_s": null
+      },
+      "gained_control_idw": {
+        "n": 0,
+        "rmse_m_s": null
+      },
+      "counterfactual_weak": {
+        "n": 0,
+        "rmse_m_s": null
+      },
+      "counterfactual_strong_matched": {
+        "n": 0,
+        "rmse_m_s": null
+      },
+      "common_current": {
+        "n": 1456,
+        "rmse_m_s": 0.5808129648368625
+      },
+      "common_control": {
+        "n": 1456,
+        "rmse_m_s": 0.5808129648368625
+      }
+    },
+    {
+      "threshold_mm_h": 1.0,
+      "contrast_dbr": 3.0,
+      "members": 16,
+      "means": {
+        "detected": 137.875,
+        "detected_perimeter": 136.875,
+        "eligible": 97.8125,
+        "perimeter_eligible": 97.0625,
+        "gained_perimeter": 17.75,
+        "occupied_boxes": 77.25,
+        "added_boxes_vs_control": 6.1875,
+        "lost_boxes_vs_control": 3.125,
+        "gained_perimeter_new_boxes": 5.25,
+        "added_boxes_vs_original": 6.1875,
+        "control_tracks_lost": 11.0625,
+        "gained_farther_than_5km": 5.0,
+        "rmse_m_s": 0.617419648566156,
+        "median_m_s": 0.4854516817865087,
+        "p90_m_s": 0.9331464667538147
+      },
+      "paired_rmse_change_m_s": 0.03534533747197008,
+      "paired_rmse_change_bootstrap95": [
+        0.021713176310582238,
+        0.05128399111473148
+      ],
+      "gained": {
+        "n": 284,
+        "rmse_m_s": 0.6091531047458857
+      },
+      "gained_control_idw": {
+        "n": 284,
+        "rmse_m_s": 0.5723432028506625
+      },
+      "counterfactual_weak": {
+        "n": 284,
+        "rmse_m_s": 0.57905214100363
+      },
+      "counterfactual_strong_matched": {
+        "n": 284,
+        "rmse_m_s": 0.6091531047458857
+      },
+      "common_current": {
+        "n": 987,
+        "rmse_m_s": 0.6232220096051404
+      },
+      "common_control": {
+        "n": 987,
+        "rmse_m_s": 0.5909393568916386
+      }
+    },
+    {
+      "threshold_mm_h": 1.0,
+      "contrast_dbr": 10.0,
+      "members": 16,
+      "means": {
+        "detected": 143.9375,
+        "detected_perimeter": 143.3125,
+        "eligible": 101.4375,
+        "perimeter_eligible": 100.9375,
+        "gained_perimeter": 31.125,
+        "occupied_boxes": 80.25,
+        "added_boxes_vs_control": 10.1875,
+        "lost_boxes_vs_control": 4.125,
+        "gained_perimeter_new_boxes": 8.0,
+        "added_boxes_vs_original": 10.1875,
+        "control_tracks_lost": 20.875,
+        "gained_farther_than_5km": 7.9375,
+        "rmse_m_s": 0.6676472533351587,
+        "median_m_s": 0.5171866938291325,
+        "p90_m_s": 1.015712751796916
+      },
+      "paired_rmse_change_m_s": 0.08557294224097264,
+      "paired_rmse_change_bootstrap95": [
+        0.06553372856101675,
+        0.10691963531626808
+      ],
+      "gained": {
+        "n": 498,
+        "rmse_m_s": 0.6205540625295879
+      },
+      "gained_control_idw": {
+        "n": 498,
+        "rmse_m_s": 0.5551563465789972
+      },
+      "counterfactual_weak": {
+        "n": 498,
+        "rmse_m_s": 0.5534860025926754
+      },
+      "counterfactual_strong_matched": {
+        "n": 498,
+        "rmse_m_s": 0.6205540625295879
+      },
+      "common_current": {
+        "n": 669,
+        "rmse_m_s": 0.7174692870311963
+      },
+      "common_control": {
+        "n": 669,
+        "rmse_m_s": 0.6273811840545183
+      }
+    },
+    {
+      "threshold_mm_h": 2.0,
+      "contrast_dbr": 0.1,
+      "members": 16,
+      "means": {
+        "detected": 87.375,
+        "detected_perimeter": 86.875,
+        "eligible": 62.4375,
+        "perimeter_eligible": 62.0,
+        "gained_perimeter": 0.0,
+        "occupied_boxes": 52.9375,
+        "added_boxes_vs_control": 0.0,
+        "lost_boxes_vs_control": 0.0,
+        "gained_perimeter_new_boxes": 0.0,
+        "added_boxes_vs_original": 4.5,
+        "control_tracks_lost": 0.0,
+        "gained_farther_than_5km": 0.0,
+        "rmse_m_s": 0.5959150505508231,
+        "median_m_s": 0.45926777032696714,
+        "p90_m_s": 0.9107857002107391
+      },
+      "paired_rmse_change_m_s": 0.0,
+      "paired_rmse_change_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "gained": {
+        "n": 0,
+        "rmse_m_s": null
+      },
+      "gained_control_idw": {
+        "n": 0,
+        "rmse_m_s": null
+      },
+      "counterfactual_weak": {
+        "n": 0,
+        "rmse_m_s": null
+      },
+      "counterfactual_strong_matched": {
+        "n": 0,
+        "rmse_m_s": null
+      },
+      "common_current": {
+        "n": 999,
+        "rmse_m_s": 0.6023202931097231
+      },
+      "common_control": {
+        "n": 999,
+        "rmse_m_s": 0.6023202931097231
+      }
+    },
+    {
+      "threshold_mm_h": 2.0,
+      "contrast_dbr": 3.0,
+      "members": 16,
+      "means": {
+        "detected": 93.125,
+        "detected_perimeter": 92.625,
+        "eligible": 66.375,
+        "perimeter_eligible": 66.0,
+        "gained_perimeter": 12.125,
+        "occupied_boxes": 54.625,
+        "added_boxes_vs_control": 4.8125,
+        "lost_boxes_vs_control": 3.125,
+        "gained_perimeter_new_boxes": 3.6875,
+        "added_boxes_vs_original": 3.6875,
+        "control_tracks_lost": 8.25,
+        "gained_farther_than_5km": 2.75,
+        "rmse_m_s": 0.6517880606852227,
+        "median_m_s": 0.5066943388107845,
+        "p90_m_s": 0.9669400236723606
+      },
+      "paired_rmse_change_m_s": 0.0558730101343996,
+      "paired_rmse_change_bootstrap95": [
+        0.03811244038131286,
+        0.07319783437595125
+      ],
+      "gained": {
+        "n": 194,
+        "rmse_m_s": 0.6168960508640522
+      },
+      "gained_control_idw": {
+        "n": 194,
+        "rmse_m_s": 0.5934620454720229
+      },
+      "counterfactual_weak": {
+        "n": 194,
+        "rmse_m_s": 0.5691112736654297
+      },
+      "counterfactual_strong_matched": {
+        "n": 194,
+        "rmse_m_s": 0.6168960508640522
+      },
+      "common_current": {
+        "n": 639,
+        "rmse_m_s": 0.6904736677849319
+      },
+      "common_control": {
+        "n": 639,
+        "rmse_m_s": 0.6300757209379456
+      }
+    },
+    {
+      "threshold_mm_h": 2.0,
+      "contrast_dbr": 10.0,
+      "members": 16,
+      "means": {
+        "detected": 99.125,
+        "detected_perimeter": 98.875,
+        "eligible": 70.6875,
+        "perimeter_eligible": 70.5,
+        "gained_perimeter": 21.625,
+        "occupied_boxes": 57.0,
+        "added_boxes_vs_control": 8.25,
+        "lost_boxes_vs_control": 4.1875,
+        "gained_perimeter_new_boxes": 6.625,
+        "added_boxes_vs_original": 5.1875,
+        "control_tracks_lost": 13.5,
+        "gained_farther_than_5km": 4.6875,
+        "rmse_m_s": 0.7453780295886931,
+        "median_m_s": 0.5733129453762311,
+        "p90_m_s": 1.097790347842695
+      },
+      "paired_rmse_change_m_s": 0.1494629790378702,
+      "paired_rmse_change_bootstrap95": [
+        0.12296181061026333,
+        0.17496366781604114
+      ],
+      "gained": {
+        "n": 346,
+        "rmse_m_s": 0.681388176881827
+      },
+      "gained_control_idw": {
+        "n": 346,
+        "rmse_m_s": 0.5747344357148663
+      },
+      "counterfactual_weak": {
+        "n": 346,
+        "rmse_m_s": 0.5738754518120289
+      },
+      "counterfactual_strong_matched": {
+        "n": 346,
+        "rmse_m_s": 0.681388176881827
+      },
+      "common_current": {
+        "n": 479,
+        "rmse_m_s": 0.8307233339647129
+      },
+      "common_control": {
+        "n": 479,
+        "rmse_m_s": 0.6524195418372387
+      }
+    },
+    {
+      "threshold_mm_h": 5.0,
+      "contrast_dbr": 0.1,
+      "members": 16,
+      "means": {
+        "detected": 34.6875,
+        "detected_perimeter": 34.625,
+        "eligible": 23.875,
+        "perimeter_eligible": 23.8125,
+        "gained_perimeter": 0.0,
+        "occupied_boxes": 21.3125,
+        "added_boxes_vs_control": 0.0,
+        "lost_boxes_vs_control": 0.0,
+        "gained_perimeter_new_boxes": 0.0,
+        "added_boxes_vs_original": 1.1875,
+        "control_tracks_lost": 0.0,
+        "gained_farther_than_5km": 0.0,
+        "rmse_m_s": 0.6559302043209219,
+        "median_m_s": 0.4880456731306848,
+        "p90_m_s": 0.9870123843180794
+      },
+      "paired_rmse_change_m_s": 0.0,
+      "paired_rmse_change_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "gained": {
+        "n": 0,
+        "rmse_m_s": null
+      },
+      "gained_control_idw": {
+        "n": 0,
+        "rmse_m_s": null
+      },
+      "counterfactual_weak": {
+        "n": 0,
+        "rmse_m_s": null
+      },
+      "counterfactual_strong_matched": {
+        "n": 0,
+        "rmse_m_s": null
+      },
+      "common_current": {
+        "n": 382,
+        "rmse_m_s": 0.6547034678410878
+      },
+      "common_control": {
+        "n": 382,
+        "rmse_m_s": 0.6547034678410878
+      }
+    },
+    {
+      "threshold_mm_h": 5.0,
+      "contrast_dbr": 3.0,
+      "members": 16,
+      "means": {
+        "detected": 37.9375,
+        "detected_perimeter": 37.8125,
+        "eligible": 26.0,
+        "perimeter_eligible": 25.875,
+        "gained_perimeter": 4.875,
+        "occupied_boxes": 22.875,
+        "added_boxes_vs_control": 2.6875,
+        "lost_boxes_vs_control": 1.125,
+        "gained_perimeter_new_boxes": 2.125,
+        "added_boxes_vs_original": 1.25,
+        "control_tracks_lost": 2.8125,
+        "gained_farther_than_5km": 1.9375,
+        "rmse_m_s": 0.8159951481903831,
+        "median_m_s": 0.5853377204145347,
+        "p90_m_s": 1.2383140342823022
+      },
+      "paired_rmse_change_m_s": 0.16006494386946124,
+      "paired_rmse_change_bootstrap95": [
+        0.09386778556956263,
+        0.26175209207875827
+      ],
+      "gained": {
+        "n": 78,
+        "rmse_m_s": 1.0650081854009767
+      },
+      "gained_control_idw": {
+        "n": 78,
+        "rmse_m_s": 0.7820888425336375
+      },
+      "counterfactual_weak": {
+        "n": 78,
+        "rmse_m_s": 0.6960114096218546
+      },
+      "counterfactual_strong_matched": {
+        "n": 78,
+        "rmse_m_s": 1.0650081854009767
+      },
+      "common_current": {
+        "n": 240,
+        "rmse_m_s": 0.8046211692626193
+      },
+      "common_control": {
+        "n": 240,
+        "rmse_m_s": 0.6885359666536267
+      }
+    },
+    {
+      "threshold_mm_h": 5.0,
+      "contrast_dbr": 10.0,
+      "members": 16,
+      "means": {
+        "detected": 40.0625,
+        "detected_perimeter": 39.9375,
+        "eligible": 28.0,
+        "perimeter_eligible": 27.875,
+        "gained_perimeter": 8.3125,
+        "occupied_boxes": 23.875,
+        "added_boxes_vs_control": 4.1875,
+        "lost_boxes_vs_control": 1.625,
+        "gained_perimeter_new_boxes": 3.125,
+        "added_boxes_vs_original": 1.5625,
+        "control_tracks_lost": 4.3125,
+        "gained_farther_than_5km": 3.0,
+        "rmse_m_s": 0.9175712130696189,
+        "median_m_s": 0.6943164550354143,
+        "p90_m_s": 1.4003824063949981
+      },
+      "paired_rmse_change_m_s": 0.26164100874869695,
+      "paired_rmse_change_bootstrap95": [
+        0.20080165882424392,
+        0.3509720866496828
+      ],
+      "gained": {
+        "n": 133,
+        "rmse_m_s": 0.9991241860542377
+      },
+      "gained_control_idw": {
+        "n": 133,
+        "rmse_m_s": 0.7313524078033684
+      },
+      "counterfactual_weak": {
+        "n": 133,
+        "rmse_m_s": 0.6437944575725633
+      },
+      "counterfactual_strong_matched": {
+        "n": 133,
+        "rmse_m_s": 0.9991241860542377
+      },
+      "common_current": {
+        "n": 193,
+        "rmse_m_s": 0.9587173728588668
+      },
+      "common_control": {
+        "n": 193,
+        "rmse_m_s": 0.723185597990441
+      }
+    }
+  ],
+  "independent_members": 16,
+  "weighting": "Equal-member mean metrics; gained/common subset RMSE also pooled over tracks. Bootstrap resamples paired independent members.",
+  "generated_tolerance_passes": 16,
+  "limits": "One observed parameter environment. No rainfall evolution; no dense reconstruction or general optimum claim. Perimeter attribution is operational. 20-pixel endpoint buffer does not ensure complete multiscale pyramid support."
+}

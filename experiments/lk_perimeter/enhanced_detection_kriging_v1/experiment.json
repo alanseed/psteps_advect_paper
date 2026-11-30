@@ -1,0 +1,157 @@
+{
+  "created_utc": "2026-11-30T21:59:52.242953+00:00",
+  "parent": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/enhanced_detection_v1",
+  "parent_config_sha256": "081200164862c62afc86bd47ec75b534c22d9aa17a494372de3f8a20f0362ee4",
+  "parent_acceptance_sha256": "ccede40a362a96e0ee12659626b4a244c60683834580ec33252bb11558425281",
+  "inputs": [
+    {
+      "member": 0,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/enhanced_detection_v1/members/000.npz",
+      "sha256": "055d43c37a9bacca185deb68ce00d940568c35e3b146207ce604f84e9f07b203"
+    },
+    {
+      "member": 1,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/enhanced_detection_v1/members/001.npz",
+      "sha256": "3a73dd20014eab5cec46bbeefe5f01eea222c8be802e1acb82d64c51f60a8372"
+    },
+    {
+      "member": 2,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/enhanced_detection_v1/members/002.npz",
+      "sha256": "6cd73fc5c6b2ab5ad07770238dbc9a9394bf7102ea219411ae09ad46d2d80f43"
+    },
+    {
+      "member": 3,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/enhanced_detection_v1/members/003.npz",
+      "sha256": "45aab66e5db73fc554d5e5850d50c2156af40a181a1997d93da95e3985b00583"
+    },
+    {
+      "member": 4,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/enhanced_detection_v1/members/004.npz",
+      "sha256": "c67c74f3b90c8a10318ffc633362d042759ac06dd76817841e3fe24698ddb102"
+    },
+    {
+      "member": 5,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/enhanced_detection_v1/members/005.npz",
+      "sha256": "e17e720827febecab5f4a2a80d051b9546394147e4a6aae8600876bb8eb4c52f"
+    },
+    {
+      "member": 6,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/enhanced_detection_v1/members/006.npz",
+      "sha256": "2e5a5473cecc4c9f7761d8292e708e038689ee52957d733c4926896a3408515b"
+    },
+    {
+      "member": 7,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/enhanced_detection_v1/members/007.npz",
+      "sha256": "96279ce1925b6b9796c9958be7e75fbd2fcf1c0c72ba1201279baac38e3cea09"
+    },
+    {
+      "member": 8,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/enhanced_detection_v1/members/008.npz",
+      "sha256": "774cbe87179354345604ca45bb1decd331c4343faae06663b34d9f71f50c920a"
+    },
+    {
+      "member": 9,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/enhanced_detection_v1/members/009.npz",
+      "sha256": "9e4db9846a732138b33b3ca88d50171d8a97f6b825d56f9943832db8d8c966ec"
+    },
+    {
+      "member": 10,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/enhanced_detection_v1/members/010.npz",
+      "sha256": "d3e6fe818f224b208f5dfa94ee7f9d1a860e04f9956f3cad2e2f1a156aafbc9b"
+    },
+    {
+      "member": 11,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/enhanced_detection_v1/members/011.npz",
+      "sha256": "c23ab29084e85e42184b2a281f0f619189ee8d755354989e837ba8b7401841e2"
+    },
+    {
+      "member": 12,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/enhanced_detection_v1/members/012.npz",
+      "sha256": "9fa16f360ddbbb019c76b12d7d98bd2eb2ecbfdfa425987eaec48022906ae999"
+    },
+    {
+      "member": 13,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/enhanced_detection_v1/members/013.npz",
+      "sha256": "82653133d20fd41c49e94fab5bcc4ff851720667978e4daddf3ef402b7a3c068"
+    },
+    {
+      "member": 14,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/enhanced_detection_v1/members/014.npz",
+      "sha256": "555f6ca103b316dfce1ca2340e7adc673b53600d39bb82f100e41eec008c5e63"
+    },
+    {
+      "member": 15,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/enhanced_detection_v1/members/015.npz",
+      "sha256": "045e41047d333615bde1c3948335717f027ee50f2c064266b93254747c260e89"
+    }
+  ],
+  "conditions": [
+    "baseline",
+    "dbr_t1_d3",
+    "dbr_t1_d10",
+    "dbr_t2_d3",
+    "dbr_t2_d10",
+    "dbr_t5_d3",
+    "dbr_t5_d10",
+    "binary_t1",
+    "binary_t2",
+    "binary_t5",
+    "union_dbr_t1_d3",
+    "union_dbr_t1_d10",
+    "union_dbr_t2_d3",
+    "union_dbr_t2_d10",
+    "union_dbr_t5_d3",
+    "union_dbr_t5_d10",
+    "union_binary_t1",
+    "union_binary_t2",
+    "union_binary_t5",
+    "union_dbr_all",
+    "union_binary_all",
+    "union_all"
+  ],
+  "models": {
+    "archived_reconstruction": [
+      {
+        "smoothness": 0.23,
+        "scale_km": 120.0,
+        "nugget_to_sill_ratio": 0.7722155247954949,
+        "diagonal_jitter": 1e-08,
+        "lookup_step_km": 0.02,
+        "lookup_max_distance_km": 600.0
+      },
+      {
+        "smoothness": 0.23,
+        "scale_km": 120.0,
+        "nugget_to_sill_ratio": 0.7722155247954949,
+        "diagonal_jitter": 1e-08,
+        "lookup_step_km": 0.02,
+        "lookup_max_distance_km": 600.0
+      }
+    ],
+    "observed_component_fits": [
+      {
+        "smoothness": 0.8770954598806434,
+        "scale_km": 38.55975364717115,
+        "nugget_to_sill_ratio": 8.637561182043606e-09,
+        "diagonal_jitter": 1e-08,
+        "lookup_step_km": 0.02,
+        "lookup_max_distance_km": 600.0
+      },
+      {
+        "smoothness": 0.8841220355665262,
+        "scale_km": 39.72200296230989,
+        "nugget_to_sill_ratio": 8.124530474946998e-09,
+        "diagonal_jitter": 1e-08,
+        "lookup_step_km": 0.02,
+        "lookup_max_distance_km": 600.0
+      }
+    ]
+  },
+  "model_sources": {
+    "/home/alanseed/data/alan/psteps_advect_data/runs/motion_reconstruction/syd_2025_matern_ok_motion_v1/manifest.json": "350ab47e76c1dcd24fa4024f6728c389404cffe5dfa463711ecb0d55354916f5",
+    "/home/alanseed/data/alan/psteps_advect_data/runs/lk_variograms/spatial_structure_v1/summary.json": "ae78a6269a2a3d8bb5b3553204d1584101026206d96d9cfeff52ff08da658156"
+  },
+  "notes": "Two fixed specifications, no fitting on test truth. Observed component fits describe sparse apparent motion, not identified latent transport covariance; their near-zero nugget is not evidence of negligible LK error. Nugget is divided by structured sill, not total sill.",
+  "evaluation": "Identical original-rain grid and fixed baseline >10km gap subset as experiment 2. All 22 unchanged accepted eligible vector sets. Velocity and errors m/s; x,y km at 1km spacing.",
+  "oracle": "Same kriging specification applied to exact transport displacements at observation locations; not independently optimised, not a pure geometry optimum."
+}

@@ -1,0 +1,350 @@
+{
+  "schema": 1,
+  "created_utc": "2026-11-30T21:40:46.422408+00:00",
+  "parent": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/middle_tercile_v2",
+  "parent_config_sha256": "7f10a476031a2958c5c2b2b5b801bf92d3906574bfb29c218c915bf27e5c08d3",
+  "parent_acceptance_sha256": "f99e7a4fe63a8d931214a1271e614fd6050caf5f72ea9e982af70d41b0b1ba74",
+  "members": 16,
+  "inputs": [
+    {
+      "member": 0,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/middle_tercile_v2/members/000.npz",
+      "sha256": "a57e02fc06997bbc5ee31d66abda8d81adcfed3ed0981c0b3a44d886bc6b228c"
+    },
+    {
+      "member": 1,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/middle_tercile_v2/members/001.npz",
+      "sha256": "40a1f4ae734154774b12b04a3d45b74e151dc46be69e46b9a833b945e7ea3d49"
+    },
+    {
+      "member": 2,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/middle_tercile_v2/members/002.npz",
+      "sha256": "9530493d797f1ccab726c7950069568ddebbd2d5ad7b68776bf3b0834c153d90"
+    },
+    {
+      "member": 3,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/middle_tercile_v2/members/003.npz",
+      "sha256": "2b9d8a82b1e27e14eff4671d9f9c9e6310cac0e54c9f000f6087d21e7d2f088f"
+    },
+    {
+      "member": 4,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/middle_tercile_v2/members/004.npz",
+      "sha256": "47a44fe22c120127eec695706550824385ec3339fcddd43c08353662a7922545"
+    },
+    {
+      "member": 5,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/middle_tercile_v2/members/005.npz",
+      "sha256": "65a051dc67a301e78347de54bfcbf8e249736bf2475548236deb45e2b7c2cf13"
+    },
+    {
+      "member": 6,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/middle_tercile_v2/members/006.npz",
+      "sha256": "106d9855a55207e4f88b502ea7b38faf9cf1503d1c848782e1cc1000798bc255"
+    },
+    {
+      "member": 7,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/middle_tercile_v2/members/007.npz",
+      "sha256": "c51d76569d9aa19515a28f8a1e6ebd231b55be941311aeb5ca7669f77d4a1925"
+    },
+    {
+      "member": 8,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/middle_tercile_v2/members/008.npz",
+      "sha256": "41971c50b297b7cdb574f2f495ea1f7bebf2ba4c8d7fc9ed41b3e9f1246c97b4"
+    },
+    {
+      "member": 9,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/middle_tercile_v2/members/009.npz",
+      "sha256": "0fa3764899859ac35a44cde79cba86efb6df302e11b3aa2f4cd9d4f665d37306"
+    },
+    {
+      "member": 10,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/middle_tercile_v2/members/010.npz",
+      "sha256": "d03618abeae2b03caadf5806dfe5d9540f87c750d1977ca9fd92b2f6be8532ef"
+    },
+    {
+      "member": 11,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/middle_tercile_v2/members/011.npz",
+      "sha256": "ca5194d6adde217a00a2b01fd99ee7e5f1e659f523632bfbf57f28a357e8d6d0"
+    },
+    {
+      "member": 12,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/middle_tercile_v2/members/012.npz",
+      "sha256": "5c1cce6d25ed4549834fae10baf7fc3ebfc118d4d949ea9c3cfe8e8b2a2208d0"
+    },
+    {
+      "member": 13,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/middle_tercile_v2/members/013.npz",
+      "sha256": "ba3bdc6c42a7d0fe541a90df7b874982f48d851558ebb1f52ba1b9a14c9a5484"
+    },
+    {
+      "member": 14,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/middle_tercile_v2/members/014.npz",
+      "sha256": "fd4d3915021e48d16a5f1bd552f54a64a9a3eeddc40acf6a5f1ae5276cfb4341"
+    },
+    {
+      "member": 15,
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_perimeter/middle_tercile_v2/members/015.npz",
+      "sha256": "7f4776eb1a27a5d08d084a3f8009a3343e7dba6d4a96dfacb393284bb0bbbc84"
+    }
+  ],
+  "lk_parameters": {
+    "lk_kwargs": {
+      "winsize": [
+        31,
+        31
+      ],
+      "nr_levels": 3,
+      "min_eig_thr": 3e-05
+    },
+    "fd_method": "shitomasi",
+    "fd_kwargs": {
+      "max_corners": 1000,
+      "quality_level": 0.025,
+      "min_distance": 5
+    },
+    "interp_method": "idwinterp2d",
+    "interp_kwargs": {
+      "k": 8,
+      "power": 1.25
+    },
+    "nr_std_outlier": 3.5,
+    "k_outlier": 20,
+    "decl_scale": 8,
+    "size_opening": 3
+  },
+  "boundary_buffer_pixels": 20.0,
+  "tracking_threshold_mm_h": 1.0,
+  "tracking_contrast_dbr": 0.1,
+  "detector_specs": [
+    {
+      "name": "baseline",
+      "kind": "dbr",
+      "threshold": 1.0,
+      "contrast": 0.1
+    },
+    {
+      "name": "dbr_t1_d3",
+      "kind": "dbr",
+      "threshold": 1.0,
+      "contrast": 3.0
+    },
+    {
+      "name": "dbr_t1_d10",
+      "kind": "dbr",
+      "threshold": 1.0,
+      "contrast": 10.0
+    },
+    {
+      "name": "dbr_t2_d3",
+      "kind": "dbr",
+      "threshold": 2.0,
+      "contrast": 3.0
+    },
+    {
+      "name": "dbr_t2_d10",
+      "kind": "dbr",
+      "threshold": 2.0,
+      "contrast": 10.0
+    },
+    {
+      "name": "dbr_t5_d3",
+      "kind": "dbr",
+      "threshold": 5.0,
+      "contrast": 3.0
+    },
+    {
+      "name": "dbr_t5_d10",
+      "kind": "dbr",
+      "threshold": 5.0,
+      "contrast": 10.0
+    },
+    {
+      "name": "binary_t1",
+      "kind": "binary",
+      "threshold": 1.0
+    },
+    {
+      "name": "binary_t2",
+      "kind": "binary",
+      "threshold": 2.0
+    },
+    {
+      "name": "binary_t5",
+      "kind": "binary",
+      "threshold": 5.0
+    }
+  ],
+  "conditions": [
+    {
+      "name": "baseline",
+      "sources": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "dbr_t1_d3",
+      "sources": [
+        "dbr_t1_d3"
+      ]
+    },
+    {
+      "name": "dbr_t1_d10",
+      "sources": [
+        "dbr_t1_d10"
+      ]
+    },
+    {
+      "name": "dbr_t2_d3",
+      "sources": [
+        "dbr_t2_d3"
+      ]
+    },
+    {
+      "name": "dbr_t2_d10",
+      "sources": [
+        "dbr_t2_d10"
+      ]
+    },
+    {
+      "name": "dbr_t5_d3",
+      "sources": [
+        "dbr_t5_d3"
+      ]
+    },
+    {
+      "name": "dbr_t5_d10",
+      "sources": [
+        "dbr_t5_d10"
+      ]
+    },
+    {
+      "name": "binary_t1",
+      "sources": [
+        "binary_t1"
+      ]
+    },
+    {
+      "name": "binary_t2",
+      "sources": [
+        "binary_t2"
+      ]
+    },
+    {
+      "name": "binary_t5",
+      "sources": [
+        "binary_t5"
+      ]
+    },
+    {
+      "name": "union_dbr_t1_d3",
+      "sources": [
+        "baseline",
+        "dbr_t1_d3"
+      ]
+    },
+    {
+      "name": "union_dbr_t1_d10",
+      "sources": [
+        "baseline",
+        "dbr_t1_d10"
+      ]
+    },
+    {
+      "name": "union_dbr_t2_d3",
+      "sources": [
+        "baseline",
+        "dbr_t2_d3"
+      ]
+    },
+    {
+      "name": "union_dbr_t2_d10",
+      "sources": [
+        "baseline",
+        "dbr_t2_d10"
+      ]
+    },
+    {
+      "name": "union_dbr_t5_d3",
+      "sources": [
+        "baseline",
+        "dbr_t5_d3"
+      ]
+    },
+    {
+      "name": "union_dbr_t5_d10",
+      "sources": [
+        "baseline",
+        "dbr_t5_d10"
+      ]
+    },
+    {
+      "name": "union_binary_t1",
+      "sources": [
+        "baseline",
+        "binary_t1"
+      ]
+    },
+    {
+      "name": "union_binary_t2",
+      "sources": [
+        "baseline",
+        "binary_t2"
+      ]
+    },
+    {
+      "name": "union_binary_t5",
+      "sources": [
+        "baseline",
+        "binary_t5"
+      ]
+    },
+    {
+      "name": "union_dbr_all",
+      "sources": [
+        "baseline",
+        "dbr_t1_d3",
+        "dbr_t1_d10",
+        "dbr_t2_d3",
+        "dbr_t2_d10",
+        "dbr_t5_d3",
+        "dbr_t5_d10"
+      ]
+    },
+    {
+      "name": "union_binary_all",
+      "sources": [
+        "baseline",
+        "binary_t1",
+        "binary_t2",
+        "binary_t5"
+      ]
+    },
+    {
+      "name": "union_all",
+      "sources": [
+        "baseline",
+        "dbr_t1_d3",
+        "dbr_t1_d10",
+        "dbr_t2_d3",
+        "dbr_t2_d10",
+        "dbr_t5_d3",
+        "dbr_t5_d10",
+        "binary_t1",
+        "binary_t2",
+        "binary_t5"
+      ]
+    }
+  ],
+  "union_min_distance_pixels": 5.0,
+  "union_maximum": 1000,
+  "novelty_distance_pixels": 2.0,
+  "gap_distance_pixels": 10.0,
+  "tracking": "Original dBR pair, unchanged native preparation, per-image 0-255 scaling and uint8 conversion",
+  "detection": "Native morphological opening and Shi-Tomasi on each detector image; binary images retain NaNs",
+  "union": "Baseline first, then fixed detector order and native quality order; suppress distances strictly below 5 pixels; maximum 1000",
+  "fixed_grid": "All initial >1 mm/h pixel centres with finite transport truth and source/true-destination clearance >=20 pixels; no detection-dependent selection",
+  "reconstruction": "Unchanged sparse native outlier rejection, no declustering, fixed 8-neighbour IDW power=1.25; diagnostic, not fitted kriging",
+  "gap_grid": "Fixed evaluation-grid points >10 km from eligible ORIGINAL baseline vectors, same subset for every condition",
+  "oracle": "IDW using exact transport truth at eligible source coordinates; location-only diagnostic, not an achievable estimator",
+  "inference": "Paired 16-member Monte Carlo comparisons, conditional on one observed parameter environment; exploratory detector matrix, no independent holdout"
+}
