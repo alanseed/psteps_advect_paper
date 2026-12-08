@@ -1,4 +1,3 @@
-# Selecting LK vectors for dense backward advection
 
 ## Question and scope
 
