@@ -65,13 +65,16 @@ def inventory(root, config):
                 manifest_files_matched=len(actual), environments=rows)
 
 
-def replay(root, config):
-    block = read(root/'blocks/e0_m000.json')
-    path = root/'pairs/e5'/(CASE+'_evolving.npz')
+def replay(root, config, case=CASE):
+    block_id = "_".join(case.split("_")[:2])
+    env_id = int(case.split("_")[0][1:])
+    rate = case.split("_")[-1]
+    block = read(root/'blocks'/(block_id+'.json'))
+    path = root/'pairs/e5'/(case+'_evolving.npz')
     assert digest(path) == block['files'][str(path.relative_to(root))]
     g = load_e5(root, config)
-    env = config['environments'][0]
-    params = g.parameters(env['rain_parameters'], config['rates']['median'])
+    env = next(e for e in config['environments'] if e['environment'] == env_id)
+    params = g.parameters(env['rain_parameters'], config['rates'][rate])
     base = StepsParameters(metadata={'experiment':'corrected_E5'}, **env['rain_parameters'])
     rng = np.random.default_rng(block['generation']['innovation_seed'])
     band = g.filter_gaussian((250,250), 7)
@@ -85,7 +88,7 @@ def replay(root, config):
         yy, xx = np.indices(backward.shape[1:])
         np.testing.assert_allclose(coords[1], [yy+backward[1], xx+backward[0]], atol=1e-10, rtol=0)
         valid = z['declared_after_available']
-        for step in block['generation']['sequences'][CASE]['updates']:
+        for step in block['generation']['sequences'][case]['updates']:
             noise = gen_calibrated_stoch_field(base, 250, 250, 1., 15., 0., rng=rng, zerovalue=-.1).field
             field, nxt = g.advance(history, flow, params, band, noise, coords)
             assert sha256(field.tobytes()).hexdigest() == step['internal_sha256']
