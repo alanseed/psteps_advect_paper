@@ -1,6 +1,7 @@
 """Replay the 96 prespecified Sydney development sequences and build full-track predictors."""
 import argparse
 from concurrent.futures import ProcessPoolExecutor
+from functools import lru_cache
 from pathlib import Path
 
 import cv2
@@ -58,12 +59,26 @@ def check_auckland(rain, xy, matrix):
     return len(subset)
 
 
+@lru_cache(maxsize=1)
+def banked_checkpoints():
+    report = Path(__file__).resolve().parents[1] / 'docs/lk_selection_stage3.json'
+    if not report.exists():
+        return {}
+    bank = read(report)
+    if digest(ARCHIVE/'experiment.json') != bank['archive_manifest_sha256']:
+        raise ValueError('Sydney archive differs from the banked development run')
+    return {row['case']:row['feature_sha256'] for row in bank['inventory']}
+
+
 def build(key):
     cv2.setNumThreads(1)
     env, block = key
     case = case_name(env, block)
     output = ROOT / (case+'.npz')
     if output.exists():
+        expected = banked_checkpoints().get(case)
+        if expected is not None and digest(output) != expected:
+            raise ValueError(f'Feature checkpoint differs from banked run: {case}')
         return case
     config = read(ARCHIVE/'experiment.json')
     frames, backward, source_hash = replay(ARCHIVE, config, case)
