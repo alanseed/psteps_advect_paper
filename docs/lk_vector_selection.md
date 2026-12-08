@@ -77,7 +77,8 @@ For threshold $q$, a rain event is a rate $\geq q$ at $t_{+1}$. Count hits $H$, 
 | 1 | Complete | Sydney archive inventory and development threshold check below. |
 | 2 | Complete for one development member | Four-frame replay, translation, reference identity and five-minute verification below. |
 | 3 | Complete | Four prespecified predictor sets evaluated by omitted development storm. Three-predictor rule frozen below. |
-| 4–5 | Pending | Transfer evaluation and interpretation. |
+| 4 | Complete | All 96 transfer cases scored with the frozen rule and both baselines. Results below. |
+| 5 | Pending | Interpretation and case review. |
 
 Append a dated entry after each stage. Give the UTC date, input inventory and code/configuration revisions, run identifier, artifact paths, cases attempted and scored, measured results, exclusions and the decision for the following stage. Keep development and held-out estimates identifiable. For final comparisons, retain per-storm counts and paired differences alongside the aggregate estimates.
 
@@ -180,3 +181,27 @@ Use the [frozen Sydney inclusion rule v1](../configs/experiments/lk_inclusion_sy
 ### 2026-12-08 UTC · Stage 4 comparison agreed
 
 Evaluate three sets of observations at each transfer valid time. The accepted rule ranks all successful backward LK tracks and excludes the highest-risk 20%, rounded down. Ordinary filtering retains the tracks that pass the native LK outlier filter. No filtering retains every successful track, including those flagged as outliers. Interpolate all three sets with the same kriging configuration and score them against the same reference and on common verification support. The primary paired gain is ordinary-filter RMSE minus accepted-rule RMSE, so a positive value favours the accepted rule.
+
+### 2026-12-08 UTC · Stage 4 · Held-out Sydney transfer results
+
+All 96 planned evolving members scored, with 32 blocks in each of environments 1, 3 and 5. All cases had previous analyses, a nonempty wet mask, full-set synthetic truth and three available analyses. The accepted rule from revision `9522212` retained 8,199 of 10,203 tracks. Ordinary filtering retained 9,793. Training medians supplied missing predictors where needed (956 tracks with at least one missing predictor). This evaluation used the Stage 3 block-to-condition assignment and applied the frozen coefficients and rejection fraction directly.
+
+| Inclusion method | Dense RMSE in current rain (km) | Retained (%) | RMSE in sparsely sampled current rain (km) | Whole-field CSI at 1 | Whole-field CSI at 5 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Accepted three-predictor rule | 0.352 | 80.4 | 0.368 | 0.5969 | 0.7659 |
+| Ordinary LK outlier filtering | 0.602 | 95.8 | 0.678 | 0.5925 | 0.7640 |
+| All successful LK tracks | 0.850 | 100.0 | 1.105 | 0.5863 | 0.7618 |
+
+Retention and dense RMSE are averaged by field within each storm, then equally across storms. The sparse-area diagnostic uses wet cells more than 10 km from any original track. Five-minute CSI pools contingency counts within each storm before averaging storm scores. Between 57,777 and 61,608 of 62,500 cells per field were common to verification and all forecasts, including persistence and the reference-field forecast. Those two forecast benchmarks gave CSI of 0.5295 and 0.6131 at 1 mm/h, and 0.6906 and 0.7735 at 5 mm/h, respectively.
+
+| Transfer environment | Accepted RMSE (km) | Ordinary RMSE (km) | Unfiltered RMSE (km) | Ordinary minus accepted (km) |
+| --- | ---: | ---: | ---: | ---: |
+| 1 · November | 0.405 | 0.829 | 1.261 | 0.424 |
+| 3 · December | 0.328 | 0.366 | 0.565 | 0.038 |
+| 5 · May | 0.324 | 0.612 | 0.723 | 0.288 |
+
+The accepted rule reduced mean wet-area displacement RMSE by 0.250 km per five minutes (41.5%) against ordinary filtering. Its gains averaged 0.033, 0.190 and 0.554 km in the slow, median and fast rainfall-evolution groups. Prescribed motion was stationary within each sequence. Gains in whole-field CSI against ordinary filtering were 0.00441 at 1 mm/h and 0.00192 at 5 mm/h. Environment 1 supplied most of the CSI improvement. At 1 mm/h environment 3 had a small decrease of 0.00089.
+
+Paired 95% percentile intervals from 10,000 block resamples within each fixed transfer environment were 0.133 to 0.393 km for the primary RMSE gain, 0.00138 to 0.00773 for CSI gain at 1 mm/h, and 0.00014 to 0.00412 at 5 mm/h. These describe member variability conditional on the three storm environments.
+
+The [full transfer record](lk_selection_stage4.json) includes case identities, support, exclusions, retained counts, contingency tables, paired intervals and source hashes. The [runner](../scripts/run_lk_selection_transfer.py) uses the same environment variables and interpreter as Stage 3. Bulk checkpoints and copied source are under `~/data/alan/psteps_advect_data/runs/paper/lk_selection_stage4_v1`. The [readback check](../scripts/verify_lk_selection_transfer.py) verifies all checkpoint payload hashes and retention counts, recomputes the equal-environment scores, and independently solves for all three dense analyses plus the reference in one case per environment. It also checks forecast contingency counts for those cases.
