@@ -38,7 +38,7 @@ The Auckland logistic regression used the following eight predictors, as recorde
 | `global_patch_advantage` | `rain_boundary_distance_km` |
 | `closure_km` | `neighbour_count_25km` |
 
-Reuse the feature definitions and their native units. Refit for retention or omission. The Auckland coefficients were fitted for a global-motion replacement decision. Compare the eight-predictor fit with an otherwise identical fit using the previous dense analysis sampled at $x_i$. Preserve both sampled components. The proposed ninth predictor is the magnitude of the difference between $d_i$ and the previous local displacement, expressed on the same interval basis.
+Refit the predictors for inclusion using their native units. Compare compact and full predictor sets, each with and without the magnitude of the departure from the previous all-track dense analysis sampled at $x_i$. Both displacements refer to one five-minute interval.
 
 For the first paired test, form the previous analysis from all LK vectors in the preceding interval. This gives both selectors a common history. Record gaps and times without a previous analysis. Evaluate any later use of the selector's own previous analysis in chronological order as a separate comparison.
 
@@ -76,7 +76,8 @@ For threshold $q$, a rain event is a rate $\geq q$ at $t_{+1}$. Count hits $H$, 
 | Setup | Complete | Experiment worktree created from paper repository revision `a353572d80e2e45ca8278a51f3d6955961382b6f`. Agreed objectives and proposed implementation choices recorded here. |
 | 1 | Complete | Sydney archive inventory and development threshold check below. |
 | 2 | Complete for one development member | Four-frame replay, translation, reference identity and five-minute verification below. |
-| 3–5 | Pending | Predictor adaptation, model development and held-out evaluation. |
+| 3 | Complete | Four prespecified predictor sets evaluated by omitted development storm. Three-predictor rule frozen below. |
+| 4–5 | Pending | Transfer evaluation and interpretation. |
 
 Append a dated entry after each stage. Give the UTC date, input inventory and code/configuration revisions, run identifier, artifact paths, cases attempted and scored, measured results, exclusions and the decision for the following stage. Keep development and held-out estimates identifiable. For final comparisons, retain per-storm counts and paired differences alongside the aggregate estimates.
 
@@ -130,4 +131,42 @@ The [executable check](../scripts/check_lk_selection_stages.py) uses the correct
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 \
 PYTHONPATH=/home/alanseed/alan/psteps_advect_observation/src \
 ~/miniconda3/envs/bom_cases/bin/python scripts/check_lk_selection_stages.py /tmp/lk_selection_checks.json
+```
+
+### 2026-12-08 UTC · Stage 3 · Predictor evaluation and frozen choice
+
+**Select patch correlation, closure distance and local temporal departure.** All 96 prespecified Sydney development members were eligible, with 11,053 successful backward tracks. Each omitted-storm result uses coefficients, imputation statistics and a rejection fraction learned on the other two storms. Each field has equal weight within its storm. CSI pools contingency counts within storm and then averages storm scores equally. The full [evaluation record](lk_selection_stage3.json) includes fold assignments by environment and block, fitted parameters, tuning curves, per-field counts, checkpoint identities and the final rule.
+
+| Inclusion rule | Wet-area dense RMSE (km) | Retained (%) | Sparse wet-area RMSE (km) | CSI at 1 | CSI at 5 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| All tracks | 0.709 | 100.0 | 0.949 | 0.6467 | 0.7728 |
+| Ordinary LK outlier filter | 0.517 | 96.3 | 0.561 | 0.6512 | 0.7736 |
+| Patch correlation and closure | 0.699 | 65.4 | 0.880 | 0.6393 | 0.7702 |
+| Patch correlation, closure and temporal departure | 0.358 | 83.7 | 0.351 | 0.6546 | 0.7738 |
+| Eight Auckland predictors | 0.353 | 90.4 | 0.341 | 0.6568 | 0.7741 |
+| Eight Auckland predictors and temporal departure | 0.352 | 90.4 | 0.341 | 0.6569 | 0.7741 |
+
+Sparse wet-area scores use wet cells more than 10 km from the nearest original track. Each case contributed between 53 and 365 such cells. CSI used 59,190 to 61,521 common valid cells per field for every selector, persistence and the reference-field forecast. Retention is averaged by field. The three-predictor rule retained 9,451 of 11,053 tracks when pooled across fields.
+
+| Omitted Sydney environment | Two predictors | Three predictors | Eight predictors | Nine predictors |
+| --- | ---: | ---: | ---: | ---: |
+| 0 | 0.825 | 0.375 | 0.395 | 0.394 |
+| 2 | 0.476 | 0.307 | 0.289 | 0.289 |
+| 4 | 0.797 | 0.391 | 0.375 | 0.374 |
+
+Entries are mean dense vector RMSE in km. Adding temporal departure to the two direct tracking measures reduced equal-storm RMSE by 48.8%, a paired gain of 0.341 km (95% within-storm block bootstrap interval 0.225 to 0.480 km). Adding the six remaining Auckland predictors to the three-predictor model gained 1.5%, or 0.005 km (interval −0.027 to 0.029 km), with higher error in environment 0. The eight-predictor model likewise gained 1.4% on average and had higher error in environment 0. Neither full model met the prespecified 5% gain and all-storm improvement requirements. The intervals condition on these three fixed environments and the fitted fold rules. Rainfall CSI differences are small, particularly at the higher rain threshold.
+
+**Feature coverage.** All successful tracks entered the comparison. On block 0 in each development storm, the adapted measurements agreed with the production extractor on its own population (62, 38 and 89 rows). The experiment then counted neighbours over all successful tracks. In total 1,006 tracks lacked one or more of the nine predictors. LK patch correlation, global patch advantage, reverse closure and endpoint rain-boundary distance had 737, 805, 758 and 26 missing values, respectively. Patch scores require paired rainfall support and variation, closure requires successful reverse tracking, and boundary distance requires valid endpoint evidence. The checkpoints retain the per-track missing values. Specific patch-failure causes within the unavailable correlations were not recorded separately. All tracks had a previous local displacement. The three-predictor model retained 517 of the 1,006 partially observed tracks under the fold rules.
+
+**Frozen transfer rule.** The final fit uses the first 24 blocks from each development storm and the final eight from each for tuning. For each field rank tracks by the three-predictor fitted risk and omit the highest-risk $\lfloor 0.20|A|\rfloor$ tracks. Retain their original order to break ties. The fraction is fixed even on times when the overall risk level changes. The 83.7% retained in the table comes from fold-specific fractions of 0.20, 0.20 and 0.10. Exact imputation, scaling and coefficients are in `final.compact_time` in the evaluation record. The previous analysis uses all tracks at the previous time. Transfer evaluation remains pending.
+
+**Reproduction and checks.** The source archive and native LK, rainfall and interpolation code are those used for Stage 2. From this worktree, run the commands below using the Stage 2 environment. Bulk checkpoints are under `~/data/alan/psteps_advect_data/runs/paper/lk_selection_stage3_v1`. The committed report records the payload hashes. The readback check verified all 96 feature checkpoints, per-model retention counts and six aggregate score rows. It also independently solved the augmented ordinary-kriging equations for the selected field in one member per development storm and recovered wet-area RMSE to within $10^{-10}$ km.
+
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+export PYTHONPATH=/home/alanseed/alan/psteps_advect_observation/src
+PYTHON=~/miniconda3/envs/bom_cases/bin/python
+$PYTHON scripts/lk_selection_features.py --workers 8
+$PYTHON scripts/evaluate_lk_selection.py /tmp/lk_selection_stage3.json --workers 8
+$PYTHON scripts/verify_lk_selection.py
 ```
