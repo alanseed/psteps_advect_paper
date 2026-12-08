@@ -3,6 +3,12 @@
 
 Does adding the previous dense advection analysis at each current Lucas–Kanade (LK) vector location to the eight Auckland predictors improve selection of LK displacements? The primary outcome is dense displacement error in current rain. The end-use outcome is the placement of rain five minutes later over the entire valid field. Compare selectors on the same synthetic storms, valid times and candidate vectors.
 
+## Assumption about motion over five minutes
+
+Assume that local motion generally evolves slowly enough over adjacent five-minute intervals for the previous dense analysis at the same grid location to inform selection. At each current LK origin $x_i$, sample the previous all-LK analysis at $x_i$. Hold the current analysis fixed in grid coordinates while advecting the rainfall to $t_{+1}$. The synthetic experiment measures the value of this assumption under stationary prescribed motion and evolving rainfall. Disagreement with the previous analysis is one predictor of LK error, with its weight estimated from the development storms.
+
+The Sydney fixed-location analysis of reconstructed forward motion covered 107 storms. At five minutes the median storm-level RMS changes in the two components were 1.34 and 1.13 m/s, with substantially larger changes in some storms. Adjacent reconstructions share a radar scan. In the two-event nowcast experiment, translating the residual motion by the background flow changed mean 60-minute rainfall correlation by $-0.0125$ in July and $+0.0141$ in February. The absence of a consistent gain motivates sampling the previous field in place for this five-minute experiment. [Sydney persistence results](../../psteps_advect_eulerian_persistence/docs/forward_eulerian_results.md) and [motion-translation comparison](../../psteps_advect_motion_evolution/docs/motion_evolution_completion.md).
+
 ## Dense analysis and reference
 
 Index consecutive five-minute fields by $-1,0,+1$ and record valid times in UTC. At $t_0$, a backward displacement $b_0(x)$ maps a destination $x$ to its departure point $x+b_0(x)$ at $t_{-1}$. Let $A$ contain every vector returned by the specified LK configuration before experimental selection. For each $i\in A$, pair its displacement $d_i$ with the synthetic backward interval displacement $d_i^\star$ at the same destination $x_i$. Establish the coordinate anchor, component signs, interval and conversion to km from the generator and tracker. Where the generator supplies a departure map, use its interval displacement. Record any unavailable truth and its effect on evaluable times.
@@ -37,6 +43,13 @@ Reuse the feature definitions and their native units. Refit for retention or omi
 For the first paired test, form the previous analysis from all LK vectors in the preceding interval. This gives both selectors a common history. Record gaps and times without a previous analysis. Evaluate any later use of the selector's own previous analysis in chronological order as a separate comparison.
 
 A proposed logistic training label is exceedance of a large individual displacement-error threshold. Choose its definition on development data. Separately tune the rejection threshold against dense RMSE. Include the all-LK analysis as a baseline. A development diagnostic can remove vectors in descending order of true individual error to show how sample retention and spatial coverage affect the dense analysis. Distinguish this truth-assisted ranking from an attainable selector.
+
+### Proposed Stage 3 workflow for inclusion
+
+1. Start each time with one row per successful backward LK track in $A$. Keep the measured displacement, original track ID, outlier flag and patch support. The flags document which tracks the Auckland workflow would have excluded.
+2. Calculate the eight predictors on these rows using the Auckland measurement routines. Record unavailable measurements and their reasons. For the proposed neighbour count, use all other successful origins within 25 km, fixed before selection. As an implementation check, reproduce the Auckland features on its original population first, then quantify how the full candidate population changes the neighbour counts. Resolve missing predictors using a common development-fitted rule for both models and report retention and errors for tracks with incomplete evidence.
+3. Fit the eight- and nine-predictor risk rankings on identical development rows with the same synthetic vector-error label. At each risk cutoff, krige the original displacements of the included tracks. Omitted tracks contribute no observation. The global displacement supplies evidence for the existing predictors. The previous dense analysis supplies evidence for the ninth predictor. Both models may retain a vector even when it disagrees with either estimate.
+4. Choose the inclusion cutoff using dense-field RMSE and record the retained fraction. Compare both selectors with the all-track baseline and the simple rule that keeps ordinary LK outlier-filter survivors. This last comparison measures how much the fitted selector adds to the filter already available. Evaluate the frozen rules by storm using the dense RMSE and whole-field CSI defined here.
 
 ## Five-minute rainfall verification
 
