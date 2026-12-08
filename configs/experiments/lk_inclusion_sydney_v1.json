@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "status": "accepted",
+  "stage3_report": "docs/lk_selection_stage3.json",
+  "stage3_report_sha256": "70932b8ad6f2b1a0afd444ecc12a82d640fe3633eb183f6959be10e32b055902",
+  "selected": "compact_time",
+  "features": [
+    "lk_patch_quality",
+    "closure_km",
+    "temporal_departure_km"
+  ],
+  "units": [
+    "correlation",
+    "km",
+    "km per 5 minutes"
+  ],
+  "temporal_reference": "Previous five-minute all-track dense backward displacement sampled at the current track origin in fixed grid coordinates.",
+  "preprocess": "Replace each nonfinite predictor with its training median. Subtract mean and divide by scale in feature order.",
+  "median": [
+    0.9445602914870805,
+    0.02567752543836832,
+    0.3763683822197369
+  ],
+  "mean": [
+    0.8616058607856646,
+    0.2210125637431912,
+    0.8639453637505409
+  ],
+  "scale": [
+    0.2212341427833123,
+    1.1798429805655122,
+    2.0168774941340675
+  ],
+  "coef": [
+    -0.574462465811133,
+    0.16999458782423416,
+    1.4526381883649677
+  ],
+  "intercept": -2.945543039634558,
+  "reject": 0.2,
+  "selection": "Rank all successful tracks by descending logistic probability. Break ties by original track order. Omit floor(reject times track count) and interpolate the original retained displacements."
+}

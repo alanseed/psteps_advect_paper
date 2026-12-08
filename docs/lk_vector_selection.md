@@ -170,3 +170,9 @@ $PYTHON scripts/lk_selection_features.py --workers 8
 $PYTHON scripts/evaluate_lk_selection.py /tmp/lk_selection_stage3.json --workers 8
 $PYTHON scripts/verify_lk_selection.py
 ```
+
+### 2026-12-08 UTC · Accepted predictor set
+
+The experiment owner accepted **LK patch correlation, forward–backward closure distance and local temporal departure** as the optimal predictor set among the four evaluated under the prespecified Stage 3 criterion. The three-predictor rule achieved a mean dense displacement RMSE of 0.358 km per five minutes on the omitted development storms. Adding six predictors reduced RMSE by only 1.5% and increased error in one storm.
+
+Use the [frozen Sydney inclusion rule v1](../configs/experiments/lk_inclusion_sydney_v1.json) for Stage 4. It fixes the predictor order, temporal reference, imputation and scaling constants, logistic coefficients, and 20% rejection fraction. Its SHA-256 is `81ec5b24d3303960e78e9611d6ab420f8e1831f9c62c1ae3d969a64f407e518b`. Transfer evaluation will apply this version directly.
