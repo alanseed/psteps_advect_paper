@@ -1,0 +1,208 @@
+{
+  "inventory": {
+    "archive": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/rainfall_observation/corrected_main_v1",
+    "manifest_sha256": "42a6a7c0cf683671aa29308d3fbba305262912f36d9a7154ff2fb664c964cc2b",
+    "blocks": 192,
+    "pairs": {
+      "e2": 1728,
+      "e5": 6912
+    },
+    "manifest_files_matched": 17280,
+    "environments": [
+      {
+        "environment": 0,
+        "storm": "6b02748b146d6af5e47fae5a",
+        "split": "development",
+        "source_time_utc": "2025-09-16T20:05:00Z",
+        "blocks": 32,
+        "coverage": {
+          "pairs_read": 32,
+          "valid_pixel_pairs": 1981810,
+          "wet_pixels_1": 87349,
+          "changed_pixels_1": 50589,
+          "pairs_with_change_1": 32,
+          "wet_pixels_5": 15605,
+          "changed_pixels_5": 4091,
+          "pairs_with_change_5": 32
+        }
+      },
+      {
+        "environment": 1,
+        "storm": "6b02748b146d6af5e47fae69",
+        "split": "transfer",
+        "source_time_utc": "2025-11-15T06:20:00Z",
+        "blocks": 32,
+        "coverage": {}
+      },
+      {
+        "environment": 2,
+        "storm": "6b02748b146d6af5e47fae6f",
+        "split": "development",
+        "source_time_utc": "2025-12-06T11:00:00Z",
+        "blocks": 32,
+        "coverage": {
+          "pairs_read": 32,
+          "valid_pixel_pairs": 1981136,
+          "wet_pixels_1": 104489,
+          "changed_pixels_1": 50503,
+          "pairs_with_change_1": 32,
+          "wet_pixels_5": 14372,
+          "changed_pixels_5": 4850,
+          "pairs_with_change_5": 32
+        }
+      },
+      {
+        "environment": 3,
+        "storm": "6b02748b146d6af5e47fae70",
+        "split": "transfer",
+        "source_time_utc": "2025-12-10T10:50:00Z",
+        "blocks": 32,
+        "coverage": {}
+      },
+      {
+        "environment": 4,
+        "storm": "6b02748b146d6af5e47fae61",
+        "split": "development",
+        "source_time_utc": "2025-10-12T09:20:00Z",
+        "blocks": 32,
+        "coverage": {
+          "pairs_read": 32,
+          "valid_pixel_pairs": 1981694,
+          "wet_pixels_1": 252356,
+          "changed_pixels_1": 105476,
+          "pairs_with_change_1": 32,
+          "wet_pixels_5": 52626,
+          "changed_pixels_5": 16943,
+          "pairs_with_change_5": 32
+        }
+      },
+      {
+        "environment": 5,
+        "storm": "6b02748b146d6af5e47fae38",
+        "split": "transfer",
+        "source_time_utc": "2025-05-17T16:55:00Z",
+        "blocks": 32,
+        "coverage": {}
+      }
+    ]
+  },
+  "construction": {
+    "case": "e0_m000_b2.7_a0.75_median",
+    "payload_sha256": "cc6e2fe3d8f05d277b174160b4189ecbc67e0d3dcf1424387390107e6784dc14",
+    "replayed_updates": 13,
+    "frame_steps": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "portable_extractor_rows": 57,
+    "matching_origins": 57,
+    "finite_features": {
+      "departure_m_s": 57,
+      "lk_patch_quality": 54,
+      "global_patch_advantage": 54,
+      "closure_km": 54,
+      "previous_rain_mm_h": 57,
+      "previous_texture_dbr": 57,
+      "rain_boundary_distance_km": 57,
+      "neighbour_count_25km": 57
+    },
+    "tracked": 74,
+    "previous_tracked": 87,
+    "flagged_outliers": 3,
+    "observed_truth_locations": 74,
+    "previous_samples": 74,
+    "median_temporal_departure_km": 0.1940701082580985,
+    "wet_pixels": 2773,
+    "grid_pixels": 62500,
+    "common_csi_pixels": 60611,
+    "valid_rain_pixels": [
+      61823,
+      61823,
+      61823,
+      61823
+    ],
+    "exact_rmse_km": 0.0,
+    "all_lk_rmse_km": 1.0996227510706469,
+    "forecasts": {
+      "persistence": {
+        "1": {
+          "hits": 1939,
+          "misses": 668,
+          "false_alarms": 770,
+          "csi": 0.5741782647320106
+        },
+        "5": {
+          "hits": 416,
+          "misses": 70,
+          "false_alarms": 80,
+          "csi": 0.734982332155477
+        }
+      },
+      "all_lk": {
+        "1": {
+          "hits": 1896,
+          "misses": 711,
+          "false_alarms": 521,
+          "csi": 0.6061381074168798
+        },
+        "5": {
+          "hits": 433,
+          "misses": 53,
+          "false_alarms": 61,
+          "csi": 0.7915904936014625
+        }
+      },
+      "reference": {
+        "1": {
+          "hits": 2003,
+          "misses": 604,
+          "false_alarms": 373,
+          "csi": 0.6721476510067114
+        },
+        "5": {
+          "hits": 438,
+          "misses": 48,
+          "false_alarms": 53,
+          "csi": 0.8126159554730983
+        }
+      }
+    },
+    "interpolation": {
+      "smoothness": 0.23,
+      "scale_km": 120.0,
+      "nugget_to_sill_ratio": 0.7722155247954949,
+      "diagonal_jitter": 1e-08,
+      "lookup_step_km": 0.02,
+      "lookup_max_distance_km": 600.0,
+      "chunk_size": 4096
+    },
+    "translation": {
+      "backward_xy_pixels": [
+        -3.0,
+        2.0
+      ],
+      "tracked": 238,
+      "median_lk_xy": [
+        -2.999993324279785,
+        2.000072479248047
+      ],
+      "valid": 15750,
+      "csi": {
+        "hits": 7737,
+        "misses": 0,
+        "false_alarms": 0,
+        "csi": 1.0
+      }
+    }
+  },
+  "sources": {
+    "/home/alanseed/alan/psteps_advect_observation/src/psteps_advect/corrected_pilots.py": "dd393fdb6b6b3f1fae3cc395771eefaf0b841ecb95db8d2617fe9c5264283e85",
+    "/home/alanseed/alan/psteps_advect_observation/src/psteps_advect/rainfall_observation.py": "a65bf4157489743f8e9d90c1011be6b97d26cf5101c9057b1c559bc60a3d9580",
+    "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/advection/_sparse_lk.py": "d53fea8a4bb2fd7bf4c59b35d686d12f9d7efb887344f05b9025fc0638045b2e",
+    "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/advection/classified.py": "a06c20874eeb775922914dae0c88cd1f4a71e66fd9a88f2fa83a57eda99a23f7",
+    "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/advection/kriged_lk.py": "bbf61158b6d98e442e42de123b06e4f18caf354dc5f102881904ccd0dc9a0db1",
+    "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/stochastic_generator.py": "94c491e4fd90da0c733ce65b48227b6b73dc31a8fc6a23a44e211ad36b3f9343"
+  }
+}

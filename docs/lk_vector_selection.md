@@ -60,6 +60,60 @@ For threshold $q$, a rain event is a rate $\geq q$ at $t_{+1}$. Count hits $H$, 
 | Stage | Status | Result or evidence |
 | --- | --- | --- |
 | Setup | Complete | Experiment worktree created from paper repository revision `a353572d80e2e45ca8278a51f3d6955961382b6f`. Agreed objectives and proposed implementation choices recorded here. |
-| 1–5 | Pending | No experiment runs or performance estimates recorded. |
+| 1 | Complete | Sydney archive inventory and development threshold check below. |
+| 2 | Complete for one development member | Four-frame replay, translation, reference identity and five-minute verification below. |
+| 3–5 | Pending | Predictor adaptation, model development and held-out evaluation. |
 
 Append a dated entry after each stage. Give the UTC date, input inventory and code/configuration revisions, run identifier, artifact paths, cases attempted and scored, measured results, exclusions and the decision for the following stage. Keep development and held-out estimates identifiable. For final comparisons, retain per-storm counts and paired differences alongside the aggregate estimates.
+
+### 2026-12-08 UTC · Stage 1 · Sydney archive inventory
+
+The source is the corrected Sydney rainfall-observation archive, `runs/paper/rainfall_observation/corrected_main_v1` under `~/data/alan/psteps_advect_data`. All 17,280 pair payload and sidecar **names** matched the 192 block manifests. These contain 1,728 E2 transport pairs and 6,912 E5 pairs. The inventory checked names across the bank and the payload checksum for the construction member. The [measured inventory](lk_selection_checks.json) includes the archive manifest hash, source storm IDs and UTC parameter times.
+
+Six Sydney storms supply one fixed rainfall environment each. Each environment has 32 seeded blocks. Retain the source split, with environments 0, 2 and 4 for development and 1, 3 and 5 for transfer. Members, motion settings, evolution rates and transport/evolving pairs within an environment share its source storm. The three transfer environments permit a paired transfer check with limited storm-level replication.
+
+Each archived E5 observation pair covers updates 12 and 13 on a 250 by 250 grid with 1 km cells and a 300 s interval. It contains decoded rainfall, backward tracks and outlier flags, and the destination-to-source displacement map. The block record holds generation seeds and intermediate field hashes. Previous images for the temporal feature require replay. Pair files for different conditions cannot be concatenated into a time series. E2 provides a single transport step. E5 supplies the AR rainfall evolution and uses fixed prescribed motion within each sequence. This tests the temporal feature under stationary true motion. It cannot establish how that feature responds to a changing true motion field.
+
+Threshold availability was measured on all 96 development blocks for one fixed E5 condition ($\beta=2.7$, amplitude 0.75, median evolution rate). Counts refer to pixels available at both ends of the archived interval. A changed pixel crossed the threshold in either direction, including changes due to rainfall evolution.
+
+| Development environment | Pairs | Verifying pixels at or above $5\ \mathrm{mm\,h^{-1}}$ | Pixels crossing $5\ \mathrm{mm\,h^{-1}}$ |
+| --- | ---: | ---: | ---: |
+| 0 | 32 | 15,605 | 4,091 |
+| 2 | 32 | 14,372 | 4,850 |
+| 4 | 32 | 52,626 | 16,943 |
+
+Every sampled pair contained a change at both thresholds. Adopt $5\ \mathrm{mm\,h^{-1}}$ as a secondary whole-field CSI threshold alongside the primary $1\ \mathrm{mm\,h^{-1}}$. These counts establish coverage in the sampled development condition. The transfer outcomes were left for Stage 4.
+
+### 2026-12-08 UTC · Stage 2 · Construction checks
+
+The development case was `e0_m000_b2.7_a0.75_median_evolving`. All 13 generated internal field hashes matched. The decoded rainfall at updates 12 and 13 reproduced the archived observations under their respective archive masks. For this experiment, apply the generator's geometric inflow availability at each of updates 10, 11, 12 and 13, treated as $t_{-2},t_{-1},t_0,t_{+1}$. Each frame had 61,823 available pixels. Time here is relative to the simulation. The UTC source time identifies the observed parameter field.
+
+Track from the later image towards the earlier image. Use every successful Sydney LK track, including local outlier flags. Interpolate with the paper's archived Matérn ordinary kriging settings (smoothness 0.23, scale 120 km, nugget-to-sill ratio 0.7722155). Bilinearly sample the unfiltered backward displacement at each current track origin. The generator's lag-one departure coordinates agreed with grid coordinates plus the saved map to $10^{-10}$ pixels. One pixel corresponds to 1 km displacement or $1000/300\ \mathrm{m\,s^{-1}}$. For the forecast, sample the current rain rate bilinearly at grid coordinates plus the analysed backward displacement, once. Out-of-domain departures remain missing.
+
+| Construction check | Measured result |
+| --- | --- |
+| Known translation | Expected $(-3,+2)$ pixels. Median of 238 LK tracks was $(-2.99999,+2.00007)$. Transport with the known displacement recovered the independently shifted rainfall to $10^{-13}\ \mathrm{mm\,h^{-1}}$ and CSI was 1 on 15,750 valid cells. |
+| Full candidate population | 74 current tracks, including three flagged outliers. All 74 had valid synthetic displacement truth. |
+| Previous analysis | 87 previous tracks. Both components of the interpolated previous analysis were available at all 74 current origins. Median temporal departure was 0.194 km per interval. |
+| Dense reference identity | Substituting true displacements at all 74 locations gave exactly 0 km vector RMSE. |
+| All-LK analysis | Vector RMSE was 1.100 km per interval over 2,773 currently raining pixels. |
+
+Whole-field forecast verification used the same 60,611 of 62,500 cells for all three forecasts, including initially dry cells. The 1,889 excluded cells lacked support for at least one input or forecast. Values below are single-case construction results.
+
+| Forecast | Hits / misses / false alarms at 1 | CSI at 1 | Hits / misses / false alarms at 5 | CSI at 5 |
+| --- | --- | ---: | --- | ---: |
+| Eulerian persistence | 1,939 / 668 / 770 | 0.574 | 416 / 70 / 80 | 0.735 |
+| All-LK dense analysis | 1,896 / 711 / 521 | 0.606 | 433 / 53 / 61 | 0.792 |
+| Reference dense analysis | 2,003 / 604 / 373 | 0.672 | 438 / 48 / 53 | 0.813 |
+
+**Implications for Stage 3.** The production Auckland feature extractor in `pysteps_param.advection.classified.ClassifiedAdvection.diagnostics` applies the sparse outlier and missing-window filters before assembling the feature matrix. With the later rain image passed first to establish the backward tracking direction, it returned 57 matching origins from the 74 current tracks. Three predictor columns had 54 finite values among those 57. Preserve the 74-row candidate population when adapting the features. Validate common rows against production, retain missing-feature reasons, and document the neighbourhood population used to calculate neighbour count. In backward order, the legacy “previous rain” and “previous texture” names refer to the first tracking image at $t_0$. The new temporal predictor comes from the separate $t_{-1}$ analysis.
+
+For evaluation, flag intervals without a previous analysis and report their frequency separately from the paired temporal comparison. A missing truth value at any full-set origin makes that time ineligible for the specified full-set reference. An empty retained set gives an unavailable analysis. A single retained vector gives the native constant-field estimate and should be counted separately. Establish common spatial support across the frozen methods and report excluded area and failed times. Record the limited motion variability before interpreting the temporal predictor.
+
+The [executable check](../scripts/check_lk_selection_stages.py) uses the corrected observation worktree and the archive's hash-checked E5 generator. Reproduce it from this experiment worktree with the following command. The [JSON record](lk_selection_checks.json) contains full-precision results and source identities.
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 \
+PYTHONPATH=/home/alanseed/alan/psteps_advect_observation/src \
+~/miniconda3/envs/bom_cases/bin/python scripts/check_lk_selection_stages.py /tmp/lk_selection_checks.json
+```
