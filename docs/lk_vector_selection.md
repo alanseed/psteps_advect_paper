@@ -78,7 +78,7 @@ For threshold $q$, a rain event is a rate $\geq q$ at $t_{+1}$. Count hits $H$, 
 | 2 | Complete for one development member | Four-frame replay, translation, reference identity and five-minute verification below. |
 | 3 | Complete | Four prespecified predictor sets evaluated by omitted development storm. Three-predictor rule frozen below. |
 | 4 | Complete | All 96 transfer cases scored with the frozen rule and both baselines. Results below. |
-| 5 | Pending | Interpretation and case review. |
+| 5 | Banked | Primary conclusion, evolution-group interpretation and proposed port scope recorded below. |
 
 Append a dated entry after each stage. Give the UTC date, input inventory and code/configuration revisions, run identifier, artifact paths, cases attempted and scored, measured results, exclusions and the decision for the following stage. Keep development and held-out estimates identifiable. For final comparisons, retain per-storm counts and paired differences alongside the aggregate estimates.
 
@@ -205,3 +205,19 @@ The accepted rule reduced mean wet-area displacement RMSE by 0.250 km per five m
 Paired 95% percentile intervals from 10,000 block resamples within each fixed transfer environment were 0.133 to 0.393 km for the primary RMSE gain, 0.00138 to 0.00773 for CSI gain at 1 mm/h, and 0.00014 to 0.00412 at 5 mm/h. These describe member variability conditional on the three storm environments.
 
 The [full transfer record](lk_selection_stage4.json) includes case identities, support, exclusions, retained counts, contingency tables, paired intervals and source hashes. The [runner](../scripts/run_lk_selection_transfer.py) uses the same environment variables and interpreter as Stage 3. Bulk checkpoints and copied source are under `~/data/alan/psteps_advect_data/runs/paper/lk_selection_stage4_v1`. The [readback check](../scripts/verify_lk_selection_transfer.py) verifies all checkpoint payload hashes and retention counts, recomputes the equal-environment scores, and independently solves for all three dense analyses plus the reference in one case per environment. It also checks forecast contingency counts for those cases.
+
+### Banked conclusion and scope of a tracking-utility port
+
+The criterion for this analysis is dense backward displacement RMSE over valid cells with current rain of at least $1\ \mathrm{mm\,h^{-1}}$. The frozen three-predictor rule reduced that RMSE from 0.602 to 0.352 km per five minutes against ordinary filtering, with a positive mean gain in each of the three held-out Sydney environments.
+
+| Prescribed rainfall evolution | Blocks per environment | Mean RMSE gain (km) | Fields improved over ordinary filtering |
+| --- | ---: | ---: | ---: |
+| Slow | 11 | 0.033 | 11/33 |
+| Median | 11 | 0.190 | 22/33 |
+| Fast | 10 | 0.554 | 25/30 |
+
+The fast group showed the largest mean benefit in each environment (0.727, 0.185 and 0.750 km in environments 1, 3 and 5). In the slow group the median field-level gain was negative in each environment despite a small positive overall mean. This makes rapidly evolving rainfall a priority for operational evaluation. Each rate used a separate set of seeded blocks. Motion was stationary within each sequence. These results describe performance by rainfall-evolution group, with limited evidence for a benefit on a typical slowly evolving field.
+
+Whole-field CSI remains a secondary end-use diagnostic. Its numerator and denominator both change with the rain threshold. For example, in environment 1 the accepted forecasts had 52,037 hits out of 101,512 pixels in the forecast–observation union at 1 mm/h, and 22,617 out of 30,612 at 5 mm/h. The higher overlap fraction at 5 mm/h is compatible with the nested exceedance areas. The small paired CSI gains and three source environments limit claims about operational rainfall forecast skill.
+
+**Proposed port.** Add an opt-in inclusion method in the tracking utilities. Take raw successful backward LK tracks, measure patch correlation and reverse closure with the existing tracking routines, and sample the previous all-track backward dense analysis at each current origin. Apply the frozen preprocessing and ranking, expose the retained mask, and pass the original retained displacements to the existing Matérn ordinary kriging routine. Carry the all-track analysis forward as explicit state alongside the selected analysis. At start-up or after a gap, ordinary filtering with a recorded fallback reason is a proposed operational policy requiring separate verification. First check parity against banked transfer cases for predictor values, retained track IDs, physical units and dense fields. Real radar replay would then test behaviour in operations.
