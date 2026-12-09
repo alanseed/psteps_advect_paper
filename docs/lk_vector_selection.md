@@ -233,3 +233,21 @@ The replay inputs, extraction and verification scripts, wheel, build log and ver
 ### Bounded synthetic wake update · 2026-12-09 UTC
 
 The [36-sequence update experiment](lk_wake_update.md) found that retaining local motion in the wake improved native-truth accuracy, particularly where nearby tracks disappeared. On the agreed full-location reference, recursive Matérn updating increased wet-area dense RMSE from 0.368 to 0.394 km per interval. The direct selected-track method remains the baseline for operational evaluation.
+
+### 2026-12-09 UTC · Decision for the observed Sydney evaluation
+
+Close the wake experiment and carry the ported direct analysis forward. At each issue time, krige the displacements of the currently retained tracks. Keep the preceding all-track analysis for the frozen temporal-departure predictor. The synthetic comparison gave insufficient benefit on the agreed reference to justify carrying a recursive displacement analysis into the observed replay.
+
+The question for the replay is whether the gain in dense-field accuracy under rapid synthetic rainfall evolution translates into a gain in five-minute rainfall nowcast skill on observed significant-weather cases. Pair the frozen three-predictor analysis with ordinary LK filtering at identical issue times, using the same interpolation, backward transport and verifying radar grid. Report whole-field CSI at $1\ \mathrm{mm\,h^{-1}}$ on common valid support. Retain the contingency counts, event contributions and the number of paired forecasts per stratum so the stability of the score can be assessed. CSI at $5\ \mathrm{mm\,h^{-1}}$ is supplementary where exceedance support permits. Report start-up and gap fallbacks explicitly.
+
+The [agreed Sydney challenge panel](sydney_2025_severe_weather_candidates.md) has the following coverage in the archived characterisation table (`syd_2025_characterisation_v1/per_time.csv`). These counts describe source pairs. Forecast eligibility also requires contiguous analysis history and a valid verifying observation.
+
+| 2025 case | Source pairs with vectors | Unavailable pairs |
+| --- | ---: | ---: |
+| 10 February | 208 | 1 |
+| 29 April | 271 | 0 |
+| 1–3 July | 809 | 1 |
+| 10–11 September | 525 | 0 |
+| 12 December | 234 | 0 |
+
+**Proposed stratification.** Estimate $\chi_{30}=\Delta t/\tau_{30}$ at each issue time from preceding and current radar observations using one common motion reference for both methods. The Sydney event archive stores Lagrangian cascade lag correlations and their wavelengths. Check their physical scales, usable lag estimates and coverage before choosing how to estimate $\tau_{30}$ at 30 km. Freeze the estimator and the two empirical tercile boundaries on eligible Sydney archive times outside the challenge panel before scoring. Apply those boundaries unchanged to the five cases. Report undefined estimates and show results by storm within each tercile. The [synthetic settings](lk_inverse_structure_calibration.md) represent prescribed evolution conditions. The [Sydney characterisation](event_characterisation_findings.md) has yet to establish observed terciles.
