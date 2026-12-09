@@ -1,0 +1,1669 @@
+{
+  "methods": [
+    "direct",
+    "persistence",
+    "one_step",
+    "recursive",
+    "undamped"
+  ],
+  "allocation": [
+    "e0_m000_b2.7_a0.75_slow",
+    "e0_m001_b2.7_a0.75_median",
+    "e0_m002_b2.7_a0.75_fast",
+    "e0_m003_b2.7_a1.50_slow",
+    "e0_m004_b2.7_a1.50_median",
+    "e0_m005_b2.7_a1.50_fast",
+    "e0_m006_b2.7_a0.75_slow",
+    "e0_m007_b2.7_a0.75_median",
+    "e0_m008_b2.7_a0.75_fast",
+    "e0_m009_b2.7_a1.50_slow",
+    "e0_m010_b2.7_a1.50_median",
+    "e0_m011_b2.7_a1.50_fast",
+    "e2_m000_b2.7_a0.75_slow",
+    "e2_m001_b2.7_a0.75_median",
+    "e2_m002_b2.7_a0.75_fast",
+    "e2_m003_b2.7_a1.50_slow",
+    "e2_m004_b2.7_a1.50_median",
+    "e2_m005_b2.7_a1.50_fast",
+    "e2_m006_b2.7_a0.75_slow",
+    "e2_m007_b2.7_a0.75_median",
+    "e2_m008_b2.7_a0.75_fast",
+    "e2_m009_b2.7_a1.50_slow",
+    "e2_m010_b2.7_a1.50_median",
+    "e2_m011_b2.7_a1.50_fast",
+    "e4_m000_b2.7_a0.75_slow",
+    "e4_m001_b2.7_a0.75_median",
+    "e4_m002_b2.7_a0.75_fast",
+    "e4_m003_b2.7_a1.50_slow",
+    "e4_m004_b2.7_a1.50_median",
+    "e4_m005_b2.7_a1.50_fast",
+    "e4_m006_b2.7_a0.75_slow",
+    "e4_m007_b2.7_a0.75_median",
+    "e4_m008_b2.7_a0.75_fast",
+    "e4_m009_b2.7_a1.50_slow",
+    "e4_m010_b2.7_a1.50_median",
+    "e4_m011_b2.7_a1.50_fast"
+  ],
+  "all": {
+    "reference": {
+      "wet": {
+        "intervals": 144,
+        "pixel_times": 665921,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.3679111953397142,
+          "persistence": 0.3876443878296258,
+          "one_step": 0.38516521629900075,
+          "recursive": 0.3936032261357712,
+          "undamped": 0.40345888781792355
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": -0.025692030796056975,
+            "interval": [
+              -0.03346916197056745,
+              -0.01826916577756299
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": -0.005958838306145409,
+            "interval": [
+              -0.016448386100613645,
+              0.0047461713758534365
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": -0.008438009836770455,
+            "interval": [
+              -0.010835829157775837,
+              -0.006104627882210253
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.00985566168215235,
+            "interval": [
+              0.008588426503327085,
+              0.011215982000628504
+            ]
+          }
+        }
+      },
+      "lost_wet": {
+        "intervals": 144,
+        "pixel_times": 22724,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.466064702724389,
+          "persistence": 0.4030101069601302,
+          "one_step": 0.40575326110362675,
+          "recursive": 0.4255182414403483,
+          "undamped": 0.44489915565882815
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": 0.040546461284040713,
+            "interval": [
+              0.006223349374811275,
+              0.07336983609280441
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": -0.0225081344802181,
+            "interval": [
+              -0.04181523666712568,
+              -0.003928400485527769
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": -0.019764980336721527,
+            "interval": [
+              -0.03516123627649364,
+              -0.004526948553037208
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.019380914218479872,
+            "interval": [
+              0.014944120724696175,
+              0.024222646075464087
+            ]
+          }
+        }
+      },
+      "regained_wet": {
+        "intervals": 144,
+        "pixel_times": 60011,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.43604639148965596,
+          "persistence": 0.532472048097456,
+          "one_step": 0.5078334789734371,
+          "recursive": 0.4974353992995581,
+          "undamped": 0.5074687034389026
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": -0.06138900780990214,
+            "interval": [
+              -0.07422910886351514,
+              -0.04897106925233518
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.03503664879789786,
+            "interval": [
+              -0.0028419907422698723,
+              0.07283116377863785
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.010398079673879013,
+            "interval": [
+              0.003970385897789776,
+              0.017790435260048882
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.010033304139344501,
+            "interval": [
+              0.008764129278361293,
+              0.01136086058058182
+            ]
+          }
+        }
+      },
+      "continuing_wet": {
+        "intervals": 144,
+        "pixel_times": 496554,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.2784048354920077,
+          "persistence": 0.30788552240067246,
+          "one_step": 0.2861145465335417,
+          "recursive": 0.3026953465471947,
+          "undamped": 0.31271937719304027
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": -0.024290511055187036,
+            "interval": [
+              -0.03437434482328868,
+              -0.01431551073449885
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.005190175853477752,
+            "interval": [
+              -0.006291208632877161,
+              0.016635651984410714
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": -0.01658080001365303,
+            "interval": [
+              -0.019704024281716793,
+              -0.013480597790490696
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.01002403064584556,
+            "interval": [
+              0.008380528717637347,
+              0.011722702812110155
+            ]
+          }
+        }
+      },
+      "wake_wet": {
+        "intervals": 144,
+        "pixel_times": 32918,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.4885195395122362,
+          "persistence": 0.4510191341530281,
+          "one_step": 0.48018469060901586,
+          "recursive": 0.44088328709210617,
+          "undamped": 0.4570169025090685
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": 0.04763625242013003,
+            "interval": [
+              0.015551928788142311,
+              0.0793092387834344
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.01013584706092191,
+            "interval": [
+              -0.013284382599294,
+              0.03268170706145486
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.039301403516909694,
+            "interval": [
+              0.019538085950781967,
+              0.06000523627205938
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.016133615416962344,
+            "interval": [
+              0.01241761697060496,
+              0.020173852237212728
+            ]
+          }
+        }
+      },
+      "wake_dry": {
+        "intervals": 144,
+        "pixel_times": 939670,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.31475942618931746,
+          "persistence": 0.3286456245064772,
+          "one_step": 0.39572662386136465,
+          "recursive": 0.37680891114001164,
+          "undamped": 0.4022792045963386
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": -0.06204948495069418,
+            "interval": [
+              -0.08654180795581982,
+              -0.039530706281832216
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": -0.04816328663353442,
+            "interval": [
+              -0.06338934446101332,
+              -0.033675026552643955
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.01891771272135301,
+            "interval": [
+              0.00305705405133634,
+              0.03447032320683958
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.025470293456326953,
+            "interval": [
+              0.022403303163127736,
+              0.02887451923550505
+            ]
+          }
+        }
+      },
+      "wake_age_1": {
+        "intervals": 144,
+        "pixel_times": 450965,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.33375359487843315,
+          "persistence": 0.3339540849746398,
+          "one_step": 0.33024614270710484,
+          "recursive": 0.38947853713858577,
+          "undamped": 0.41719958935739304
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": -0.05572494226015262,
+            "interval": [
+              -0.08376019807289477,
+              -0.03016573309478744
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": -0.05552445216394597,
+            "interval": [
+              -0.06945550781899555,
+              -0.042439740213568646
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": -0.05923239443148093,
+            "interval": [
+              -0.07370148353388581,
+              -0.04612080099754949
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.027721052218807274,
+            "interval": [
+              0.024015996317025647,
+              0.03182692934845946
+            ]
+          }
+        }
+      },
+      "wake_age_2": {
+        "intervals": 108,
+        "pixel_times": 277388,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.29665219195255493,
+          "persistence": 0.3140646315390833,
+          "one_step": 0.46723867275080017,
+          "recursive": 0.386590578919521,
+          "undamped": 0.4188052310479798
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": -0.08993838696696604,
+            "interval": [
+              -0.1184722311484875,
+              -0.06390121085512881
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": -0.07252594738043766,
+            "interval": [
+              -0.10081905374450618,
+              -0.04549362690293848
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.08064809383127919,
+            "interval": [
+              0.04909847789540226,
+              0.11190916422984419
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.03221465212845881,
+            "interval": [
+              0.02800521608641405,
+              0.03697534573432568
+            ]
+          }
+        }
+      },
+      "wake_age_3": {
+        "intervals": 72,
+        "pixel_times": 165956,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.29925870749579025,
+          "persistence": 0.32557912939872075,
+          "one_step": 0.4704540659419112,
+          "recursive": 0.3859187827642025,
+          "undamped": 0.41856762778963325
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": -0.08666007526841224,
+            "interval": [
+              -0.1195265420779725,
+              -0.055231782140367225
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": -0.06033965336548175,
+            "interval": [
+              -0.08919222815197236,
+              -0.03232480247174237
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.0845352831777087,
+            "interval": [
+              0.05038726606918035,
+              0.11811154864247089
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.03264884502543075,
+            "interval": [
+              0.027525475032094862,
+              0.03810254127373137
+            ]
+          }
+        }
+      },
+      "wake_age_4": {
+        "intervals": 36,
+        "pixel_times": 78279,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.29106614661972835,
+          "persistence": 0.29317155695931146,
+          "one_step": 0.4584903479243743,
+          "recursive": 0.37269534366731016,
+          "undamped": 0.3999739611567295
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": -0.08162919704758181,
+            "interval": [
+              -0.11888429741907768,
+              -0.04355996544719885
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": -0.0795237867079987,
+            "interval": [
+              -0.12807560653912853,
+              -0.033361702058804815
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.08579500425706416,
+            "interval": [
+              0.043235178253650766,
+              0.12834522750553937
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.027278617489419343,
+            "interval": [
+              0.021519563789231023,
+              0.03327491470396914
+            ]
+          }
+        }
+      },
+      "wake_km_0_5": {
+        "intervals": 144,
+        "pixel_times": 972588,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.3231373401084316,
+          "persistence": 0.3340909265102165,
+          "one_step": 0.39913103295734703,
+          "recursive": 0.37956031810162094,
+          "undamped": 0.4046780688581931
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": -0.05642297799318935,
+            "interval": [
+              -0.08095098332345961,
+              -0.03386663575411626
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": -0.04546939159140445,
+            "interval": [
+              -0.06049456461279536,
+              -0.031231824608060958
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.01957071485572609,
+            "interval": [
+              0.0036903742379318346,
+              0.035031392893618715
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.025117750756572133,
+            "interval": [
+              0.022044014198844435,
+              0.02853733989928496
+            ]
+          }
+        }
+      },
+      "wake_km_5_10": {
+        "intervals": 0
+      },
+      "wake_km_10_20": {
+        "intervals": 0
+      },
+      "wake_km_20_inf": {
+        "intervals": 0
+      }
+    },
+    "native": {
+      "wet": {
+        "intervals": 144,
+        "pixel_times": 665921,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.752942116052571,
+          "persistence": 0.7645413396131904,
+          "one_step": 0.7306639661967963,
+          "recursive": 0.7209190864715947,
+          "undamped": 0.7217451239025116
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": 0.03202302958097625,
+            "interval": [
+              0.025998659197168632,
+              0.03803766586970764
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.043622253141595624,
+            "interval": [
+              0.03458086221681823,
+              0.052789333645955935
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.00974487972520155,
+            "interval": [
+              0.007471332830201016,
+              0.01217932219918321
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.0008260374309168039,
+            "interval": [
+              0.00014480678390486058,
+              0.001551308808880744
+            ]
+          }
+        }
+      },
+      "lost_wet": {
+        "intervals": 144,
+        "pixel_times": 22724,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.950471008646759,
+          "persistence": 0.82526820065802,
+          "one_step": 0.8231180400069582,
+          "recursive": 0.7929464809864021,
+          "undamped": 0.7889249391998329
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": 0.15752452766035696,
+            "interval": [
+              0.12584707232438874,
+              0.19015527415519579
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.0323217196716179,
+            "interval": [
+              0.015041679086669623,
+              0.05059909310948667
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.030171559020556127,
+            "interval": [
+              0.0189636897265664,
+              0.04161110312566516
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": -0.004021541786569216,
+            "interval": [
+              -0.006882189339487438,
+              -0.0008376277184653088
+            ]
+          }
+        }
+      },
+      "regained_wet": {
+        "intervals": 144,
+        "pixel_times": 60011,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.8116380352922836,
+          "persistence": 0.9324270314323427,
+          "one_step": 0.8582645360299068,
+          "recursive": 0.8393527548662947,
+          "undamped": 0.8444101536108971
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": -0.02771471957401106,
+            "interval": [
+              -0.03699553559785189,
+              -0.019080556186424673
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.09307427656604805,
+            "interval": [
+              0.057011289077644765,
+              0.12992952025150656
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.01891178116361214,
+            "interval": [
+              0.012100781780354909,
+              0.02656845155947201
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.005057398744602426,
+            "interval": [
+              0.0041606780071095665,
+              0.006017073876315934
+            ]
+          }
+        }
+      },
+      "continuing_wet": {
+        "intervals": 144,
+        "pixel_times": 496554,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.6563773361368033,
+          "persistence": 0.6683886033182675,
+          "one_step": 0.6126660818882024,
+          "recursive": 0.6048971327290343,
+          "undamped": 0.6037744764710071
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": 0.05148020340776893,
+            "interval": [
+              0.0431892574870268,
+              0.05996398453220889
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.06349147058923321,
+            "interval": [
+              0.053206439959122616,
+              0.0747303893447761
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.007768949159168037,
+            "interval": [
+              0.006155786952832834,
+              0.009419705170119433
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": -0.0011226562580272104,
+            "interval": [
+              -0.002011962940340506,
+              -0.00020820774879783715
+            ]
+          }
+        }
+      },
+      "wake_wet": {
+        "intervals": 144,
+        "pixel_times": 32918,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.9678638032153785,
+          "persistence": 0.8862908841960161,
+          "one_step": 0.9032039279949645,
+          "recursive": 0.8259610772146111,
+          "undamped": 0.8215373561848471
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": 0.14190272600076737,
+            "interval": [
+              0.11320340914498192,
+              0.1718640526218362
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.060329806981405,
+            "interval": [
+              0.03920960501420567,
+              0.081224409546795
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.07724285078035342,
+            "interval": [
+              0.05856901829926709,
+              0.09770137860325914
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": -0.004423721029763961,
+            "interval": [
+              -0.007417433900038184,
+              -0.0014636510745564082
+            ]
+          }
+        }
+      },
+      "wake_dry": {
+        "intervals": 144,
+        "pixel_times": 939670,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.8956228797427777,
+          "persistence": 0.8466635876544601,
+          "one_step": 0.8882522724396743,
+          "recursive": 0.8013100768498176,
+          "undamped": 0.8005542510133316
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": 0.09431280289296007,
+            "interval": [
+              0.07485570273909745,
+              0.11521613615060669
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.04535351080464256,
+            "interval": [
+              0.033093014438206864,
+              0.05848936597991907
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.08694219558985672,
+            "interval": [
+              0.07128373681781006,
+              0.10288321791333609
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": -0.0007558258364860349,
+            "interval": [
+              -0.0028682288620119093,
+              0.0014268414712601649
+            ]
+          }
+        }
+      },
+      "wake_age_1": {
+        "intervals": 144,
+        "pixel_times": 450965,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.8907088858113313,
+          "persistence": 0.8054700215103886,
+          "one_step": 0.7987352390094054,
+          "recursive": 0.7960899183121909,
+          "undamped": 0.798904162825924
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": 0.09461896749914045,
+            "interval": [
+              0.07678936177028273,
+              0.11399839241421267
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.009380103198197709,
+            "interval": [
+              -0.0018156946745705447,
+              0.019710247131607597
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.0026453206972144594,
+            "interval": [
+              -0.0046834594019924845,
+              0.009559871281157298
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.002814244513733133,
+            "interval": [
+              0.0007728909615087765,
+              0.005018330425075864
+            ]
+          }
+        }
+      },
+      "wake_age_2": {
+        "intervals": 108,
+        "pixel_times": 277388,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.89992065900566,
+          "persistence": 0.8880255994986674,
+          "one_step": 0.9907191242607825,
+          "recursive": 0.8053884006921376,
+          "undamped": 0.8053430718937196
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": 0.09453225831352241,
+            "interval": [
+              0.07249119530053622,
+              0.11752116092781244
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.08263719880652987,
+            "interval": [
+              0.05954449453417776,
+              0.10641443148549033
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.18533072356864488,
+            "interval": [
+              0.15424046245243675,
+              0.21628075569288344
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": -4.532879841800952e-05,
+            "interval": [
+              -0.002756892759212248,
+              0.0029163092215594485
+            ]
+          }
+        }
+      },
+      "wake_age_3": {
+        "intervals": 72,
+        "pixel_times": 165956,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.9141419028903396,
+          "persistence": 0.9008064752473119,
+          "one_step": 1.002813532544544,
+          "recursive": 0.8145370893155449,
+          "undamped": 0.8108793218768708
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": 0.09960481357479467,
+            "interval": [
+              0.07435668003269791,
+              0.12595377210976014
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.08626938593176703,
+            "interval": [
+              0.06079320645120328,
+              0.11303790457224619
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.18827644322899906,
+            "interval": [
+              0.15583843012036117,
+              0.22142517588168703
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": -0.0036577674386740755,
+            "interval": [
+              -0.007309842902699825,
+              2.8975359466520714e-05
+            ]
+          }
+        }
+      },
+      "wake_age_4": {
+        "intervals": 36,
+        "pixel_times": 78279,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.9075616188329372,
+          "persistence": 0.9024703214337516,
+          "one_step": 0.9858087889329411,
+          "recursive": 0.8158781989787993,
+          "undamped": 0.8098979183053583
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": 0.09168341985413786,
+            "interval": [
+              0.06221541449246731,
+              0.12232423177980269
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.08659212245495229,
+            "interval": [
+              0.054256840281782695,
+              0.1209815525766836
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.1699305899541418,
+            "interval": [
+              0.1331466837126046,
+              0.20843054139496212
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": -0.00598028067344103,
+            "interval": [
+              -0.010606951239820847,
+              -0.0013834572419428996
+            ]
+          }
+        }
+      },
+      "wake_km_0_5": {
+        "intervals": 144,
+        "pixel_times": 972588,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.8984547161545623,
+          "persistence": 0.8480840132119534,
+          "one_step": 0.8888655428175692,
+          "recursive": 0.8020774657622486,
+          "undamped": 0.801198366957351
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": 0.09637725039231371,
+            "interval": [
+              0.07673542670398086,
+              0.1176352883261239
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.04600654744970478,
+            "interval": [
+              0.033663295283240996,
+              0.059261669088727584
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.08678807705532066,
+            "interval": [
+              0.0711254703462496,
+              0.10284460084140534
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": -0.0008790988048975601,
+            "interval": [
+              -0.003022798441786162,
+              0.0013003374659972032
+            ]
+          }
+        }
+      },
+      "wake_km_5_10": {
+        "intervals": 0
+      },
+      "wake_km_10_20": {
+        "intervals": 0
+      },
+      "wake_km_20_inf": {
+        "intervals": 0
+      }
+    }
+  },
+  "by_step": {
+    "reference": [
+      {
+        "intervals": 36,
+        "pixel_times": 166346,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.3597859767359253,
+          "persistence": 0.39065689687128285,
+          "one_step": 0.3760667432995824,
+          "recursive": 0.3760667432995824,
+          "undamped": 0.3805648389905927
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": -0.016280766563657123,
+            "interval": [
+              -0.025351072157040952,
+              -0.007817038376023969
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.01459015357170046,
+            "interval": [
+              -0.02369848535008199,
+              0.04610802668092449
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.004498095691010284,
+            "interval": [
+              0.003666979868988976,
+              0.005386262260769536
+            ]
+          }
+        }
+      },
+      {
+        "intervals": 36,
+        "pixel_times": 166519,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.3737486142172762,
+          "persistence": 0.3948314852496447,
+          "one_step": 0.38901535168631973,
+          "recursive": 0.39770550223174617,
+          "undamped": 0.40614341813075017
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": -0.02395688801446999,
+            "interval": [
+              -0.03352522839427812,
+              -0.01466754109474904
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": -0.0028740169821014905,
+            "interval": [
+              -0.046561229447557466,
+              0.05715352979102489
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": -0.008690150545426434,
+            "interval": [
+              -0.012342435653126406,
+              -0.005144314653650089
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.008437915899004,
+            "interval": [
+              0.007296888431503781,
+              0.009638035840465808
+            ]
+          }
+        }
+      },
+      {
+        "intervals": 36,
+        "pixel_times": 166530,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.357553659333875,
+          "persistence": 0.38790724332682097,
+          "one_step": 0.37697292620696166,
+          "recursive": 0.3893333544736153,
+          "undamped": 0.40146570316702723
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": -0.03177969513974027,
+            "interval": [
+              -0.04511005636570187,
+              -0.019114389697006396
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": -0.0014261111467943066,
+            "interval": [
+              -0.025815656121798477,
+              0.022573565186179225
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": -0.012360428266653622,
+            "interval": [
+              -0.015803733335588037,
+              -0.008915876221932476
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.012132348693411954,
+            "interval": [
+              0.01023930199884673,
+              0.014159826220226041
+            ]
+          }
+        }
+      },
+      {
+        "intervals": 36,
+        "pixel_times": 166526,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.3805565310717802,
+          "persistence": 0.3771819258707547,
+          "one_step": 0.3986058440031393,
+          "recursive": 0.41130730453814085,
+          "undamped": 0.4256615909833239
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": -0.030750773466360626,
+            "interval": [
+              -0.044173740465997334,
+              -0.017669121710700106
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": -0.03412537866738613,
+            "interval": [
+              -0.06512531242679857,
+              -0.00509336499566033
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": -0.01270146053500154,
+            "interval": [
+              -0.01783768970179568,
+              -0.007248152996049454
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.014354286445183051,
+            "interval": [
+              0.012119926273665257,
+              0.01686101311902403
+            ]
+          }
+        }
+      }
+    ],
+    "native": [
+      {
+        "intervals": 36,
+        "pixel_times": 166346,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.752836796815355,
+          "persistence": 0.7673802693148543,
+          "one_step": 0.7277329706726449,
+          "recursive": 0.7277329706726449,
+          "undamped": 0.7276929452538993
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": 0.025103826142710117,
+            "interval": [
+              0.01876010289993044,
+              0.03167001045271426
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.039647298642209394,
+            "interval": [
+              0.010472650276788833,
+              0.0621194142684996
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": -4.0025418745592845e-05,
+            "interval": [
+              -0.0004987242143293297,
+              0.00046916984009647824
+            ]
+          }
+        }
+      },
+      {
+        "intervals": 36,
+        "pixel_times": 166519,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.7515768424076633,
+          "persistence": 0.7671943130965388,
+          "one_step": 0.7288199348845749,
+          "recursive": 0.7199269944027477,
+          "undamped": 0.7203745547979796
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": 0.03164984800491566,
+            "interval": [
+              0.024018833689176625,
+              0.03945441623185301
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.047267318693791194,
+            "interval": [
+              0.014122263371351229,
+              0.0929122355285726
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.008892940481827205,
+            "interval": [
+              0.00574486726355572,
+              0.012406039915512488
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.0004475603952319718,
+            "interval": [
+              -0.00028248142591176805,
+              0.001197874343744018
+            ]
+          }
+        }
+      },
+      {
+        "intervals": 36,
+        "pixel_times": 166530,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.7407606361786446,
+          "persistence": 0.759520949689961,
+          "one_step": 0.7188535011651355,
+          "recursive": 0.7047691657167999,
+          "undamped": 0.7057494871700932
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": 0.0359914704618447,
+            "interval": [
+              0.027186699139208365,
+              0.04490487244717352
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.05475178397316105,
+            "interval": [
+              0.03634019275401613,
+              0.07328672899666348
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.014084335448335539,
+            "interval": [
+              0.011490043391790317,
+              0.016829212818274313
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.000980321453293298,
+            "interval": [
+              -4.8127684918100536e-05,
+              0.0020652945117652583
+            ]
+          }
+        }
+      },
+      {
+        "intervals": 36,
+        "pixel_times": 166526,
+        "sequences": 36,
+        "environments": 3,
+        "rmse": {
+          "direct": 0.7665941888086211,
+          "persistence": 0.7640698263514069,
+          "one_step": 0.74724945806483,
+          "recursive": 0.7312472150941867,
+          "undamped": 0.733163508388074
+        },
+        "contrasts": {
+          "direct_minus_recursive": {
+            "gain": 0.035346973714434404,
+            "interval": [
+              0.026053436450107346,
+              0.04497206809611589
+            ]
+          },
+          "persistence_minus_recursive": {
+            "gain": 0.03282261125722019,
+            "interval": [
+              0.01078870793794027,
+              0.05345524813194683
+            ]
+          },
+          "one_step_minus_recursive": {
+            "gain": 0.016002242970643343,
+            "interval": [
+              0.010867061439261217,
+              0.021655536856003344
+            ]
+          },
+          "undamped_minus_recursive": {
+            "gain": 0.0019162932938873167,
+            "interval": [
+              0.0006858654708735978,
+              0.003160241112588241
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "by_rate": {
+    "slow": {
+      "intervals": 48,
+      "pixel_times": 222266,
+      "sequences": 12,
+      "environments": 3,
+      "rmse": {
+        "direct": 0.3181863946546517,
+        "persistence": 0.33187927764231273,
+        "one_step": 0.32258453313890073,
+        "recursive": 0.32741162069052304,
+        "undamped": 0.33485520526611334
+      },
+      "contrasts": {
+        "direct_minus_recursive": {
+          "gain": -0.009225226035871337,
+          "interval": [
+            -0.01642837003011394,
+            -0.0023421028478565614
+          ]
+        },
+        "persistence_minus_recursive": {
+          "gain": 0.004467656951789689,
+          "interval": [
+            -0.009249749100641691,
+            0.018505154477119534
+          ]
+        },
+        "one_step_minus_recursive": {
+          "gain": -0.004827087551622311,
+          "interval": [
+            -0.007593058171308706,
+            -0.0017858699889584885
+          ]
+        },
+        "undamped_minus_recursive": {
+          "gain": 0.007443584575590301,
+          "interval": [
+            0.006512232057193373,
+            0.008408318376670998
+          ]
+        }
+      }
+    },
+    "median": {
+      "intervals": 48,
+      "pixel_times": 222246,
+      "sequences": 12,
+      "environments": 3,
+      "rmse": {
+        "direct": 0.34728784513418615,
+        "persistence": 0.37457087048559284,
+        "one_step": 0.3721623772769405,
+        "recursive": 0.3822719275165294,
+        "undamped": 0.3935787238176502
+      },
+      "contrasts": {
+        "direct_minus_recursive": {
+          "gain": -0.03498408238234324,
+          "interval": [
+            -0.04579151685613294,
+            -0.02440363892645929
+          ]
+        },
+        "persistence_minus_recursive": {
+          "gain": -0.007701057030936542,
+          "interval": [
+            -0.02075039012634173,
+            0.004973085795020593
+          ]
+        },
+        "one_step_minus_recursive": {
+          "gain": -0.010109550239588871,
+          "interval": [
+            -0.013706926751723445,
+            -0.00646931664986905
+          ]
+        },
+        "undamped_minus_recursive": {
+          "gain": 0.011306796301120803,
+          "interval": [
+            0.00865121177165723,
+            0.013835061970350143
+          ]
+        }
+      }
+    },
+    "fast": {
+      "intervals": 48,
+      "pixel_times": 221409,
+      "sequences": 12,
+      "environments": 3,
+      "rmse": {
+        "direct": 0.4382593462303046,
+        "persistence": 0.45648301536097186,
+        "one_step": 0.460748738481161,
+        "recursive": 0.4711261302002611,
+        "undamped": 0.48194273437000695
+      },
+      "contrasts": {
+        "direct_minus_recursive": {
+          "gain": -0.032866783969956515,
+          "interval": [
+            -0.04633068763530525,
+            -0.020110431965733713
+          ]
+        },
+        "persistence_minus_recursive": {
+          "gain": -0.014643114839289262,
+          "interval": [
+            -0.03554763333997917,
+            0.010629950299146625
+          ]
+        },
+        "one_step_minus_recursive": {
+          "gain": -0.010377391719100126,
+          "interval": [
+            -0.014245393933514065,
+            -0.006370612114438093
+          ]
+        },
+        "undamped_minus_recursive": {
+          "gain": 0.010816604169745836,
+          "interval": [
+            0.00869532576559337,
+            0.013114396634261283
+          ]
+        }
+      }
+    }
+  },
+  "by_environment": {
+    "0": {
+      "intervals": 48,
+      "pixel_times": 130946,
+      "sequences": 12,
+      "environments": 1,
+      "rmse": {
+        "direct": 0.382933915621104,
+        "persistence": 0.40708873428138315,
+        "one_step": 0.39997207227407167,
+        "recursive": 0.4087230403330544,
+        "undamped": 0.4191704270584126
+      },
+      "contrasts": {
+        "direct_minus_recursive": {
+          "gain": -0.025789124711950384,
+          "interval": [
+            -0.03409404338739066,
+            -0.017445606603804027
+          ]
+        },
+        "persistence_minus_recursive": {
+          "gain": -0.0016343060516712526,
+          "interval": [
+            -0.02331983073528866,
+            0.021963514813026844
+          ]
+        },
+        "one_step_minus_recursive": {
+          "gain": -0.008750968058982733,
+          "interval": [
+            -0.01148812906186089,
+            -0.006189129828362137
+          ]
+        },
+        "undamped_minus_recursive": {
+          "gain": 0.010447386725358221,
+          "interval": [
+            0.008308168189612893,
+            0.012857717968792171
+          ]
+        }
+      }
+    },
+    "2": {
+      "intervals": 48,
+      "pixel_times": 156868,
+      "sequences": 12,
+      "environments": 1,
+      "rmse": {
+        "direct": 0.33234864804120257,
+        "persistence": 0.3559516355103803,
+        "one_step": 0.3528236090659275,
+        "recursive": 0.3648622699055153,
+        "undamped": 0.37561948585883514
+      },
+      "contrasts": {
+        "direct_minus_recursive": {
+          "gain": -0.032513621864312725,
+          "interval": [
+            -0.05163025280460376,
+            -0.014482079562528272
+          ]
+        },
+        "persistence_minus_recursive": {
+          "gain": -0.008910634395135009,
+          "interval": [
+            -0.025069648190026342,
+            0.008029918083398965
+          ]
+        },
+        "one_step_minus_recursive": {
+          "gain": -0.012038660839587767,
+          "interval": [
+            -0.017949855709318868,
+            -0.006728699112901769
+          ]
+        },
+        "undamped_minus_recursive": {
+          "gain": 0.010757215953319854,
+          "interval": [
+            0.008077602835098733,
+            0.013762954532462587
+          ]
+        }
+      }
+    },
+    "4": {
+      "intervals": 48,
+      "pixel_times": 378107,
+      "sequences": 12,
+      "environments": 1,
+      "rmse": {
+        "direct": 0.388451022356836,
+        "persistence": 0.39989279369711395,
+        "one_step": 0.4026999675570031,
+        "recursive": 0.4072243681687439,
+        "undamped": 0.4155867505365229
+      },
+      "contrasts": {
+        "direct_minus_recursive": {
+          "gain": -0.018773345811907927,
+          "interval": [
+            -0.028623982111265604,
+            -0.00913640433010821
+          ]
+        },
+        "persistence_minus_recursive": {
+          "gain": -0.007331574471629965,
+          "interval": [
+            -0.02247330147085446,
+            0.007638262071702569
+          ]
+        },
+        "one_step_minus_recursive": {
+          "gain": -0.004524400611740809,
+          "interval": [
+            -0.007740174473378736,
+            -0.0009247278658976899
+          ]
+        },
+        "undamped_minus_recursive": {
+          "gain": 0.008362382367778975,
+          "interval": [
+            0.006837851569263446,
+            0.009996808378366882
+          ]
+        }
+      }
+    }
+  },
+  "no_full_reference": [],
+  "verified": "36 input hashes, first update agreement on 36 sequences, independent fourth update for block 0 per environment",
+  "score_sha256": {
+    "e0_m000_b2.7_a0.75_slow.scores.json": "a4013f726820fd590bcb18036cec6dbfe3d6265ff0babebf88a6b1822aacd4d3",
+    "e0_m001_b2.7_a0.75_median.scores.json": "9f102a198ed75878ed1eeefd9d8dbf2f76ffb10c836ba88e9f98632ed332ebac",
+    "e0_m002_b2.7_a0.75_fast.scores.json": "05848e7f038892d1c92bf9231cdbd4d1f18011c8f20bfe146451e1db44fdfa5c",
+    "e0_m003_b2.7_a1.50_slow.scores.json": "e6a30b1600657c0b790e99a799d30480bdfa4953e47497fead3ab5553836e14e",
+    "e0_m004_b2.7_a1.50_median.scores.json": "54e7f848b9acb09a65632b205183a477e36bbea6911640fc3c3a6802c38871e0",
+    "e0_m005_b2.7_a1.50_fast.scores.json": "680bf391858964728aba51d8b7a2c6898699ccb116a43f2fa1a6549bfa9c230c",
+    "e0_m006_b2.7_a0.75_slow.scores.json": "b460ea34aaa41440f2e1c6e7006443f64e9dcdbc897a6b77dd967e534258a2ab",
+    "e0_m007_b2.7_a0.75_median.scores.json": "958c519d28f3b8ad08db6092e0f0540cea46e2c6df7802c1294bf6f3c8ff6f38",
+    "e0_m008_b2.7_a0.75_fast.scores.json": "37c285c5827ea7b1ed231c7f497be5cbf1e7d748478d6a119f70ba89a4944c41",
+    "e0_m009_b2.7_a1.50_slow.scores.json": "09b030aa1a0c88c6f3c0cc0afaea52d4a3996b29097dcf31a1610f2d55357172",
+    "e0_m010_b2.7_a1.50_median.scores.json": "e959f4506f44bc4f685e62f4094f0c2f4c20874d40d0b997b402382173420c3b",
+    "e0_m011_b2.7_a1.50_fast.scores.json": "cf4e0bc98139c0ba69e49e8f601e461aa8c1eb633868935611c96c71c943995d",
+    "e2_m000_b2.7_a0.75_slow.scores.json": "abf01be032834161bf46e1fa017efb3880f9315250cd70318e85ee87ac7e2efc",
+    "e2_m001_b2.7_a0.75_median.scores.json": "aa1bd9872e32915a8ca21dd5320d4362abea9ceea2e2ac07862901eb227e0c42",
+    "e2_m002_b2.7_a0.75_fast.scores.json": "f1cbf8047e1edbdbd40fdc8db9ba47620eaab2be09bce77ebb87919058e2dafd",
+    "e2_m003_b2.7_a1.50_slow.scores.json": "1affcd004546e22a0d454f6d2e7d3498b0119a81a2eee614fa46ac5e0b63ba27",
+    "e2_m004_b2.7_a1.50_median.scores.json": "6905b93ad25ee77b25e21c642bfd89058c1b30986d99219a8d36b55cee214bed",
+    "e2_m005_b2.7_a1.50_fast.scores.json": "55b6b1b124bc72abdcab6cff1f59d7c8fc9d5a9873f7f24329d7c2a4668100ec",
+    "e2_m006_b2.7_a0.75_slow.scores.json": "f35665e6a3293c74c062af9b42c912d033affd6347fe122cc42bf47e2f99a5f7",
+    "e2_m007_b2.7_a0.75_median.scores.json": "3420d31485c7d60476fecc8f72ce5653ee46556695017532ca7317f7995a8ea4",
+    "e2_m008_b2.7_a0.75_fast.scores.json": "41aac809d2015a7480b4ea0afd19aeeefd2a51d7b029a1637835e3f2fa34118f",
+    "e2_m009_b2.7_a1.50_slow.scores.json": "2433107c41d37d2c422d9bb24de932933285d7b22c338c8f9f76046661ed2545",
+    "e2_m010_b2.7_a1.50_median.scores.json": "4746ce3c6c70c72b319029200836bf90af68bb1b477d40a3f31f75ef26fa544f",
+    "e2_m011_b2.7_a1.50_fast.scores.json": "da46d07c0fade3f9ef737a79270404868c9bcf367ef5a023dcf7ec795a51c28c",
+    "e4_m000_b2.7_a0.75_slow.scores.json": "9d3ff38065e7d4d15545f0f0bf676da3f3d0100d127e7f475927666303024b74",
+    "e4_m001_b2.7_a0.75_median.scores.json": "3a07397de0ef6c1eda36e1fba5d074fb728f0aa9777ae48a42bd47324ac4fd74",
+    "e4_m002_b2.7_a0.75_fast.scores.json": "7232d5f4653416322425ef1a5cb4edcf88b4a4ae2839e5972cc9fa05bcf2fc98",
+    "e4_m003_b2.7_a1.50_slow.scores.json": "f2c8e4adb2bc7fb06f305fb6859545fe9658dfa676e1ad0d226b8b23004fd75f",
+    "e4_m004_b2.7_a1.50_median.scores.json": "43f9b70971361fa892aac2c3933a949d4d4360d961198eef55566a3aa95b05fd",
+    "e4_m005_b2.7_a1.50_fast.scores.json": "4f38015f12b1c562566870f75762e3772ce4f2819dcfdb0b1a9ae1711666345f",
+    "e4_m006_b2.7_a0.75_slow.scores.json": "b34db1c55ebf391494d99e403172aa1af0085f3e92578d25f01f46130f599925",
+    "e4_m007_b2.7_a0.75_median.scores.json": "933cc67554746842088fe064204bf1e2c4d67ce58f2bf83f679a136798f66cf9",
+    "e4_m008_b2.7_a0.75_fast.scores.json": "ea5a507df5480e4e3b5004f5c12917b020bd7a96e478789233c1de360a5fad1c",
+    "e4_m009_b2.7_a1.50_slow.scores.json": "09f33f52faf5830e39bab5069054778fd3e39bceae65b669b6c142aea74e2e00",
+    "e4_m010_b2.7_a1.50_median.scores.json": "7a387677a9361236f3c39cdb83deb9edb2ccddac047e8bf5923271baf240dd20",
+    "e4_m011_b2.7_a1.50_fast.scores.json": "e9a52a9ff0c9e8e1a11d314b46b78198b4ca82c5a006ff8e3fe7a974f0698ad6"
+  }
+}

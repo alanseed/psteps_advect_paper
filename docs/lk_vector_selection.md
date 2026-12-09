@@ -229,3 +229,7 @@ The opt-in Python API `pysteps_param.advection.track_backward_lk` is implemented
 The source checkout passed 23 focused tests. The packaged wheel reproduced all 96 held-out analyses from three consecutive rain grids per case. Track origins, measured displacements and retained IDs matched (10,203 candidates, 8,199 retained). All three predictor columns, the all-track and selected dense grids, and the accepted-rule wet-area RMSE agreed with the banked calculation to absolute tolerance $10^{-10}$; ranking probabilities agreed to $10^{-12}$. The rule resource matched the SHA-256 recorded at acceptance.
 
 The replay inputs, extraction and verification scripts, wheel, build log and verification output are archived under `~/data/alan/psteps_advect_data/runs/paper/lk_selection_port_v1`. Wheel SHA-256 is `183e978847c33e4974b90c9cc72149bba7fb707f85a4bb12ffb7585ed557091a`. The next study is paired nowcast-skill verification on observed significant-weather cases, stratified by low, median and fast $\chi_{30}$ terciles. Design and execution of that study remain pending.
+
+### Bounded synthetic wake update · 2026-12-09 UTC
+
+The [36-sequence update experiment](lk_wake_update.md) found that retaining local motion in the wake improved native-truth accuracy, particularly where nearby tracks disappeared. On the agreed full-location reference, recursive Matérn updating increased wet-area dense RMSE from 0.368 to 0.394 km per interval. The direct selected-track method remains the baseline for operational evaluation.

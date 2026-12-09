@@ -65,7 +65,7 @@ def inventory(root, config):
                 manifest_files_matched=len(actual), environments=rows)
 
 
-def replay(root, config, case=CASE):
+def replay(root, config, case=CASE, *, extra_updates=0):
     block_id = "_".join(case.split("_")[:2])
     env_id = int(case.split("_")[0][1:])
     rate = case.split("_")[-1]
@@ -88,16 +88,19 @@ def replay(root, config, case=CASE):
         yy, xx = np.indices(backward.shape[1:])
         np.testing.assert_allclose(coords[1], [yy+backward[1], xx+backward[0]], atol=1e-10, rtol=0)
         valid = z['declared_after_available']
-        for step in block['generation']['sequences'][case]['updates']:
+        updates = block['generation']['sequences'][case]['updates']
+        assert [s['step'] for s in updates] == list(range(1, 14))
+        for index in range(1, 14 + extra_updates):
             noise = gen_calibrated_stoch_field(base, 250, 250, 1., 15., 0., rng=rng, zerovalue=-.1).field
             field, nxt = g.advance(history, flow, params, band, noise, coords)
-            assert sha256(field.tobytes()).hexdigest() == step['internal_sha256']
+            if index <= 13:
+                assert sha256(field.tobytes()).hexdigest() == updates[index-1]['internal_sha256']
             history = [nxt, history[0]]
-            if step['step'] >= 10:
+            if index >= 10:
                 frames.append(observe(field, available=valid))
-            if step['step'] == 12:
+            if index == 12:
                 np.testing.assert_equal(observe(field)['rain_mm_h'], z['rain_before_mm_h'])
-        np.testing.assert_equal(frames[-1]['rain_mm_h'], z['rain_after_mm_h'])
+        np.testing.assert_equal(frames[3]['rain_mm_h'], z['rain_after_mm_h'])
     return frames, backward, digest(path)
 
 
