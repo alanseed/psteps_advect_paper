@@ -1,5 +1,12 @@
 # Hybrid rainfall advection experiments
 
+**Research closed 28 December 2026.** The selector reduced displacement error in
+synthetic rainfall. In the five Sydney storms, native dense Lucas–Kanade scored
+slightly higher than selection with Matérn kriging at both thresholds and all
+three leads. We retained the native method and concluded manuscript preparation
+without publication. The [final comparison](https://github.com/alanseed/psteps_advect_paper/blob/archive/lk-vector-selection/docs/lk_vector_selection.md)
+records the evidence. The original plans below describe the historical workflow.
+
 Reproducible experiments for a scientific paper evaluating rainfall apparent
 motion, stochastic latent transport and classification of egregious tracking
 errors. Apparent rainfall motion includes pattern evolution; it is not wind

@@ -1,0 +1,7 @@
+{
+  "mean_velocity_m_s": [-0.1, 1.7],
+  "sd_reference_m_s": [1.1, 1.1],
+  "component_sd_levels_m_s": [0.7, 1.1, 1.9],
+  "selection": "Rounded pooled-field median component means and SDs; lower/upper SD settings from Q1/Q3 of the observed OK-grid SDs.",
+  "target": "Plausible observed OK-reconstructed dense apparent-motion fields for backward Lagrangian advection."
+}

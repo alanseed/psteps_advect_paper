@@ -1,0 +1,60 @@
+{
+  "created_utc": "2026-11-29T01:48:04.810589+00:00",
+  "source": "/home/alanseed/data/alan/psteps_advect_data/runs/motion_reconstruction/syd_2025_matern_ok_motion_v1",
+  "previous": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/motion_beta/syd_2025_matern_ok_beta_standard_v2",
+  "cache": "/home/alanseed/alan/psteps_advect_paper/data/motion_power_spectra_2025_v1",
+  "verification": {
+    "status": "complete",
+    "available": 23112,
+    "missing": 22,
+    "storms": 107,
+    "maximum_archived_beta_error": 0.0,
+    "checkpoint_inventory_sha256": "cc9e2d560bc20ee8bee4982c0457eded755ffb8e077ba533b49bba49ae869797",
+    "spectra_sha256": "83edbaceeb4b5b8fa66dbe7a1582e4107fc190537b677214921166958842a617",
+    "source_manifest_sha256": "350ab47e76c1dcd24fa4024f6728c389404cffe5dfa463711ecb0d55354916f5",
+    "catalogue_sha256": "4c349b9e6353af45fa2d39a6959a437f4744caf8ea022e26b2aab947a39874fc",
+    "core_source_sha256": "2fd6f0b622e88e143d8128f80cb5d0920f0111c1021c6c448222c90bff92c889",
+    "previous_summary_sha256": "4e68c115c41736b46c4ed8c064d2c7eef1b46b6c97d10c38d1de9cb178278fbe"
+  },
+  "components": {
+    "u": {
+      "eligible": 23087,
+      "storms": 107,
+      "q1": 2.5483957344597883,
+      "median": 2.735896141818803,
+      "q3": 2.920689893621314,
+      "reference_intercept_db": -84.11641732455236
+    },
+    "v": {
+      "eligible": 23088,
+      "storms": 107,
+      "q1": 2.56952062247345,
+      "median": 2.7543277232426053,
+      "q3": 2.9405648961361366,
+      "reference_intercept_db": -84.36904172665987
+    }
+  },
+  "fit_wavelength_km": [
+    2.5850241556514795,
+    82.53733235054796
+  ],
+  "x_axis": "wavelength_km, logarithmic, decreasing left to right",
+  "shading": "pointwise weighted 25th and 75th percentiles of observed reconstructed spectral power",
+  "weighting": "equal storm, inverse weighted empirical CDF",
+  "normalisation": "z=(field-mean)/population_sd; full-plane mode power=abs(FFT(z))**2/M**2; M=62500 pixels; full-plane sum=1",
+  "cached_power": "native unscaled log power; subtract 20*log10(M) before quantiles and plotting",
+  "displayed_frequency_max_cycles_per_km": 0.5,
+  "rainfall_paper_reference": {
+    "/home/alanseed/alan/psteps_param_paper/workflows/illustrate_power_spectra.py": "a1d938199dd791d9d1d9af3e1343ade10b262722c6b7b46a3b19c1b4d93f1bad",
+    "/home/alanseed/alan/psteps_param_paper/workflows/summarize_power_spectra.py": "6e7655540f788ded81c1205b5f9674194b608e77338b1d79c746df102667d29a"
+  },
+  "estimator": "pysteps_param.rain_stats_compute.power_spectrum_1D(field, scale_break=None)",
+  "figure_script_sha256": "0bd02efc4dd90cebdb9ecc35f3127a21b1f0ca48ad5eb4a9cc8571cf77a5ef7f",
+  "plotted_curves_sha256": "d554841ee6f233bfbd2b7c882154197168920052728e18791e7f66238516287d",
+  "artifacts_sha256": {
+    "pdf": "394e4c46295b172bfbff635d1e79c178e7f5a6085069892454836c9d475488d8",
+    "png": "d7258c114ddbd49a494c4777b49779c90420b441485474ca42fc4debab7c52ab",
+    "svg": "6f5ff1afd394804d8a63e437919b780a3b08c263bb389d8b4567e417d22dc8a7"
+  },
+  "caption_sha256": "3577ad95efd96068dfb863c4ea1df5d1044034f169cfdec341e2f8e249ee3ee9"
+}

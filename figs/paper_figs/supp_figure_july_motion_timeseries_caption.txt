@@ -1,0 +1,1 @@
+Figure 2. Apparent-motion descriptors through the July coastal-low event. Panels (a) projected U and (b) projected V show credible whole-image global translation (solid black) and the arithmetic mean of accepted sparse LK vectors (dashed grey), in m/s. The complete event runs from 30 June 2025 03:55 to 2 July 2025 23:20 UTC.

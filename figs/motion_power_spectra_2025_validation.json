@@ -1,0 +1,102 @@
+{
+  "u": {
+    "all_bin_observed_p25_p50_p75_CDF_checks": true,
+    "wavelength_decreases_left_to_right": true,
+    "axial_nyquist_display_limit": true,
+    "reference_beta": 2.735896141818801,
+    "native_fit_bins": 87
+  },
+  "v": {
+    "all_bin_observed_p25_p50_p75_CDF_checks": true,
+    "wavelength_decreases_left_to_right": true,
+    "axial_nyquist_display_limit": true,
+    "reference_beta": 2.7543277232426044,
+    "native_fit_bins": 87
+  },
+  "rainfall_paper_parity": {
+    "source": "/home/alanseed/alan/psteps_param_paper/workflows/illustrate_power_spectra.py",
+    "source_sha256": "a1d938199dd791d9d1d9af3e1343ade10b262722c6b7b46a3b19c1b4d93f1bad",
+    "comparisons": [
+      {
+        "filename": "syd_1km_qpe_2025-01-05T02:30:00.nc",
+        "component": "u",
+        "parseval_total": 1.0000000000000002,
+        "maximum_relative_difference": 5.121458812595847e-11
+      },
+      {
+        "filename": "syd_1km_qpe_2025-01-05T02:30:00.nc",
+        "component": "v",
+        "parseval_total": 1.0,
+        "maximum_relative_difference": 4.540701148414428e-11
+      },
+      {
+        "filename": "syd_1km_qpe_2025-03-03T19:25:00.nc",
+        "component": "u",
+        "parseval_total": 0.9999999999999999,
+        "maximum_relative_difference": 6.539390140503087e-10
+      },
+      {
+        "filename": "syd_1km_qpe_2025-03-03T19:25:00.nc",
+        "component": "v",
+        "parseval_total": 0.9999999999999998,
+        "maximum_relative_difference": 1.8527412937174859e-10
+      },
+      {
+        "filename": "syd_1km_qpe_2025-05-11T07:45:00.nc",
+        "component": "u",
+        "parseval_total": 1.0,
+        "maximum_relative_difference": 3.932665304517968e-11
+      },
+      {
+        "filename": "syd_1km_qpe_2025-05-11T07:45:00.nc",
+        "component": "v",
+        "parseval_total": 1.0000000000000004,
+        "maximum_relative_difference": 3.311217966484037e-11
+      },
+      {
+        "filename": "syd_1km_qpe_2025-07-02T09:25:00.nc",
+        "component": "u",
+        "parseval_total": 1.0000000000000002,
+        "maximum_relative_difference": 1.9845114440641964e-10
+      },
+      {
+        "filename": "syd_1km_qpe_2025-07-02T09:25:00.nc",
+        "component": "v",
+        "parseval_total": 1.0,
+        "maximum_relative_difference": 7.474987295807978e-11
+      },
+      {
+        "filename": "syd_1km_qpe_2025-08-21T19:35:00.nc",
+        "component": "u",
+        "parseval_total": 1.0,
+        "maximum_relative_difference": 2.6171176337186353e-11
+      },
+      {
+        "filename": "syd_1km_qpe_2025-08-21T19:35:00.nc",
+        "component": "v",
+        "parseval_total": 1.0,
+        "maximum_relative_difference": 3.6517677770575574e-11
+      },
+      {
+        "filename": "syd_1km_qpe_2025-12-21T21:35:00.nc",
+        "component": "u",
+        "parseval_total": 0.9999999999999999,
+        "maximum_relative_difference": 1.1791123633031475e-10
+      },
+      {
+        "filename": "syd_1km_qpe_2025-12-21T21:35:00.nc",
+        "component": "v",
+        "parseval_total": 1.0000000000000002,
+        "maximum_relative_difference": 3.29989369163286e-11
+      }
+    ]
+  },
+  "greyscale_rgb_channels_identical": true,
+  "png_dimensions": [
+    2880,
+    1400
+  ],
+  "all_archived_beta_maximum_error": 0.0,
+  "plotted_curves_sha256": "d554841ee6f233bfbd2b7c882154197168920052728e18791e7f66238516287d",
+  "verification_script_sha256": "a982da0e61bd0bf185e37db302185faa49b74c2831bea0efbabf50e3bbb105c9"
+}

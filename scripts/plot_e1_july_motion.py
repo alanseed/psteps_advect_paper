@@ -70,6 +70,8 @@ def plot(source, out, figdir):
                                           ("lk_mean_"+c, "--", "0.6", "Mean LK")):
             vals = np.array([r[key] if r[key] is not None else np.nan for r in rows])
             ax.plot(times, vals, color=colour, ls=style, lw=.8, label=label)
+        ax.set_axisbelow(True)
+        ax.grid(True, which="major", axis="both", color="0.86", linewidth=.5)
         ax.axhline(0, color="0.8", lw=.6, zorder=0)
         ax.set_ylabel(f"{c.upper()} (m/s)")
         ax.text(.015, .96, f"({chr(97+i)})", transform=ax.transAxes, va="top")
