@@ -1,0 +1,18 @@
+# From /home/alanseed/alan/psteps_advect_observation with the bom_cases interpreter
+export PYTHONPATH=src
+export OPENBLAS_NUM_THREADS=1
+export OMP_NUM_THREADS=1
+python -m psteps_advect.corrected_main run --workers 6 --output ARCHIVE
+python scripts/report_corrected_main.py audit --workers 2 --archive ARCHIVE
+python scripts/report_corrected_main.py e2 --archive ARCHIVE
+python scripts/report_corrected_main.py e5 --archive ARCHIVE
+python scripts/verify_corrected_main_analysis.py --archive ARCHIVE
+python scripts/write_corrected_main_reports.py --archive ARCHIVE
+python scripts/verify_corrected_main_resume.py --archive ARCHIVE
+python scripts/seal_corrected_main.py --archive ARCHIVE
+
+# Replace ARCHIVE with the frozen archive path in experiment.json.
+# Numerical run resumes completed blocks after checksum validation.
+# The E2 development model is immutable; existing final analysis is reused.
+# Audit/summary/report commands rewrite derived products and need a new seal.
+# To create a new run, use prepare --output NEW_PATH with original parents present.

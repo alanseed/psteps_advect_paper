@@ -1,0 +1,11 @@
+{
+  "config_sha256": "be534ca8a5f5dc6106bcf9528fbf34e9f07e8cffda814785f151b98e6d816cab",
+  "sources": {
+    "/home/alanseed/alan/psteps_advect_observation/scripts/extend_central_residual_model.py": "6bbe1e3deebd820f26a8fe43c06995b973e14882058aa0f423adba510cf661eb",
+    "/home/alanseed/alan/psteps_advect_observation/src/psteps_advect/central_residual_model.py": "d822a59bb66a106150e75f37317e7422ccc1a88574104f6fdcb47a70614ca92e"
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  }
+}

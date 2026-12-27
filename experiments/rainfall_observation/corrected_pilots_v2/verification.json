@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "e2_pairs": 108,
+  "e5_pairs": 72,
+  "direction": "t0 -> t-5, backward references without sign reversal",
+  "observation_checks": 360,
+  "native_lk_reruns": 18,
+  "full_13_update_evolution_rechecks": 6,
+  "qa_rejections": 0,
+  "maximum_renderer_readback_error": 0.0,
+  "maximum_direct_truth_difference": 0.0,
+  "legacy_initial_raw_equal_nonreplacement": 10,
+  "source_payload_masks_qa_packing_scores_verified": true
+}

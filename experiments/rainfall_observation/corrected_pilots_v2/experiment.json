@@ -1,0 +1,1603 @@
+{
+  "schema": 1,
+  "created_utc": "2026-12-01T00:34:56.792965+00:00",
+  "environments": [
+    {
+      "environment": 0,
+      "storm_id": "6b02748b146d6af5e47fae5a",
+      "war_tercile": 1,
+      "split": "development",
+      "storm_start_utc": "2025-09-16T09:35:00Z",
+      "source_time_utc": "2025-09-16T20:05:00Z",
+      "field_parameter_sha256": "960bdb5acc84771d1da57e8614413cf09c67deb9bb50df709f649cd98012cc9d",
+      "source_pair_sha256": "2b2e0656d3f4bf9cb91a04076a65466d31124bb0d5c9d75cde55588cb7cf88a8",
+      "source_payload_sha256": "7f8f0f2171756d8b0f42a791d9cc3a44c761361634e9df38a9adfa2c6c709a9d",
+      "distance": 0.07327592326030162,
+      "selection_descriptors": [
+        "rain_fraction",
+        "ordinary_stdev_db",
+        "beta_1",
+        "beta_2"
+      ],
+      "target_medians": [
+        0.057472,
+        3.039353300764955,
+        -2.3014667899652435,
+        -3.0629810912282713
+      ],
+      "iqrs": [
+        0.041328000000000004,
+        0.660894823927749,
+        0.5436982183034851,
+        0.1777199891427803
+      ],
+      "rain_parameters": {
+        "mean_db": 2.2827711235658024,
+        "stdev_db": 4.086453593825705,
+        "rain_fraction": 0.060432,
+        "beta_1": -2.2690260408118803,
+        "beta_2": -3.082225796418461
+      },
+      "observed": {
+        "beta_1": -2.2690260408118803,
+        "beta_2": -3.082225796418461,
+        "latent_mean_db": 2.2827711235658024,
+        "latent_stdev_db": 4.086453593825705,
+        "max_rain_mm_h": 42.300000000000004,
+        "mean_rain_mm_h": 0.2300928,
+        "ordinary_mean_db": 3.7530186185854246,
+        "ordinary_stdev_db": 3.0039768884013283,
+        "rain_fraction": 0.060432,
+        "stdev_rain_mm_h": 1.0095215616261795
+      },
+      "scale_break_km": 15.0,
+      "transform": {
+        "transform": "dB",
+        "threshold": 0.0,
+        "zerovalue": -0.1
+      },
+      "latent_fit_cutoff_dbr": 1.25,
+      "source_parameter_id": "6b028165aa0559f2313ff9d8",
+      "original_source_time_utc": "2025-09-16T20:05:00Z",
+      "original_screen": {
+        "compatible": true,
+        "reason": "compatible",
+        "upper_dbr": 14.910862036861559,
+        "upper_mm_h": 30.980341710915965,
+        "maximum_mm_h": 200.0,
+        "cdf_epsilon": 0.001
+      },
+      "screen": {
+        "compatible": true,
+        "reason": "compatible",
+        "upper_dbr": 14.910862036861559,
+        "upper_mm_h": 30.980341710915965,
+        "maximum_mm_h": 200.0,
+        "cdf_epsilon": 0.001
+      },
+      "replacement": false
+    },
+    {
+      "environment": 1,
+      "storm_id": "6b02748b146d6af5e47fae69",
+      "war_tercile": 1,
+      "split": "transfer",
+      "storm_start_utc": "2025-11-15T02:30:00Z",
+      "source_time_utc": "2025-11-15T06:20:00Z",
+      "field_parameter_sha256": "015c1a37d80e3553c1061415a55803af75b2b67f8ee4035adb77aaf59ef03348",
+      "source_pair_sha256": "432aaa12c989ff1e21381f68bbad6bda447dd7a4f129b5ca9d791b055d5a165d",
+      "source_payload_sha256": "6ef33c59c51cd41529f379b1843dacc39e72d55308beda60c5cec44c7fddd53b",
+      "distance": 0.06591984430505507,
+      "selection_descriptors": [
+        "rain_fraction",
+        "ordinary_stdev_db",
+        "beta_1",
+        "beta_2"
+      ],
+      "target_medians": [
+        0.05992,
+        4.134676129063087,
+        -1.8671609908117186,
+        -3.3582059458089213
+      ],
+      "iqrs": [
+        0.033376,
+        1.2376104437762652,
+        0.43403829782503656,
+        0.2575122506156804
+      ],
+      "rain_parameters": {
+        "mean_db": 1.8504420103711219,
+        "stdev_db": 6.290807310159707,
+        "rain_fraction": 0.064448,
+        "beta_1": -1.8671609908117186,
+        "beta_2": -3.3333808439861783
+      },
+      "observed": {
+        "beta_1": -1.8671609908117186,
+        "beta_2": -3.3333808439861783,
+        "latent_mean_db": 1.8504420103711219,
+        "latent_stdev_db": 6.290807310159707,
+        "max_rain_mm_h": 99.4,
+        "mean_rain_mm_h": 0.4700336,
+        "ordinary_mean_db": 5.656884812152085,
+        "ordinary_stdev_db": 4.173796319636362,
+        "rain_fraction": 0.064448,
+        "stdev_rain_mm_h": 3.813416538338166
+      },
+      "scale_break_km": 15.0,
+      "transform": {
+        "transform": "dB",
+        "threshold": 0.0,
+        "zerovalue": -0.1
+      },
+      "latent_fit_cutoff_dbr": 1.25,
+      "source_parameter_id": "6b028175aa0559f231400114",
+      "original_source_time_utc": "2025-11-15T06:20:00Z",
+      "original_screen": {
+        "compatible": true,
+        "reason": "compatible",
+        "upper_dbr": 21.29049799210329,
+        "upper_mm_h": 134.60146885649814,
+        "maximum_mm_h": 200.0,
+        "cdf_epsilon": 0.001
+      },
+      "screen": {
+        "compatible": true,
+        "reason": "compatible",
+        "upper_dbr": 21.29049799210329,
+        "upper_mm_h": 134.60146885649814,
+        "maximum_mm_h": 200.0,
+        "cdf_epsilon": 0.001
+      },
+      "replacement": false
+    },
+    {
+      "environment": 2,
+      "storm_id": "6b02748b146d6af5e47fae6f",
+      "war_tercile": 2,
+      "split": "development",
+      "storm_start_utc": "2025-12-06T06:50:00Z",
+      "source_time_utc": "2025-12-06T11:00:00Z",
+      "field_parameter_sha256": "0532882eb27d5c808ff8093e938bb1f317dc0d3cd90671eca81027cb0f16dc99",
+      "source_pair_sha256": "0c0691f937e42600fb1d2e447e847b697cea4d10cf4db34f2328ac60faee3dbd",
+      "source_payload_sha256": "7c6454a47ee73ee03c88937f2186057850b3d8c20a892d5ce8b42be291cfb58b",
+      "distance": 0.14183634325957467,
+      "selection_descriptors": [
+        "rain_fraction",
+        "ordinary_stdev_db",
+        "beta_1",
+        "beta_2"
+      ],
+      "target_medians": [
+        0.062032,
+        2.9457319368544423,
+        -1.8609893073164112,
+        -3.184301988531525
+      ],
+      "iqrs": [
+        0.019648000000000006,
+        1.3218714809023417,
+        0.45900056490698304,
+        0.3592264708206474
+      ],
+      "rain_parameters": {
+        "mean_db": 3.481840319260436,
+        "stdev_db": 2.952814725029557,
+        "rain_fraction": 0.058656,
+        "beta_1": -1.8787669621331549,
+        "beta_2": -3.1517686615404212
+      },
+      "observed": {
+        "beta_1": -1.8787669621331549,
+        "beta_2": -3.1517686615404212,
+        "latent_mean_db": 3.481840319260436,
+        "latent_stdev_db": 2.952814725029557,
+        "max_rain_mm_h": 19.5,
+        "mean_rain_mm_h": 0.1924256,
+        "ordinary_mean_db": 3.7156841716638906,
+        "ordinary_stdev_db": 2.5938165783728526,
+        "rain_fraction": 0.058656,
+        "stdev_rain_mm_h": 0.8210051817526123
+      },
+      "scale_break_km": 15.0,
+      "transform": {
+        "transform": "dB",
+        "threshold": 0.0,
+        "zerovalue": -0.1
+      },
+      "latent_fit_cutoff_dbr": 1.25,
+      "source_parameter_id": "6b02817baa0559f2314003fe",
+      "original_source_time_utc": "2025-12-06T11:00:00Z",
+      "original_screen": {
+        "compatible": true,
+        "reason": "compatible",
+        "upper_dbr": 12.606723776674801,
+        "upper_mm_h": 18.225203138290244,
+        "maximum_mm_h": 200.0,
+        "cdf_epsilon": 0.001
+      },
+      "screen": {
+        "compatible": true,
+        "reason": "compatible",
+        "upper_dbr": 12.606723776674801,
+        "upper_mm_h": 18.225203138290244,
+        "maximum_mm_h": 200.0,
+        "cdf_epsilon": 0.001
+      },
+      "replacement": false
+    },
+    {
+      "environment": 3,
+      "storm_id": "6b02748b146d6af5e47fae70",
+      "war_tercile": 2,
+      "split": "transfer",
+      "storm_start_utc": "2025-12-10T07:45:00Z",
+      "source_time_utc": "2025-12-10T10:50:00Z",
+      "field_parameter_sha256": "b46d2eeaee5d5b859f2fd3fa4e3b90912117b0620b89ada7eb5658e4ba761979",
+      "source_pair_sha256": "33c8a8aef2b66a453c64e878970f97ea47ca31c8daa863a17ae684becbd21521",
+      "source_payload_sha256": "2d628b4ffb67802d36ef69908ab5121beb901270582c0114c75bfb9a5cd64620",
+      "distance": 0.28950413700631883,
+      "selection_descriptors": [
+        "rain_fraction",
+        "ordinary_stdev_db",
+        "beta_1",
+        "beta_2"
+      ],
+      "target_medians": [
+        0.078656,
+        4.992799171597124,
+        -2.076353021188402,
+        -3.202879164260972
+      ],
+      "iqrs": [
+        0.021807999999999994,
+        1.4554837361191213,
+        0.30181935637728463,
+        0.3065452729164613
+      ],
+      "rain_parameters": {
+        "mean_db": 4.393095110342943,
+        "stdev_db": 5.658010084424188,
+        "rain_fraction": 0.080048,
+        "beta_1": -2.201308362334731,
+        "beta_2": -3.1277205024504258
+      },
+      "observed": {
+        "beta_1": -2.201308362334731,
+        "beta_2": -3.1277205024504258,
+        "latent_mean_db": 4.393095110342943,
+        "latent_stdev_db": 5.658010084424188,
+        "max_rain_mm_h": 99.4,
+        "mean_rain_mm_h": 0.6358752,
+        "ordinary_mean_db": 6.230459819847054,
+        "ordinary_stdev_db": 4.359663652510688,
+        "rain_fraction": 0.080048,
+        "stdev_rain_mm_h": 3.914501900628605
+      },
+      "scale_break_km": 15.0,
+      "transform": {
+        "transform": "dB",
+        "threshold": 0.0,
+        "zerovalue": -0.1
+      },
+      "latent_fit_cutoff_dbr": 1.25,
+      "source_parameter_id": "6b02817caa0559f23140045e",
+      "original_source_time_utc": "2025-12-10T12:15:00Z",
+      "original_screen": {
+        "compatible": false,
+        "reason": "deterministic_upper_limit",
+        "upper_dbr": 25.553278710145086,
+        "upper_mm_h": 359.19300539602,
+        "maximum_mm_h": 200.0,
+        "cdf_epsilon": 0.001
+      },
+      "screen": {
+        "compatible": true,
+        "reason": "compatible",
+        "upper_dbr": 21.877660661853845,
+        "upper_mm_h": 154.0870235743677,
+        "maximum_mm_h": 200.0,
+        "cdf_epsilon": 0.001
+      },
+      "replacement": true
+    },
+    {
+      "environment": 4,
+      "storm_id": "6b02748b146d6af5e47fae61",
+      "war_tercile": 3,
+      "split": "development",
+      "storm_start_utc": "2025-10-12T05:40:00Z",
+      "source_time_utc": "2025-10-12T09:20:00Z",
+      "field_parameter_sha256": "823d4ff8176c3f5cc5840791d18d80c2288e1f31296afd10b41dedd882ce8256",
+      "source_pair_sha256": "ab6c8746252f999cf49d988b5bca7e00b1319eab94bcd03e362eebe095d9e68e",
+      "source_payload_sha256": "d3b7629bf23ed6c2fd2b8788cb3cc2c457423d62d8200dafb20c1ce6ef3d820b",
+      "distance": 0.13689361986881177,
+      "selection_descriptors": [
+        "rain_fraction",
+        "ordinary_stdev_db",
+        "beta_1",
+        "beta_2"
+      ],
+      "target_medians": [
+        0.156672,
+        2.981965714651015,
+        -2.5326122067490355,
+        -3.1306874455301497
+      ],
+      "iqrs": [
+        0.199792,
+        0.7717729966070177,
+        0.38064635543016934,
+        0.23730827230916818
+      ],
+      "rain_parameters": {
+        "mean_db": 2.379228930890472,
+        "stdev_db": 4.3521731045547645,
+        "rain_fraction": 0.17528,
+        "beta_1": -2.540544890960457,
+        "beta_2": -3.185312653804566
+      },
+      "observed": {
+        "beta_1": -2.540544890960457,
+        "beta_2": -3.185312653804566,
+        "latent_mean_db": 2.379228930890472,
+        "latent_stdev_db": 4.3521731045547645,
+        "max_rain_mm_h": 29.700000000000003,
+        "mean_rain_mm_h": 0.6885568000000001,
+        "ordinary_mean_db": 4.268707759304384,
+        "ordinary_stdev_db": 3.1389527383807816,
+        "rain_fraction": 0.17528,
+        "stdev_rain_mm_h": 1.8807234175108685
+      },
+      "scale_break_km": 15.0,
+      "transform": {
+        "transform": "dB",
+        "threshold": 0.0,
+        "zerovalue": -0.1
+      },
+      "latent_fit_cutoff_dbr": 1.25,
+      "source_parameter_id": "6b02816caa0559f2313ffcfc",
+      "original_source_time_utc": "2025-10-12T09:20:00Z",
+      "original_screen": {
+        "compatible": true,
+        "reason": "compatible",
+        "upper_dbr": 15.828454860620273,
+        "upper_mm_h": 38.26885655853409,
+        "maximum_mm_h": 200.0,
+        "cdf_epsilon": 0.001
+      },
+      "screen": {
+        "compatible": true,
+        "reason": "compatible",
+        "upper_dbr": 15.828454860620273,
+        "upper_mm_h": 38.26885655853409,
+        "maximum_mm_h": 200.0,
+        "cdf_epsilon": 0.001
+      },
+      "replacement": false
+    },
+    {
+      "environment": 5,
+      "storm_id": "6b02748b146d6af5e47fae38",
+      "war_tercile": 3,
+      "split": "transfer",
+      "storm_start_utc": "2025-05-17T07:45:00Z",
+      "source_time_utc": "2025-05-17T16:55:00Z",
+      "field_parameter_sha256": "8c5117b199fdc582a12a6f37ea8885d254a0e4b0e0f35b70cc2ea9efa605de63",
+      "source_pair_sha256": "efddbe8fd3100213fe402b5078b068a466a2e51a2c47f91fc9bc4d5e6c9a6038",
+      "source_payload_sha256": "f3a792bf507dd1f160e4061bdb4c7588e77435dc5e3a0e4259f0183de99c8f87",
+      "distance": 0.07535436818488156,
+      "selection_descriptors": [
+        "rain_fraction",
+        "ordinary_stdev_db",
+        "beta_1",
+        "beta_2"
+      ],
+      "target_medians": [
+        0.120008,
+        3.6483946681112753,
+        -2.1174636199152195,
+        -2.9172819342095835
+      ],
+      "iqrs": [
+        0.07190000000000002,
+        0.6073557670316174,
+        0.47616015061098715,
+        0.23089087055369317
+      ],
+      "rain_parameters": {
+        "mean_db": 3.2591296938166683,
+        "stdev_db": 4.827178251780575,
+        "rain_fraction": 0.112192,
+        "beta_1": -2.066443492052,
+        "beta_2": -2.9130338313072297
+      },
+      "observed": {
+        "beta_1": -2.066443492052,
+        "beta_2": -2.9130338313072297,
+        "latent_mean_db": 3.2591296938166683,
+        "latent_stdev_db": 4.827178251780575,
+        "max_rain_mm_h": 81.80000000000001,
+        "mean_rain_mm_h": 0.586384,
+        "ordinary_mean_db": 5.0809661172272405,
+        "ordinary_stdev_db": 3.6076027744890746,
+        "rain_fraction": 0.112192,
+        "stdev_rain_mm_h": 2.697844273590305
+      },
+      "scale_break_km": 15.0,
+      "transform": {
+        "transform": "dB",
+        "threshold": 0.0,
+        "zerovalue": -0.1
+      },
+      "latent_fit_cutoff_dbr": 1.25,
+      "source_parameter_id": "6b028112aa0559f2313fd404",
+      "original_source_time_utc": "2025-05-17T16:55:00Z",
+      "original_screen": {
+        "compatible": true,
+        "reason": "compatible",
+        "upper_dbr": 18.176231875099667,
+        "upper_mm_h": 65.70874727254106,
+        "maximum_mm_h": 200.0,
+        "cdf_epsilon": 0.001
+      },
+      "screen": {
+        "compatible": true,
+        "reason": "compatible",
+        "upper_dbr": 18.176231875099667,
+        "upper_mm_h": 65.70874727254106,
+        "maximum_mm_h": 200.0,
+        "cdf_epsilon": 0.001
+      },
+      "replacement": false
+    }
+  ],
+  "jobs": [
+    {
+      "environment": 0,
+      "split": "development",
+      "block": 0,
+      "phase": "development",
+      "rain_seed": [
+        3982869044,
+        160514004,
+        1812096459,
+        1798034774
+      ],
+      "motion_seed": [
+        419970259,
+        786955038,
+        3521691072,
+        1913829926
+      ],
+      "block_id": "e0_m000",
+      "e2_inputs": [
+        {
+          "key": "e0_m000_b2.3_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e0_m000_b2.3_a0.64.npz",
+          "sha256": "86e2a2cac209dd1534f2795604a7e175161a617c91b76162c3bfb14572a0881e",
+          "beta": 2.3,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e0_m000_b2.3_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e0_m000_b2.3_a1.00.npz",
+          "sha256": "6795499b75737f4a4201510357e110b5bb403b931a23211f1eec5e5bdfa4c3f1",
+          "beta": 2.3,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e0_m000_b2.3_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e0_m000_b2.3_a1.73.npz",
+          "sha256": "686bb3731bdd399ff4ee5fd14d460eb68f2403b60936d095b6f81aad260307c0",
+          "beta": 2.3,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e0_m000_b2.7_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e0_m000_b2.7_a0.64.npz",
+          "sha256": "53eb4fa94074f69198a3be549d0d953b2a86067425961cbe507a5937a7c974ed",
+          "beta": 2.7,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e0_m000_b2.7_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e0_m000_b2.7_a1.00.npz",
+          "sha256": "37563445ec59e950c1f63686962ada5db7d1e79020906a38fb40142f4a36f5bf",
+          "beta": 2.7,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e0_m000_b2.7_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e0_m000_b2.7_a1.73.npz",
+          "sha256": "41c50357eef33ced258f091a75696d9e6056be59de4930e19d964bffed089157",
+          "beta": 2.7,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e0_m000_b3.1_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e0_m000_b3.1_a0.64.npz",
+          "sha256": "03f9e21ee664c46db76f4df57ff8f115026c18079bb238083872a63e293a676b",
+          "beta": 3.1,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e0_m000_b3.1_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e0_m000_b3.1_a1.00.npz",
+          "sha256": "77e521a5d15b638525460cdd0b5cc5b4460003ee0fe492f975e8d879ebf8da27",
+          "beta": 3.1,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e0_m000_b3.1_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e0_m000_b3.1_a1.73.npz",
+          "sha256": "139d7230853c605767e6c1fe4bac7a92a3e30dbc86b18d4194ff9dd7485f3ea5",
+          "beta": 3.1,
+          "amplitude": 1.727272727272727
+        }
+      ],
+      "e5_motion_input": {
+        "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e0_m000_b2.7_a0.75_slow_transport.npz",
+        "sha256": "42d13c9661fb7ceeeb6bf3349599244f16a6228649e5c478ad8d904d9801f5ba"
+      }
+    },
+    {
+      "environment": 0,
+      "split": "development",
+      "block": 1,
+      "phase": "development",
+      "rain_seed": [
+        3710994770,
+        1750741670,
+        1655513597,
+        2967589562
+      ],
+      "motion_seed": [
+        3992893214,
+        1276344565,
+        2889552186,
+        2657514915
+      ],
+      "block_id": "e0_m001",
+      "e2_inputs": [
+        {
+          "key": "e0_m001_b2.3_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e0_m001_b2.3_a0.64.npz",
+          "sha256": "4a1524426964d4c228fd7b15b95c84e708df8146d5b9affe2f35976e99ef7b50",
+          "beta": 2.3,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e0_m001_b2.3_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e0_m001_b2.3_a1.00.npz",
+          "sha256": "45c3ee7990038b3b9654c36c4290c956d4b8d212e978e9c967bb57ef3297ce58",
+          "beta": 2.3,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e0_m001_b2.3_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e0_m001_b2.3_a1.73.npz",
+          "sha256": "122897acfcf913808f4bc6e78cf27b970303567b57377f3eac2308463501c9cd",
+          "beta": 2.3,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e0_m001_b2.7_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e0_m001_b2.7_a0.64.npz",
+          "sha256": "a58e782000737bf298416870144ae74bcac59a9fa4165daac8695fddd8badfbc",
+          "beta": 2.7,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e0_m001_b2.7_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e0_m001_b2.7_a1.00.npz",
+          "sha256": "c9055c80fb1b586a7711942db0603d0b4aac148372a01314eeb8b9cfadea0dda",
+          "beta": 2.7,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e0_m001_b2.7_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e0_m001_b2.7_a1.73.npz",
+          "sha256": "7be79fd341c28b7a48055b79ce085db0e42226e2e41cd08cc534085a3d94c0a2",
+          "beta": 2.7,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e0_m001_b3.1_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e0_m001_b3.1_a0.64.npz",
+          "sha256": "bd5abfeca9abbbe8f3bca7549164160f2285dd02d69fdcefbe3960a0dc4e97d8",
+          "beta": 3.1,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e0_m001_b3.1_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e0_m001_b3.1_a1.00.npz",
+          "sha256": "a6777fe37694daccbfaa1e6c1433a7c4c8ecff453fd562ea7d409462c87b5423",
+          "beta": 3.1,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e0_m001_b3.1_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e0_m001_b3.1_a1.73.npz",
+          "sha256": "9ba5c2452a8b08790ae5a48fbfc84463fe1f8ec5494203c8370190058bdd15b0",
+          "beta": 3.1,
+          "amplitude": 1.727272727272727
+        }
+      ],
+      "e5_motion_input": {
+        "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e0_m001_b2.7_a0.75_slow_transport.npz",
+        "sha256": "9a344bede3d831b66add5944b825cf03a894daff9694dc4b86157bd13343df6c"
+      }
+    },
+    {
+      "environment": 1,
+      "split": "transfer",
+      "block": 0,
+      "phase": "transfer",
+      "rain_seed": [
+        197158315,
+        278968411,
+        2680818600,
+        302325497
+      ],
+      "motion_seed": [
+        1117854715,
+        1795267306,
+        1644633222,
+        762665569
+      ],
+      "block_id": "e1_m000",
+      "e2_inputs": [
+        {
+          "key": "e1_m000_b2.3_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e1_m000_b2.3_a0.64.npz",
+          "sha256": "d9ccad35cd383b0216afb227a801d34c7bcbc70c0a77fea7b4ebef7567d9d07d",
+          "beta": 2.3,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e1_m000_b2.3_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e1_m000_b2.3_a1.00.npz",
+          "sha256": "fabd61b51dbaa0616a90f5eb480abea13d6567ac3a267535517a5e3245882e13",
+          "beta": 2.3,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e1_m000_b2.3_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e1_m000_b2.3_a1.73.npz",
+          "sha256": "ffbf57a376255cd162886c11ccc4705944db71df7c88b4d848ba702f1152e13f",
+          "beta": 2.3,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e1_m000_b2.7_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e1_m000_b2.7_a0.64.npz",
+          "sha256": "0d7787752a3ac82aae966c609a07816b42f5d6be3bbd269f68a0836899b956b4",
+          "beta": 2.7,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e1_m000_b2.7_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e1_m000_b2.7_a1.00.npz",
+          "sha256": "3778839096d6997cb8ff1a27fe2888d2227b06277a35259bcb5530ea9819a915",
+          "beta": 2.7,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e1_m000_b2.7_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e1_m000_b2.7_a1.73.npz",
+          "sha256": "133df8e0cbb57ae8646141ca6d927667eae01af88492a92ff0811dd800e54abb",
+          "beta": 2.7,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e1_m000_b3.1_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e1_m000_b3.1_a0.64.npz",
+          "sha256": "5aa429fdf6f4ad3e18c8131e49eb6a7a41c1eb5230b5da1d57583590f49a9ac0",
+          "beta": 3.1,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e1_m000_b3.1_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e1_m000_b3.1_a1.00.npz",
+          "sha256": "79672177b83d6792c2cae06896edef986b832d54aca96a8b9a7804496ed993f3",
+          "beta": 3.1,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e1_m000_b3.1_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e1_m000_b3.1_a1.73.npz",
+          "sha256": "e9100cfdb75c5c5499bf69b3e55fd2fc0dc4745385a9faf379143a2922ba5080",
+          "beta": 3.1,
+          "amplitude": 1.727272727272727
+        }
+      ],
+      "e5_motion_input": {
+        "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e1_m000_b2.7_a0.75_slow_transport.npz",
+        "sha256": "8244c9b378b15907d8b4394b7ecc34827dca773b38160340b7e744c72c186c00"
+      }
+    },
+    {
+      "environment": 1,
+      "split": "transfer",
+      "block": 1,
+      "phase": "transfer",
+      "rain_seed": [
+        679064027,
+        309914948,
+        3252292409,
+        2518229259
+      ],
+      "motion_seed": [
+        4021894068,
+        59188498,
+        212906748,
+        3253758038
+      ],
+      "block_id": "e1_m001",
+      "e2_inputs": [
+        {
+          "key": "e1_m001_b2.3_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e1_m001_b2.3_a0.64.npz",
+          "sha256": "e0d707655085245b719c83016a47c29037395a551ef161508f0900b1525765e8",
+          "beta": 2.3,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e1_m001_b2.3_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e1_m001_b2.3_a1.00.npz",
+          "sha256": "75a7c2400052676dfbef9deb6a5be335b1325a3f0d8f938c9a62a1e49fce38fa",
+          "beta": 2.3,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e1_m001_b2.3_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e1_m001_b2.3_a1.73.npz",
+          "sha256": "f85032d60d520a1ec5dac2e232d71c18c4bde8b05d51f323986e3d58a43f1712",
+          "beta": 2.3,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e1_m001_b2.7_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e1_m001_b2.7_a0.64.npz",
+          "sha256": "e5273c988e574c2d10ee4fcc79829734c46e5a188c6c89b5e494edeaab8f5bbf",
+          "beta": 2.7,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e1_m001_b2.7_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e1_m001_b2.7_a1.00.npz",
+          "sha256": "163549b9a57be116607fdcc763423e5bca4ffd5f6e83f3da21d331ad4bbe3d73",
+          "beta": 2.7,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e1_m001_b2.7_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e1_m001_b2.7_a1.73.npz",
+          "sha256": "b025b45fc53e86c9b2476ffe55aa3513c64660216c00bcbe72adca470cd8f63c",
+          "beta": 2.7,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e1_m001_b3.1_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e1_m001_b3.1_a0.64.npz",
+          "sha256": "8ffd78f3a258cb3a437306260030ce6f675513b5605ddb1d3be4d42bba019ea1",
+          "beta": 3.1,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e1_m001_b3.1_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e1_m001_b3.1_a1.00.npz",
+          "sha256": "49a9e38329fae8037278a58eaa11bad70c45482ab4accb364b56d75651a3e21a",
+          "beta": 3.1,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e1_m001_b3.1_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e1_m001_b3.1_a1.73.npz",
+          "sha256": "29d282c40555cee3f720cd6403854a3501d172cee0ad28b3ad1091e641a13df7",
+          "beta": 3.1,
+          "amplitude": 1.727272727272727
+        }
+      ],
+      "e5_motion_input": {
+        "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e1_m001_b2.7_a0.75_slow_transport.npz",
+        "sha256": "f9ac49d94a04471002536b09d0c27bc19023e56a6bf516156f7699bfb104dba3"
+      }
+    },
+    {
+      "environment": 2,
+      "split": "development",
+      "block": 0,
+      "phase": "development",
+      "rain_seed": [
+        3709051369,
+        2538744361,
+        1295928874,
+        2109974459
+      ],
+      "motion_seed": [
+        3380343366,
+        2400956620,
+        3790837432,
+        2857122335
+      ],
+      "block_id": "e2_m000",
+      "e2_inputs": [
+        {
+          "key": "e2_m000_b2.3_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e2_m000_b2.3_a0.64.npz",
+          "sha256": "004e4d21643b6461e28babbe2971996392f82e68bd5a64db127b57cfbec451d1",
+          "beta": 2.3,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e2_m000_b2.3_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e2_m000_b2.3_a1.00.npz",
+          "sha256": "aeac071ae19ebc0b00cb8a096a126dc7260b44ab23bc23b771c2d53070a7ddba",
+          "beta": 2.3,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e2_m000_b2.3_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e2_m000_b2.3_a1.73.npz",
+          "sha256": "942337556309f24c2edf1c64c3189bfc593bcfb7e311f1946d18941e5ea53eda",
+          "beta": 2.3,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e2_m000_b2.7_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e2_m000_b2.7_a0.64.npz",
+          "sha256": "8c561bb71c628696952940784d90f429c871c5581512f927d17b8bf070c16889",
+          "beta": 2.7,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e2_m000_b2.7_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e2_m000_b2.7_a1.00.npz",
+          "sha256": "789affb2a3d67830d21f59bbebd4907af19f0bed906c497500c7a33ead63101f",
+          "beta": 2.7,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e2_m000_b2.7_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e2_m000_b2.7_a1.73.npz",
+          "sha256": "d97ad93dc810dc53ec9efb09218cc1df92058bd62f5e0355f7b72a250fe9404a",
+          "beta": 2.7,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e2_m000_b3.1_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e2_m000_b3.1_a0.64.npz",
+          "sha256": "746337a6537165e95593b6478d6148f4a163034bfc4540ed0d13fa8d8357db02",
+          "beta": 3.1,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e2_m000_b3.1_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e2_m000_b3.1_a1.00.npz",
+          "sha256": "c63746c8e2ccc93e22d72ad7e90a4a0d0486fc8aee0547c0faf36854a70a5f50",
+          "beta": 3.1,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e2_m000_b3.1_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e2_m000_b3.1_a1.73.npz",
+          "sha256": "0bd24c20d3067a45b81405947b9d2a5d5b3a12df497f092c0c73ec52ed4c633c",
+          "beta": 3.1,
+          "amplitude": 1.727272727272727
+        }
+      ],
+      "e5_motion_input": {
+        "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e2_m000_b2.7_a0.75_slow_transport.npz",
+        "sha256": "99e9a0dd6a7eca25eb37283c4bec44e2091290fa3339752be6959cb9fd9e3187"
+      }
+    },
+    {
+      "environment": 2,
+      "split": "development",
+      "block": 1,
+      "phase": "development",
+      "rain_seed": [
+        1215331840,
+        768563753,
+        1314115945,
+        2352516809
+      ],
+      "motion_seed": [
+        3673224598,
+        4117786748,
+        2648744219,
+        1326776397
+      ],
+      "block_id": "e2_m001",
+      "e2_inputs": [
+        {
+          "key": "e2_m001_b2.3_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e2_m001_b2.3_a0.64.npz",
+          "sha256": "0326f026fe8699f0883e25d8481da61283b25dfca078b88604229e46a0c50df7",
+          "beta": 2.3,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e2_m001_b2.3_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e2_m001_b2.3_a1.00.npz",
+          "sha256": "3bcda5e2378a4003633c4921a6539f4be5790a33bb0e51643aafd2ca878ed86e",
+          "beta": 2.3,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e2_m001_b2.3_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e2_m001_b2.3_a1.73.npz",
+          "sha256": "73921cba99146e3f43c98afe4a4e693f8c7158dfac4a20dff337aaf2021dab30",
+          "beta": 2.3,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e2_m001_b2.7_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e2_m001_b2.7_a0.64.npz",
+          "sha256": "d394737ab2df71a8560544fe1131c9e450f90c9df56cdf4c5bafe50878b6f9b7",
+          "beta": 2.7,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e2_m001_b2.7_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e2_m001_b2.7_a1.00.npz",
+          "sha256": "9b50fe2e285c171891d63fe988d2a84c5c009f4d9abcf3a1d511b96b7589caa4",
+          "beta": 2.7,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e2_m001_b2.7_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e2_m001_b2.7_a1.73.npz",
+          "sha256": "fd00f264ee91a0c1558b6364790a1d257a0f1cbb49a88e3ca54c16c52addc086",
+          "beta": 2.7,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e2_m001_b3.1_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e2_m001_b3.1_a0.64.npz",
+          "sha256": "22d8ade6cf040127eea9c4cb60758203a932564aba8a82aa06c0d52a63985969",
+          "beta": 3.1,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e2_m001_b3.1_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e2_m001_b3.1_a1.00.npz",
+          "sha256": "c6d1e8d4fadabe2d4100cb86357094607c72d5ca8b13af267c7934d9e358c304",
+          "beta": 3.1,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e2_m001_b3.1_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e2_m001_b3.1_a1.73.npz",
+          "sha256": "86470fd5e06ee453c657410d840cc1e5c2abe225b70f98753a2064c7a65146f2",
+          "beta": 3.1,
+          "amplitude": 1.727272727272727
+        }
+      ],
+      "e5_motion_input": {
+        "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e2_m001_b2.7_a0.75_slow_transport.npz",
+        "sha256": "a2f1aea1285dc2febd79fc2abdba49e1b7c24c28ec023830a817dc0d0585f37e"
+      }
+    },
+    {
+      "environment": 3,
+      "split": "transfer",
+      "block": 0,
+      "phase": "transfer",
+      "rain_seed": [
+        2490084080,
+        2624598482,
+        1506889586,
+        2324417353
+      ],
+      "motion_seed": [
+        3890735903,
+        3190725886,
+        124279706,
+        574823989
+      ],
+      "block_id": "e3_m000",
+      "e2_inputs": [
+        {
+          "key": "e3_m000_b2.3_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e3_m000_b2.3_a0.64.npz",
+          "sha256": "8bce0b25d2c47287cbf606eb6d0dfd111d5851e3bb1de6b20a2b8e9f25b6d4d4",
+          "beta": 2.3,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e3_m000_b2.3_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e3_m000_b2.3_a1.00.npz",
+          "sha256": "a049a35c2f5adf6638982ee832a78f052ea19793109a7367ba3641fc6737ce6c",
+          "beta": 2.3,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e3_m000_b2.3_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e3_m000_b2.3_a1.73.npz",
+          "sha256": "c7858fc11c631a5c01d093ece53c1aa5941ea6ccfd537c8b0a3400a23509f05e",
+          "beta": 2.3,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e3_m000_b2.7_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e3_m000_b2.7_a0.64.npz",
+          "sha256": "0d7ab429729a4c04a65eba9b0a356ecfce4bb8fcfb2e0b1a2b83bf5702601744",
+          "beta": 2.7,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e3_m000_b2.7_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e3_m000_b2.7_a1.00.npz",
+          "sha256": "28a7191c2e3aa547260d8169cf8042b5bd660536a8e729bc047b9bc4f8cdb9da",
+          "beta": 2.7,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e3_m000_b2.7_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e3_m000_b2.7_a1.73.npz",
+          "sha256": "edde04ed12c5e579ed7e5770053ee4190e4398e48d716138eaf0370166d9d5d6",
+          "beta": 2.7,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e3_m000_b3.1_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e3_m000_b3.1_a0.64.npz",
+          "sha256": "275053820407a976d67b3b14bc10376495a7f2fd33ac81aba7dd9cf06c251a0c",
+          "beta": 3.1,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e3_m000_b3.1_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e3_m000_b3.1_a1.00.npz",
+          "sha256": "d215ba8c7c4cd147ff6ae810ca48ec3bbd6066abc1acfb93bf7221fb33b02ee1",
+          "beta": 3.1,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e3_m000_b3.1_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e3_m000_b3.1_a1.73.npz",
+          "sha256": "1d7b736a2bdbfed4a42dee4568b0aa4e349ebae56c98dca33265e9f65bff61ab",
+          "beta": 3.1,
+          "amplitude": 1.727272727272727
+        }
+      ],
+      "e5_motion_input": {
+        "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e3_m000_b2.7_a0.75_slow_transport.npz",
+        "sha256": "13da413dd69fe08d6664436cc1b9af3928414d90edd6fab10a1c9aae697aeeea"
+      }
+    },
+    {
+      "environment": 3,
+      "split": "transfer",
+      "block": 1,
+      "phase": "transfer",
+      "rain_seed": [
+        3071637928,
+        2774194326,
+        3242662871,
+        622420489
+      ],
+      "motion_seed": [
+        1174439462,
+        890896727,
+        4252632745,
+        1691907832
+      ],
+      "block_id": "e3_m001",
+      "e2_inputs": [
+        {
+          "key": "e3_m001_b2.3_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e3_m001_b2.3_a0.64.npz",
+          "sha256": "732cf01fd4f4a45fca43d00f7ef9a0cf25f351b434921a1f3ce84f6f116eaf7c",
+          "beta": 2.3,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e3_m001_b2.3_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e3_m001_b2.3_a1.00.npz",
+          "sha256": "ace84730be886ecaf296c50d4228fd05713ccaed3d56f39bbebd418e58908c9c",
+          "beta": 2.3,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e3_m001_b2.3_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e3_m001_b2.3_a1.73.npz",
+          "sha256": "a2d2384c633284fa8a5db4999a5a0c775643e62598a45651877d8fc9e8d099b5",
+          "beta": 2.3,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e3_m001_b2.7_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e3_m001_b2.7_a0.64.npz",
+          "sha256": "0eecb4c7e86a48d1119ca107e4565ac7cb587f2994ed4252a1ba09d9bde4ef90",
+          "beta": 2.7,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e3_m001_b2.7_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e3_m001_b2.7_a1.00.npz",
+          "sha256": "ef50df030d270d82f845addcbff1546dde088ab6df65fa4faea00b604bf7be2e",
+          "beta": 2.7,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e3_m001_b2.7_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e3_m001_b2.7_a1.73.npz",
+          "sha256": "d1d4be95dfee7f9a74d162615523d2e18e00649bbd458fa000e471a407ce1985",
+          "beta": 2.7,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e3_m001_b3.1_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e3_m001_b3.1_a0.64.npz",
+          "sha256": "8d309084ed1f872e8ceb31ff96db0a757b77b376a113ab8ac83d7e99627620a0",
+          "beta": 3.1,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e3_m001_b3.1_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e3_m001_b3.1_a1.00.npz",
+          "sha256": "e2a396d43c332903c7981d53b3fe3c6f310f9e9eac04b2b7201c0729d0ccd968",
+          "beta": 3.1,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e3_m001_b3.1_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e3_m001_b3.1_a1.73.npz",
+          "sha256": "1f0482d65ba8bdf276c2de49d42cebd7fa59deeed630fffc85cdd972499119e6",
+          "beta": 3.1,
+          "amplitude": 1.727272727272727
+        }
+      ],
+      "e5_motion_input": {
+        "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e3_m001_b2.7_a0.75_slow_transport.npz",
+        "sha256": "e15c2688666ca8b4f49a100ed8a1defbd7bcd9db50dc0a6f33e2f15cbc56400c"
+      }
+    },
+    {
+      "environment": 4,
+      "split": "development",
+      "block": 0,
+      "phase": "development",
+      "rain_seed": [
+        2507980832,
+        4070820513,
+        2608832996,
+        3691117993
+      ],
+      "motion_seed": [
+        1613904136,
+        3669233796,
+        1960435715,
+        3429914772
+      ],
+      "block_id": "e4_m000",
+      "e2_inputs": [
+        {
+          "key": "e4_m000_b2.3_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e4_m000_b2.3_a0.64.npz",
+          "sha256": "21114d1e03bd523354111fb9f1dcd2d286ef20935e79fdec104af8ad6981d3a1",
+          "beta": 2.3,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e4_m000_b2.3_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e4_m000_b2.3_a1.00.npz",
+          "sha256": "4ff1678a889e9d2d255d05f0b486980c8703f574d09eb94cde85058cf5d4f103",
+          "beta": 2.3,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e4_m000_b2.3_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e4_m000_b2.3_a1.73.npz",
+          "sha256": "257e166ec7065413a16131a03a8c4ecd2081296814634c23da8021b279ed5a77",
+          "beta": 2.3,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e4_m000_b2.7_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e4_m000_b2.7_a0.64.npz",
+          "sha256": "bfd6dd3c62e0a764a03c6e1ee694bf91f8d8e5f8b4e59498c7095b36f81b0771",
+          "beta": 2.7,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e4_m000_b2.7_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e4_m000_b2.7_a1.00.npz",
+          "sha256": "01872d21f4cfb2990bdd04de2f6fd52a08523dfaa9b4821bdbdbff102669510e",
+          "beta": 2.7,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e4_m000_b2.7_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e4_m000_b2.7_a1.73.npz",
+          "sha256": "b9fe1777ecd108a2b78e4f1fbfe8bde7084c6786319d372ff7a2b4c507ca1483",
+          "beta": 2.7,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e4_m000_b3.1_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e4_m000_b3.1_a0.64.npz",
+          "sha256": "6bfefef9289c9f4afec872563b53f533fbcb362009684165f61cf0bd6647e258",
+          "beta": 3.1,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e4_m000_b3.1_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e4_m000_b3.1_a1.00.npz",
+          "sha256": "4473e03bb390a47d6436bd6c37250be7e00fd1b76d802b7424f64ca7d4d09abb",
+          "beta": 3.1,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e4_m000_b3.1_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e4_m000_b3.1_a1.73.npz",
+          "sha256": "9df8ee4e8e07efd8a1c7a23362eef05f9203f060c827ab5ad63634827265d70a",
+          "beta": 3.1,
+          "amplitude": 1.727272727272727
+        }
+      ],
+      "e5_motion_input": {
+        "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e4_m000_b2.7_a0.75_slow_transport.npz",
+        "sha256": "943449469f1de96c6f2c79dca4de472b6d3b318bcee4ab414c53a5d39cb582cf"
+      }
+    },
+    {
+      "environment": 4,
+      "split": "development",
+      "block": 1,
+      "phase": "development",
+      "rain_seed": [
+        1376369691,
+        4284676321,
+        4048930746,
+        3492452996
+      ],
+      "motion_seed": [
+        1490446606,
+        19612808,
+        627703517,
+        2334155082
+      ],
+      "block_id": "e4_m001",
+      "e2_inputs": [
+        {
+          "key": "e4_m001_b2.3_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e4_m001_b2.3_a0.64.npz",
+          "sha256": "5c0ff2099bcbff4309ab3dd5c7c507b581a5cc9a82c89db43eafa184497e9f84",
+          "beta": 2.3,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e4_m001_b2.3_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e4_m001_b2.3_a1.00.npz",
+          "sha256": "27bdf33458f3ec5d666c19c74aad405a81eb49ae656a72776052fcd5172b5537",
+          "beta": 2.3,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e4_m001_b2.3_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e4_m001_b2.3_a1.73.npz",
+          "sha256": "43ef15f44192bcd18f487c6cf17b4ffca0fa86eca9945e58705bc96334a257b9",
+          "beta": 2.3,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e4_m001_b2.7_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e4_m001_b2.7_a0.64.npz",
+          "sha256": "9afab2e6dc022171b05fed8eff63680135e7253b18d0eb46863eeeffa2ae57a8",
+          "beta": 2.7,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e4_m001_b2.7_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e4_m001_b2.7_a1.00.npz",
+          "sha256": "48cb0161059fa09b67283b6eba4cd65c9f3d56ed2672e2a0e8c765a549aa832e",
+          "beta": 2.7,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e4_m001_b2.7_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e4_m001_b2.7_a1.73.npz",
+          "sha256": "e8a0b01dcf97a7ea223889983cffba4868fb4f44d0b8177920d3ff85077eb2fc",
+          "beta": 2.7,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e4_m001_b3.1_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e4_m001_b3.1_a0.64.npz",
+          "sha256": "49d5c7cdc8617ec10d81fd5cde1527f4525b3b31c073a2c3c8808badcb2bd0b3",
+          "beta": 3.1,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e4_m001_b3.1_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e4_m001_b3.1_a1.00.npz",
+          "sha256": "7b17cad28dc1dfb526c90c4531a560eea990f63841036fc06a0ebfe894052f2b",
+          "beta": 3.1,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e4_m001_b3.1_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e4_m001_b3.1_a1.73.npz",
+          "sha256": "c4118f460016949ffefb3346f3ed50b923ef3e3cb47cdf82bf8e9f443ae58fdc",
+          "beta": 3.1,
+          "amplitude": 1.727272727272727
+        }
+      ],
+      "e5_motion_input": {
+        "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e4_m001_b2.7_a0.75_slow_transport.npz",
+        "sha256": "7756036bc150c3d3aeebaec298567a4dc7de8c5f1d2d916b8cf95615ebd02b0a"
+      }
+    },
+    {
+      "environment": 5,
+      "split": "transfer",
+      "block": 0,
+      "phase": "transfer",
+      "rain_seed": [
+        1298896296,
+        560291653,
+        2900263615,
+        3377914955
+      ],
+      "motion_seed": [
+        4202815085,
+        1778846169,
+        3965350122,
+        839304321
+      ],
+      "block_id": "e5_m000",
+      "e2_inputs": [
+        {
+          "key": "e5_m000_b2.3_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e5_m000_b2.3_a0.64.npz",
+          "sha256": "0f1d57ab4fb618994a36998010edcb04160efd80a843c00103d9f84d6765bcc7",
+          "beta": 2.3,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e5_m000_b2.3_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e5_m000_b2.3_a1.00.npz",
+          "sha256": "59b1f82cddf86a088ed1b9c49fb65fc0da76bc6076396922f46d7625909af0c3",
+          "beta": 2.3,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e5_m000_b2.3_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e5_m000_b2.3_a1.73.npz",
+          "sha256": "fef2b7d3632d89a0ab3cfa9d0c814cbfa70a3e249a5a4a069689a74478874462",
+          "beta": 2.3,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e5_m000_b2.7_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e5_m000_b2.7_a0.64.npz",
+          "sha256": "9e386f5d12346f1ecb522685495d5e30c6b40341c97bd916440cfd7153d4cc19",
+          "beta": 2.7,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e5_m000_b2.7_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e5_m000_b2.7_a1.00.npz",
+          "sha256": "8dadae148680f83f36847fa6299f9818a77bb870deecb196452b85ce431e907f",
+          "beta": 2.7,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e5_m000_b2.7_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e5_m000_b2.7_a1.73.npz",
+          "sha256": "b3bb9e0d208c820fb07308b6ffa6079c995c99f69f99ea7f4936ac0c8060ce91",
+          "beta": 2.7,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e5_m000_b3.1_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e5_m000_b3.1_a0.64.npz",
+          "sha256": "3c0a19941c4857a2ae7c4e4693be6e0461f960b57c39c4a66726f52d55ad967b",
+          "beta": 3.1,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e5_m000_b3.1_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e5_m000_b3.1_a1.00.npz",
+          "sha256": "ffacdc1fe25eb85ab9a11ef5af07e86440a8ebe8daceb63cf940b0995a00c630",
+          "beta": 3.1,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e5_m000_b3.1_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e5_m000_b3.1_a1.73.npz",
+          "sha256": "2e4d25cf55a977f1f51b5cb9f17e089fb0f928a1190a047ad3665cce099a47d8",
+          "beta": 3.1,
+          "amplitude": 1.727272727272727
+        }
+      ],
+      "e5_motion_input": {
+        "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e5_m000_b2.7_a0.75_slow_transport.npz",
+        "sha256": "965e167a1a09da6a6e09d586d861aa1dc22aae38b0de0343a7c3ecdd2e21ce58"
+      }
+    },
+    {
+      "environment": 5,
+      "split": "transfer",
+      "block": 1,
+      "phase": "transfer",
+      "rain_seed": [
+        1329472047,
+        3494955164,
+        1113315467,
+        1622743517
+      ],
+      "motion_seed": [
+        1635569491,
+        973672291,
+        4028701746,
+        2888057116
+      ],
+      "block_id": "e5_m001",
+      "e2_inputs": [
+        {
+          "key": "e5_m001_b2.3_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e5_m001_b2.3_a0.64.npz",
+          "sha256": "f4162b9d04b6e0f651f9a8e0405bed0db2640513a107a721adf9650fa35e8ae3",
+          "beta": 2.3,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e5_m001_b2.3_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e5_m001_b2.3_a1.00.npz",
+          "sha256": "3b5afff1b817ecbbf8d6a0e90522441693c4aaae6d6fdffb315f11b6c70d34e0",
+          "beta": 2.3,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e5_m001_b2.3_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e5_m001_b2.3_a1.73.npz",
+          "sha256": "01a57e6d02c13cf87c0dba76639e362a7915c2fd1b64a41a66ede5358ebd0eb9",
+          "beta": 2.3,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e5_m001_b2.7_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e5_m001_b2.7_a0.64.npz",
+          "sha256": "c24c6afdf49ff3385e56471f472ddf403df3a40634c5914da743d80304f4c807",
+          "beta": 2.7,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e5_m001_b2.7_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e5_m001_b2.7_a1.00.npz",
+          "sha256": "814641e2c708899a8a821321439acf065eab20dd269ae47025cd695e3e714766",
+          "beta": 2.7,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e5_m001_b2.7_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e5_m001_b2.7_a1.73.npz",
+          "sha256": "66916cb048ad9e02b52e0e0b96e6189e80dfc83a703497c97d051b5a4133ef04",
+          "beta": 2.7,
+          "amplitude": 1.727272727272727
+        },
+        {
+          "key": "e5_m001_b3.1_a0.64",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e5_m001_b3.1_a0.64.npz",
+          "sha256": "efefa08fb18d8066a63f9f974da35c51a1cb8ec8ace7fe34f42072dfc78fcd74",
+          "beta": 3.1,
+          "amplitude": 0.6363636363636362
+        },
+        {
+          "key": "e5_m001_b3.1_a1.00",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e5_m001_b3.1_a1.00.npz",
+          "sha256": "e62d17b49d96f40092b7641671408f506d29c339e62d05740de65673d54be6c7",
+          "beta": 3.1,
+          "amplitude": 1.0
+        },
+        {
+          "key": "e5_m001_b3.1_a1.73",
+          "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/pairs/e5_m001_b3.1_a1.73.npz",
+          "sha256": "9fe60f074a40d98b45fd84a91213b2390170ec9830e8ce0ad5236ef7d6bda6b8",
+          "beta": 3.1,
+          "amplitude": 1.727272727272727
+        }
+      ],
+      "e5_motion_input": {
+        "path": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e5_m001_b2.7_a0.75_slow_transport.npz",
+        "sha256": "cc17f9c81b7eb973afa829c498cdae32b30194fbfddb9496ecf5c5b253636a2d"
+      }
+    }
+  ],
+  "parent_e2": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1",
+  "parent_e5": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1",
+  "parents_sha256": {
+    "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e2_ok_main_v1/experiment.json": "a623da08637437274d5946fb8d1f641e5d393a5ac35428a7983cc230860ca7b2",
+    "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/experiment.json": "14740ced668b119b91789e144bdcb8e9179b65f80bb35769b862d4dc622ee4b7"
+  },
+  "e1_source_sha256": "38f756ee451b66a610959227ab8779154914597b61bb1ab683949f251b797a11",
+  "frozen_e5_source_sha256": "978bac601c2407139931ef7fce8b614b227814e8b9eefed7ea78b0d30cc5e7d9",
+  "e2_betas": [
+    2.3,
+    2.7,
+    3.1
+  ],
+  "e2_amplitudes": [
+    0.6363636363636362,
+    1.0,
+    1.727272727272727
+  ],
+  "e2_mean": [
+    -0.1,
+    1.7
+  ],
+  "e2_sd_reference": [
+    1.1,
+    1.1
+  ],
+  "e5_mean": [
+    1.8294403950373332,
+    -0.9492703278859457
+  ],
+  "e5_sd_reference": [
+    2.3290125096020042,
+    2.1106415699828682
+  ],
+  "e5_amplitude": 0.75,
+  "e5_beta": 2.7,
+  "rates": {
+    "slow": 595.6717351802138,
+    "median": 365.2887211984323,
+    "fast": 218.1944602389391
+  },
+  "nominal_chi30": {
+    "slow": 0.04675479981513171,
+    "median": 0.07624246552839521,
+    "fast": 0.12764078750388377
+  },
+  "lk_parameters": {
+    "lk_kwargs": {
+      "winsize": [
+        31,
+        31
+      ],
+      "nr_levels": 3,
+      "min_eig_thr": 3e-05
+    },
+    "fd_method": "shitomasi",
+    "fd_kwargs": {
+      "max_corners": 1000,
+      "quality_level": 0.025,
+      "min_distance": 5
+    },
+    "interp_method": "idwinterp2d",
+    "interp_kwargs": {
+      "k": 8,
+      "power": 1.25
+    },
+    "nr_std_outlier": 3.5,
+    "k_outlier": 20,
+    "decl_scale": 8,
+    "size_opening": 3
+  },
+  "independent_blocks": 12,
+  "e2_pairs": 108,
+  "e5_pairs": 72,
+  "maximum_attempts": 5,
+  "tracking_direction": "backward",
+  "detected_time_minutes": 0,
+  "tracked_to_minutes": -5,
+  "truth": "Direct saved destination-to-source map at t0; same direction as t0 -> t-5 tracking; no sign reversal or inversion",
+  "observation": "Internal dBR -> thresholded mm/h at 1 mm/h -> output QA <=200 -> native 0.1mm/h packing/decoding -> dBR; explicit transport availability masks preserved",
+  "internal": "Continuous internal states transported/evolved before observation; output clipping never fed back to the AR histories. Initial E5 histories are the storage-equivalent initial observed scene, in both slots, as an observed-history initialisation.",
+  "placement": "Original wet-centroid integer placement rule; apply identical shift to continuous initial state and declare newly exposed placement area dry (-.1); native transport inflow remains unavailable",
+  "e5_sequence": "Same 13 seeded innovations shared across rates; exactly 12 burn-in updates and score 12->13, each with its own final-step transport-only control. QA on every emitted update, no feedback of output observation.",
+  "resampling": "Only observation/generation QA rejection retries whole block with new paired rain/innovation streams; motion stays frozen. No retries for calibration distance, feature count, tracking errors or support.",
+  "transaction": "Block checkpoint is publication marker. Incomplete blocks can be recomputed with the same identity; only files from a completed block are accepted.",
+  "inference": "Compact conditional development pilots, not full-run acceptance or independent population validation. Original E2 and E5 motion calibrations are intentionally distinct and held fixed.",
+  "retry_seed_namespace": 2026120201,
+  "innovation_seed_namespace": 2026112605,
+  "innovation_retry_seed_namespace": 2026120205
+}

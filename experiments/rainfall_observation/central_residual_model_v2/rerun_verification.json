@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "fits_identical": true,
+  "all_numeric_arrays_identical": true,
+  "all_model_ranges_10_125": true,
+  "parents_preserved": true
+}

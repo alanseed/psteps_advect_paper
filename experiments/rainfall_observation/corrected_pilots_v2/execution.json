@@ -1,0 +1,45 @@
+{
+  "config_sha256": "cb726cbe622663f7cc5fb892496459534163dd1781b8e1f3c6bc8159916e42a7",
+  "sources": {
+    "/home/alanseed/alan/psteps_advect_observation/src/psteps_advect/corrected_pilots.py": "dd393fdb6b6b3f1fae3cc395771eefaf0b841ecb95db8d2617fe9c5264283e85",
+    "/home/alanseed/alan/psteps_advect_observation/src/psteps_advect/e2_backward.py": "415dd95958b16323eeb7ff6a15c976b791037f7240a636b6477afbd392c8a734",
+    "/home/alanseed/alan/psteps_advect_observation/src/psteps_advect/e2_numerics.py": "38a24fa558adb4495faa8faebe4cf62052e16a3536ba64effc45972db53dfe9c",
+    "/home/alanseed/alan/psteps_advect_observation/src/psteps_advect/e2_placement.py": "fe599974195042b9d563fc28c540795d7c732fb5d5651b3c10118a55bb28de85",
+    "/home/alanseed/alan/psteps_advect_observation/src/psteps_advect/perimeter_experiment.py": "6d0af56cc6a0285f741b22ee2532d29e633078d223e6c60dbea0fe35a2aad939",
+    "/home/alanseed/alan/psteps_advect_observation/src/psteps_advect/rainfall_observation.py": "a65bf4157489743f8e9d90c1011be6b97d26cf5101c9057b1c559bc60a3d9580",
+    "/home/alanseed/alan/pysteps_param_bom_cases/src/pysteps_param_bom_cases/event_lk.py": "72180658453aff58b1893fb464d73059f6f3d0bd46754951bc3f3cba56693527",
+    "/home/alanseed/miniconda3/envs/bom_cases/lib/python3.12/site-packages/cv2/python-3/cv2.abi3.so": "a21ecc299522009d5536787991d69d3604fc683993976faa1820d77ac2d19cd0",
+    "/home/alanseed/miniconda3/envs/bom_cases/lib/python3.12/site-packages/pysteps/cascade/bandpass_filters.py": "0527beb2aa67a620425479fa09fa18dbf8ef311109a1de72e9df6d436ee7403b",
+    "/home/alanseed/miniconda3/envs/bom_cases/lib/python3.12/site-packages/pysteps/cascade/decomposition.py": "2963be8c5399afa8c066ab6df93d199f8362f476a93d24add96a508aecb2b84e",
+    "/home/alanseed/miniconda3/envs/bom_cases/lib/python3.12/site-packages/pysteps/extrapolation/semilagrangian.py": "5f870efe3b9152fefd417ecc61ffa188d8e9a306515f676b66890d9f1443e9c3",
+    "/home/alanseed/miniconda3/envs/bom_cases/lib/python3.12/site-packages/pysteps/feature/shitomasi.py": "16d92edb135316320e2b43e064ba6c703cd61ce30d87dfc9205fbfd9dca3d26a",
+    "/home/alanseed/miniconda3/envs/bom_cases/lib/python3.12/site-packages/pysteps/tracking/lucaskanade.py": "5d4c2d8e1b8a8d02b8019041139b859e8b095a1e8539850ee808a0425e859c4e",
+    "/home/alanseed/miniconda3/envs/bom_cases/lib/python3.12/site-packages/pysteps/utils/cleansing.py": "5300783ee4fc22e4cebacaed914f64e7c079b82832a0e6a26ef83a30214fca3f",
+    "/home/alanseed/miniconda3/envs/bom_cases/lib/python3.12/site-packages/pysteps/utils/images.py": "6c5e39549d0e1f3d7a70a88cc0ae0093d49d5b83de508e8e9fc431a11b2b227d",
+    "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/advection/_sparse_lk.py": "d53fea8a4bb2fd7bf4c59b35d686d12f9d7efb887344f05b9025fc0638045b2e",
+    "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/cascade_utils.py": "77c362a23aa46b214f1d7f613fe0e747a5f6e7f861c17f85094c5b91db13d403",
+    "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/db/core/nc_utils.py": "22ae2aff4a66815d4b2dea72da1b630c222d341c4dfd6de0f233074edbb8f751",
+    "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/generation_qa.py": "83d9b8803e218baa98a9c608f9597e271034b82ae5c341c58ef65d1c179911d5",
+    "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/model_config.py": "3504c8492f8158cd84b155753cb205e0a7810cd04c37d35f253c9d25fc374128",
+    "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/shared_utils.py": "4e7346cda389b99971246e4cf060adeec9c51cc9444704446a071ccc44a5288f",
+    "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/steps_params.py": "2790f35637cb1ffa37627f50ad7ac187a0d55f1c9cf7161aa8a25dbad5be151d",
+    "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/stochastic_generator.py": "94c491e4fd90da0c733ce65b48227b6b73dc31a8fc6a23a44e211ad36b3f9343",
+    "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/transformer.py": "8693d646602538cd75332cd4367170b4387c9844102b011b7090dae033482703",
+    "/mnt/project/alan/psteps_advect_data/runs/paper/rainfall_observation/corrected_pilots_v2/frozen_e5_evolution.py": "978bac601c2407139931ef7fce8b614b227814e8b9eefed7ea78b0d30cc5e7d9"
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pysteps": "1.21.5",
+    "pysteps-param": "2.0.post1.dev10+gb67c30833",
+    "opencv-python": "5.0.0"
+  },
+  "field_sources": {
+    "field_environment_0.bson": "5c15aef67c283881e4ebf4d0adba86c5a70dfde0298a0820e45588b7345c3bbd",
+    "field_environment_1.bson": "630dee8fd793d4903d8f43dbb36e6a071039d221e08ccf260a8f86bec713c080",
+    "field_environment_2.bson": "8d823c8821d49f66b3dee789069cf1f4d3124188fe8b00c02088fc3f3912521b",
+    "field_environment_3.bson": "bd7c83257ce4c485d1c918f8322b782bef0aeae743b2185d1ad813062d1bc822",
+    "field_environment_4.bson": "66655b977ebdc6af842b0d82063b7c86310914d375bfc1167c164e263c7fff3f",
+    "field_environment_5.bson": "aa6b1a74a3698e9416a2c36e8e05a3d111057236fbaecceb1de68671859d55ff"
+  }
+}

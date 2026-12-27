@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "tests": 22,
+  "command": "PYTHONPATH=src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /home/alanseed/miniconda3/envs/bom_cases/bin/python -m pytest -q tests/test_rainfall_observation.py tests/test_e2_backward.py tests/test_e2_experiment.py",
+  "warning": "One native reverse-LK control reports Singular matrix during outlier detection; the control passes.",
+  "tests_sha256": {
+    "tests/test_rainfall_observation.py": "ae76c2a3c92bd90508a7dac7b575b4ddc0de2805f63863557623dafec868fb76",
+    "tests/test_e2_backward.py": "bba5250ca2914278a7a426205e5ad2522d8fded4b084dde2ae8f853ee33bac44",
+    "tests/test_e2_experiment.py": "99cdca98b5d5d166e19b4874c98ac4a9549d6f20d43588147f8b570b61d76b0a"
+  }
+}

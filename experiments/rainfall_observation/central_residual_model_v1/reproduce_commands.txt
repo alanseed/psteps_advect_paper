@@ -1,0 +1,10 @@
+# From /home/alanseed/alan/psteps_advect_observation, using the bom_cases interpreter
+export PYTHONPATH=src
+export OPENBLAS_NUM_THREADS=1
+export OMP_NUM_THREADS=1
+python scripts/fit_central_residual_structure.py run --output ARCHIVE
+python scripts/render_central_residual_model.py --output ARCHIVE
+python scripts/seal_central_residual_model.py --output ARCHIVE
+# ARCHIVE is the absolute archive path named in the report.
+# prepare needs a new directory; run verifies source/input identity and refits deterministically.
+# Rewriting derived files requires a fresh acceptance seal.

@@ -1,0 +1,738 @@
+{
+  "curve_rows": [
+    {
+      "rate": "slow",
+      "condition": "transport",
+      "method": "ordinary",
+      "reference_80_100_km": 0.6401825908020091,
+      "reference95": [
+        0.6179799890101586,
+        0.6650994282772493
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.4047111948179197,
+        "slope": 0.0029253001266068323,
+        "r2": 0.8459392832149186
+      },
+      "slope95": [
+        0.0025830444527298042,
+        0.0033217806627679797
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.3964204813003613,
+        "slope": 0.0028859661933524345,
+        "r2": 0.8662880159111381
+      }
+    },
+    {
+      "rate": "slow",
+      "condition": "transport",
+      "method": "cressie_hawkins",
+      "reference_80_100_km": 0.6254477251686485,
+      "reference95": [
+        0.6034331144501118,
+        0.6496900088091224
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.39464761057358005,
+        "slope": 0.0028386708510603287,
+        "r2": 0.8519274469598632
+      },
+      "slope95": [
+        0.002464074405847664,
+        0.0032376336291887187
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.3891657900609373,
+        "slope": 0.0027585822858789792,
+        "r2": 0.8648709200683431
+      }
+    },
+    {
+      "rate": "slow",
+      "condition": "transport",
+      "method": "median_increment",
+      "reference_80_100_km": 0.6313443143815962,
+      "reference95": [
+        0.6079463081611244,
+        0.6577951584183289
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.4050875191805148,
+        "slope": 0.002772786590370645,
+        "r2": 0.8427768937255269
+      },
+      "slope95": [
+        0.0023533591883020464,
+        0.0032219899680180596
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.4022486605086365,
+        "slope": 0.0026104832103617786,
+        "r2": 0.8425384992272628
+      }
+    },
+    {
+      "rate": "slow",
+      "condition": "transport",
+      "method": "retained95",
+      "reference_80_100_km": 0.46909317722549115,
+      "reference95": [
+        0.4541641555326319,
+        0.4853693658949053
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.3393967086304683,
+        "slope": 0.001602210920507582,
+        "r2": 0.8101373420578374
+      },
+      "slope95": [
+        0.001370300457551403,
+        0.0018378879235306554
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.3402885256745724,
+        "slope": 0.0015153137115403912,
+        "r2": 0.7970938608161424
+      }
+    },
+    {
+      "rate": "slow",
+      "condition": "evolving",
+      "method": "ordinary",
+      "reference_80_100_km": 1.4499647376537217,
+      "reference95": [
+        1.298661028994286,
+        1.6124729834440727
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.7262040488511534,
+        "slope": 0.008383002029144106,
+        "r2": 0.9375865910664697
+      },
+      "slope95": [
+        0.006448662811896559,
+        0.01049145033016969
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.6747668770511492,
+        "slope": 0.009153546710137121,
+        "r2": 0.938839822293282
+      }
+    },
+    {
+      "rate": "slow",
+      "condition": "evolving",
+      "method": "cressie_hawkins",
+      "reference_80_100_km": 1.1006028509572126,
+      "reference95": [
+        1.013763433048852,
+        1.1950963154756342
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.6319168420177834,
+        "slope": 0.005658808501442617,
+        "r2": 0.8944986090116916
+      },
+      "slope95": [
+        0.004299667276345557,
+        0.006992382588589906
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.6277415478683585,
+        "slope": 0.005515367715986429,
+        "r2": 0.9007864138062524
+      }
+    },
+    {
+      "rate": "slow",
+      "condition": "evolving",
+      "method": "median_increment",
+      "reference_80_100_km": 1.0159082372716721,
+      "reference95": [
+        0.9346139151680468,
+        1.096696829654877
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.6483615132796147,
+        "slope": 0.004472902171585909,
+        "r2": 0.8553098125410141
+      },
+      "slope95": [
+        0.0031921921769258615,
+        0.005714911495056504
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.6505538039544935,
+        "slope": 0.004179863249752778,
+        "r2": 0.8538739736870147
+      }
+    },
+    {
+      "rate": "slow",
+      "condition": "evolving",
+      "method": "retained95",
+      "reference_80_100_km": 0.7737088375291059,
+      "reference95": [
+        0.7217133682247917,
+        0.8297500585788256
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.5564075794753466,
+        "slope": 0.0026912470087340195,
+        "r2": 0.826535366503969
+      },
+      "slope95": [
+        0.002018982443873929,
+        0.0033615016992794046
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.5576410909267353,
+        "slope": 0.00259197547763667,
+        "r2": 0.8174144941544816
+      }
+    },
+    {
+      "rate": "median",
+      "condition": "transport",
+      "method": "ordinary",
+      "reference_80_100_km": 0.626117662326914,
+      "reference95": [
+        0.600755180650906,
+        0.6546482342008568
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.4118012149152339,
+        "slope": 0.002686537904163122,
+        "r2": 0.8199535894349705
+      },
+      "slope95": [
+        0.0023177932617186215,
+        0.003069620436764526
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.4172550739385127,
+        "slope": 0.0024946816007796555,
+        "r2": 0.7995679476824739
+      }
+    },
+    {
+      "rate": "median",
+      "condition": "transport",
+      "method": "cressie_hawkins",
+      "reference_80_100_km": 0.6013267648606351,
+      "reference95": [
+        0.577749799333336,
+        0.6262479246537772
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.39890288675652175,
+        "slope": 0.0025644380607205025,
+        "r2": 0.7983866680638596
+      },
+      "slope95": [
+        0.002186402557642837,
+        0.002936534593438427
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.40466287869349726,
+        "slope": 0.00234017937290934,
+        "r2": 0.777859266733735
+      }
+    },
+    {
+      "rate": "median",
+      "condition": "transport",
+      "method": "median_increment",
+      "reference_80_100_km": 0.6003330246374057,
+      "reference95": [
+        0.5757131654617278,
+        0.6274402695653618
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.41262075685708205,
+        "slope": 0.0023943893408173377,
+        "r2": 0.7748447393397191
+      },
+      "slope95": [
+        0.001961728816265814,
+        0.002791959649010525
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.41531119157847457,
+        "slope": 0.002169840161775411,
+        "r2": 0.7620606268724239
+      }
+    },
+    {
+      "rate": "median",
+      "condition": "transport",
+      "method": "retained95",
+      "reference_80_100_km": 0.44960917080920626,
+      "reference95": [
+        0.434250602916578,
+        0.4651161760376534
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.34084060877564365,
+        "slope": 0.0013999416246450317,
+        "r2": 0.7426773193444668
+      },
+      "slope95": [
+        0.001173612620621998,
+        0.001627349085309453
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.34735347341121087,
+        "slope": 0.0012481300486427112,
+        "r2": 0.6955413974197385
+      }
+    },
+    {
+      "rate": "median",
+      "condition": "evolving",
+      "method": "ordinary",
+      "reference_80_100_km": 2.728649659263243,
+      "reference95": [
+        2.2609808012538184,
+        3.316641868912877
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 1.0226633722237124,
+        "slope": 0.019369447593758908,
+        "r2": 0.9766522096865914
+      },
+      "slope95": [
+        0.013075213042536372,
+        0.027723536508482922
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 1.057456998549533,
+        "slope": 0.015521994012853658,
+        "r2": 0.9745222328856225
+      }
+    },
+    {
+      "rate": "median",
+      "condition": "evolving",
+      "method": "cressie_hawkins",
+      "reference_80_100_km": 1.6064042480029102,
+      "reference95": [
+        1.4248147534288933,
+        1.7854606776894706
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.8716415714331323,
+        "slope": 0.008925304311717484,
+        "r2": 0.8748394743998597
+      },
+      "slope95": [
+        0.0063699415456571745,
+        0.011276960515139508
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.8800216680372416,
+        "slope": 0.00726721437583377,
+        "r2": 0.8855503120211632
+      }
+    },
+    {
+      "rate": "median",
+      "condition": "evolving",
+      "method": "median_increment",
+      "reference_80_100_km": 1.3976061135603843,
+      "reference95": [
+        1.2286962525439786,
+        1.5595884329590874
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.8460071952971407,
+        "slope": 0.006747708708086224,
+        "r2": 0.800194851099816
+      },
+      "slope95": [
+        0.004369691484346665,
+        0.008973062169731177
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.842871609161998,
+        "slope": 0.00558518592359618,
+        "r2": 0.8293761413783878
+      }
+    },
+    {
+      "rate": "median",
+      "condition": "evolving",
+      "method": "retained95",
+      "reference_80_100_km": 1.1352987953197329,
+      "reference95": [
+        1.022546529072171,
+        1.253485927215483
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.7641684030030033,
+        "slope": 0.004537975631908406,
+        "r2": 0.8473479233672622
+      },
+      "slope95": [
+        0.0029654605944102064,
+        0.006122438006315049
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.7782008594956046,
+        "slope": 0.0033989880709157792,
+        "r2": 0.7983320542630393
+      }
+    },
+    {
+      "rate": "fast",
+      "condition": "transport",
+      "method": "ordinary",
+      "reference_80_100_km": 0.5961838239454487,
+      "reference95": [
+        0.5706601321341223,
+        0.6244866309480636
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.4317510170035131,
+        "slope": 0.002157572149298348,
+        "r2": 0.6849616712858619
+      },
+      "slope95": [
+        0.0017696577770848444,
+        0.002549365787741808
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.4277860407631628,
+        "slope": 0.002057255650260166,
+        "r2": 0.735674934571626
+      }
+    },
+    {
+      "rate": "fast",
+      "condition": "transport",
+      "method": "cressie_hawkins",
+      "reference_80_100_km": 0.5738055353671118,
+      "reference95": [
+        0.5491317066851895,
+        0.6002495461177285
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.4219715230187169,
+        "slope": 0.0020292239193116443,
+        "r2": 0.639703652802494
+      },
+      "slope95": [
+        0.0016474593791392892,
+        0.002392655036423676
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.41381157910003674,
+        "slope": 0.002007694947721219,
+        "r2": 0.7192418190341625
+      }
+    },
+    {
+      "rate": "fast",
+      "condition": "transport",
+      "method": "median_increment",
+      "reference_80_100_km": 0.5729929547863065,
+      "reference95": [
+        0.5470186160127357,
+        0.6003016269563466
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.438177516465611,
+        "slope": 0.0018393457923200757,
+        "r2": 0.5730768837858427
+      },
+      "slope95": [
+        0.0014108618572317014,
+        0.002258791003131327
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.4226899137346938,
+        "slope": 0.001903568553083816,
+        "r2": 0.6847542133673741
+      }
+    },
+    {
+      "rate": "fast",
+      "condition": "transport",
+      "method": "retained95",
+      "reference_80_100_km": 0.43600680039786843,
+      "reference95": [
+        0.41867982161647666,
+        0.4545803807623432
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 0.35353580497332415,
+        "slope": 0.0010918693633513014,
+        "r2": 0.5706458748489114
+      },
+      "slope95": [
+        0.0008436315229215877,
+        0.0013430480540542172
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 0.34879612915376623,
+        "slope": 0.0010997545204146238,
+        "r2": 0.5904155554973264
+      }
+    },
+    {
+      "rate": "fast",
+      "condition": "evolving",
+      "method": "ordinary",
+      "reference_80_100_km": 9.424408572671771,
+      "reference95": [
+        7.518673036721853,
+        11.973882650536591
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 3.880045060987819,
+        "slope": 0.05952642149015255,
+        "r2": 0.9110025018767237
+      },
+      "slope95": [
+        0.0327926717689311,
+        0.0941198324478361
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 4.006076794308145,
+        "slope": 0.046554056509517466,
+        "r2": 0.9035896253144855
+      }
+    },
+    {
+      "rate": "fast",
+      "condition": "evolving",
+      "method": "cressie_hawkins",
+      "reference_80_100_km": 4.401427715771446,
+      "reference95": [
+        3.739530693782228,
+        5.156127301812644
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 2.2212241083145132,
+        "slope": 0.026628341106871938,
+        "r2": 0.8854593096508118
+      },
+      "slope95": [
+        0.014256715794487566,
+        0.040905335892810105
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 2.0447492300688537,
+        "slope": 0.026067386988417037,
+        "r2": 0.9492053370327658
+      }
+    },
+    {
+      "rate": "fast",
+      "condition": "evolving",
+      "method": "median_increment",
+      "reference_80_100_km": 3.2998492600994425,
+      "reference95": [
+        2.7952560335171266,
+        3.8807782751783293
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 1.8616641553638449,
+        "slope": 0.01943024736998063,
+        "r2": 0.6853293720328548
+      },
+      "slope95": [
+        0.005493677587661469,
+        0.03590911275982341
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 1.7503269544933837,
+        "slope": 0.01767037502413604,
+        "r2": 0.9134787472662936
+      }
+    },
+    {
+      "rate": "fast",
+      "condition": "evolving",
+      "method": "retained95",
+      "reference_80_100_km": 3.4773592409166545,
+      "reference95": [
+        2.9115421130414116,
+        4.144207491576021
+      ],
+      "linear_fit": {
+        "bins": 11,
+        "intercept": 2.3681113016252904,
+        "slope": 0.014173977628418898,
+        "r2": 0.7167703620004531
+      },
+      "slope95": [
+        0.004697258506153786,
+        0.025040374416594215
+      ],
+      "fixed_cohort_fit": {
+        "bins": 11,
+        "intercept": 2.184517188059053,
+        "slope": 0.014251816308977651,
+        "r2": 0.7966221268655967
+      }
+    }
+  ],
+  "influence": [
+    {
+      "rate": "slow",
+      "condition": "transport",
+      "tail": "largest_1pct",
+      "energy_fraction_80_100": 0.14567413362969991,
+      "pair_fraction_80_100": 0.039456208315011274,
+      "actual_removed_fraction_mean": 0.017189460540391364,
+      "pooled_field_bin_fraction_majority_touched": 0.0
+    },
+    {
+      "rate": "slow",
+      "condition": "transport",
+      "tail": "largest_5pct",
+      "energy_fraction_80_100": 0.33482201306867987,
+      "pair_fraction_80_100": 0.12659504206708833,
+      "actual_removed_fraction_mean": 0.05738074535729762,
+      "pooled_field_bin_fraction_majority_touched": 0.0
+    },
+    {
+      "rate": "slow",
+      "condition": "evolving",
+      "tail": "largest_1pct",
+      "energy_fraction_80_100": 0.19261609428468413,
+      "pair_fraction_80_100": 0.038586398030569354,
+      "actual_removed_fraction_mean": 0.017486042123653154,
+      "pooled_field_bin_fraction_majority_touched": 0.0
+    },
+    {
+      "rate": "slow",
+      "condition": "evolving",
+      "tail": "largest_5pct",
+      "energy_fraction_80_100": 0.40084664404012227,
+      "pair_fraction_80_100": 0.12500924451072554,
+      "actual_removed_fraction_mean": 0.057634938201098156,
+      "pooled_field_bin_fraction_majority_touched": 0.0
+    },
+    {
+      "rate": "median",
+      "condition": "transport",
+      "tail": "largest_1pct",
+      "energy_fraction_80_100": 0.14789330887390686,
+      "pair_fraction_80_100": 0.04009495860772477,
+      "actual_removed_fraction_mean": 0.01742503242075144,
+      "pooled_field_bin_fraction_majority_touched": 0.0
+    },
+    {
+      "rate": "median",
+      "condition": "transport",
+      "tail": "largest_5pct",
+      "energy_fraction_80_100": 0.3419744040390222,
+      "pair_fraction_80_100": 0.1264995743332165,
+      "actual_removed_fraction_mean": 0.057610955073015994,
+      "pooled_field_bin_fraction_majority_touched": 0.00045004500450045
+    },
+    {
+      "rate": "median",
+      "condition": "evolving",
+      "tail": "largest_1pct",
+      "energy_fraction_80_100": 0.21137289184725494,
+      "pair_fraction_80_100": 0.03714043606604372,
+      "actual_removed_fraction_mean": 0.017849117890234387,
+      "pooled_field_bin_fraction_majority_touched": 0.0
+    },
+    {
+      "rate": "median",
+      "condition": "evolving",
+      "tail": "largest_5pct",
+      "energy_fraction_80_100": 0.43712189051954103,
+      "pair_fraction_80_100": 0.1209271881061661,
+      "actual_removed_fraction_mean": 0.05800488129114145,
+      "pooled_field_bin_fraction_majority_touched": 0.0
+    },
+    {
+      "rate": "fast",
+      "condition": "transport",
+      "tail": "largest_1pct",
+      "energy_fraction_80_100": 0.137623545429686,
+      "pair_fraction_80_100": 0.0382888014566759,
+      "actual_removed_fraction_mean": 0.01825932190678169,
+      "pooled_field_bin_fraction_majority_touched": 0.0
+    },
+    {
+      "rate": "fast",
+      "condition": "transport",
+      "tail": "largest_5pct",
+      "energy_fraction_80_100": 0.32566240214775116,
+      "pair_fraction_80_100": 0.12171904226729385,
+      "actual_removed_fraction_mean": 0.05816395940643451,
+      "pooled_field_bin_fraction_majority_touched": 0.0
+    },
+    {
+      "rate": "fast",
+      "condition": "evolving",
+      "tail": "largest_1pct",
+      "energy_fraction_80_100": 0.2336744329275642,
+      "pair_fraction_80_100": 0.03838834392754649,
+      "actual_removed_fraction_mean": 0.019094772930409364,
+      "pooled_field_bin_fraction_majority_touched": 0.0
+    },
+    {
+      "rate": "fast",
+      "condition": "evolving",
+      "tail": "largest_5pct",
+      "energy_fraction_80_100": 0.478804548470122,
+      "pair_fraction_80_100": 0.11648891062316344,
+      "actual_removed_fraction_mean": 0.05818526369992035,
+      "pooled_field_bin_fraction_majority_touched": 0.0
+    }
+  ]
+}

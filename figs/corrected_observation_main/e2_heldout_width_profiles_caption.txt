@@ -1,0 +1,1 @@
+Held-out unit-gain Gaussian width profiles on identical eligible observations. Descriptive only: no replacement is selected from transfer truth.

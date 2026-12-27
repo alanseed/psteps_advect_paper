@@ -1,0 +1,5 @@
+From the worktree with bom_cases Python, set PYTHONPATH=src, OPENBLAS_NUM_THREADS=1 and OMP_NUM_THREADS=1.
+python scripts/extend_central_residual_model.py run --output ARCHIVE
+python scripts/report_central_residual_extension.py render --output ARCHIVE
+python scripts/report_central_residual_extension.py seal --output ARCHIVE
+ARCHIVE is the absolute path in the report. prepare requires a new directory.

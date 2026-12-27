@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "pilot_pairs_reproduced_all_arrays": 15,
+  "focused_tests_passed": 22,
+  "warning": "Existing native reverse-LK control singular-matrix outlier warning; test passes.",
+  "policy": "No rainfall input inflation; fidelity review accepted; source-screen decisions retained"
+}

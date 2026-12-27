@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "e2_all_15_cv_candidates_independently_checked": true,
+  "e2_cv_maximum_mse_difference": 1.583122521964242e-12,
+  "e2_development_pairs": 864,
+  "e2_transfer_arrays_not_used_by_cv": true,
+  "e5_summary_rows_checked": 12,
+  "e5_variance_bias_mse_and_normalized_budget_closure": true,
+  "e5_censoring_cardinality_checked": true,
+  "source_sha256": "86fca0e8f875b6b365c5a54ec4c5d037d58629cfb24dd9c3a99f0460ea9070ff"
+}

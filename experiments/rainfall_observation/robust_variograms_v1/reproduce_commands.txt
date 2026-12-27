@@ -1,0 +1,15 @@
+# From /home/alanseed/alan/psteps_advect_observation, using the bom_cases interpreter
+export PYTHONPATH=src
+export OPENBLAS_NUM_THREADS=1
+export OMP_NUM_THREADS=1
+python scripts/analyse_robust_variograms.py run --workers 4 --output ARCHIVE
+python scripts/analyse_robust_variograms.py controls --output ARCHIVE
+python scripts/report_robust_variograms.py audit --output ARCHIVE
+python scripts/report_robust_variograms.py summarise --output ARCHIVE
+python scripts/robust_variogram_energy_accounting.py --output ARCHIVE
+python scripts/render_robust_variograms.py --output ARCHIVE
+python scripts/seal_robust_variograms.py --output ARCHIVE
+
+# Replace ARCHIVE with the absolute path named in the report.
+# run validates/skips committed blocks; prepare requires a new directory.
+# Rewriting derived reports requires a new acceptance seal.

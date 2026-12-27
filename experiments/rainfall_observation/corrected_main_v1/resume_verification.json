@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "blocks_verified": 192,
+  "files_verified": 17472,
+  "payload_and_record_hashes_checked_by_runner": true,
+  "modification_times_unchanged": true,
+  "no_blocks_recomputed": true,
+  "source_sha256": "a4af03dcba1c93e558a64f5ea8cde968baf5d7005deb9b0daf529940e2a0fa44"
+}

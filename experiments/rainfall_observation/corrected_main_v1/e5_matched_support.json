@@ -1,0 +1,31 @@
+{
+  "rows": [
+    {
+      "rate": "slow",
+      "fields": 1152,
+      "matched_supported_fields": 1025,
+      "supported_cells": 36,
+      "transport_vector_rmse": 1.9025742972229676,
+      "evolving_vector_rmse": 1.9854843853902087
+    },
+    {
+      "rate": "median",
+      "fields": 1152,
+      "matched_supported_fields": 799,
+      "supported_cells": 36,
+      "transport_vector_rmse": 1.883122833898137,
+      "evolving_vector_rmse": 2.0153483354136514
+    },
+    {
+      "rate": "fast",
+      "fields": 1152,
+      "matched_supported_fields": 229,
+      "supported_cells": 29,
+      "transport_vector_rmse": 1.8838528981457268,
+      "evolving_vector_rmse": 2.114565415153785
+    }
+  ],
+  "minimum_vectors": 20,
+  "source_sha256": "dd2aa01b6622abbec315dd86393d3f9fcc8cf9367d6e79ebf52d0978584af694",
+  "note": "Identical t0 detector coordinates and common eligibility; selected feature population, not a replacement for ordinary errors or proof of persistent physical feature identity. Truth at matched coordinates checked identical."
+}

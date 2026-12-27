@@ -1,0 +1,457 @@
+{
+  "e2": [
+    {
+      "beta": 2.3,
+      "amplitude": 0.6363636363636362,
+      "component_sd_m_s": [
+        0.7,
+        0.7
+      ],
+      "fields": 12,
+      "common_supported": 10,
+      "gaussian8_supported": 12,
+      "mean_filter_losses": {
+        "identity": 0.2112292722769661,
+        "gaussian_4": 0.059606455882164414,
+        "gaussian_6": 0.037691571240733815,
+        "gaussian_8": 0.0298759910648162,
+        "gaussian_10": 0.029601128141362575,
+        "gaussian_12": 0.03318168486170298,
+        "disk_15": 0.029865734509515705
+      },
+      "best_gaussian": "gaussian_10",
+      "gaussian8_to_best_ratio": 1.0092855556768308
+    },
+    {
+      "beta": 2.3,
+      "amplitude": 1.0,
+      "component_sd_m_s": [
+        1.1,
+        1.1
+      ],
+      "fields": 12,
+      "common_supported": 11,
+      "gaussian8_supported": 12,
+      "mean_filter_losses": {
+        "identity": 0.5219136002239696,
+        "gaussian_4": 0.1484302152444658,
+        "gaussian_6": 0.09478880545753587,
+        "gaussian_8": 0.07479953043395643,
+        "gaussian_10": 0.07299320608187491,
+        "gaussian_12": 0.08101021465221496,
+        "disk_15": 0.07458424293557285
+      },
+      "best_gaussian": "gaussian_10",
+      "gaussian8_to_best_ratio": 1.0247464722957285
+    },
+    {
+      "beta": 2.3,
+      "amplitude": 1.727272727272727,
+      "component_sd_m_s": [
+        1.9,
+        1.9
+      ],
+      "fields": 12,
+      "common_supported": 11,
+      "gaussian8_supported": 12,
+      "mean_filter_losses": {
+        "identity": 1.4879737456627986,
+        "gaussian_4": 0.4266432365225726,
+        "gaussian_6": 0.26607585218376856,
+        "gaussian_8": 0.2059236184561703,
+        "gaussian_10": 0.20017154083228395,
+        "gaussian_12": 0.2237089031999921,
+        "disk_15": 0.20614210598660315
+      },
+      "best_gaussian": "gaussian_10",
+      "gaussian8_to_best_ratio": 1.0287357413544906
+    },
+    {
+      "beta": 2.7,
+      "amplitude": 0.6363636363636362,
+      "component_sd_m_s": [
+        0.7,
+        0.7
+      ],
+      "fields": 12,
+      "common_supported": 11,
+      "gaussian8_supported": 12,
+      "mean_filter_losses": {
+        "identity": 0.12823680330131576,
+        "gaussian_4": 0.051502343829702514,
+        "gaussian_6": 0.034326328382638924,
+        "gaussian_8": 0.0273878441530525,
+        "gaussian_10": 0.026856462715579878,
+        "gaussian_12": 0.030232345816857673,
+        "disk_15": 0.027437540941457242
+      },
+      "best_gaussian": "gaussian_10",
+      "gaussian8_to_best_ratio": 1.0197859801233005
+    },
+    {
+      "beta": 2.7,
+      "amplitude": 1.0,
+      "component_sd_m_s": [
+        1.1,
+        1.1
+      ],
+      "fields": 12,
+      "common_supported": 11,
+      "gaussian8_supported": 12,
+      "mean_filter_losses": {
+        "identity": 0.329201773357895,
+        "gaussian_4": 0.13042676506521567,
+        "gaussian_6": 0.0877538847569559,
+        "gaussian_8": 0.0700477414524273,
+        "gaussian_10": 0.06818050480767957,
+        "gaussian_12": 0.07600872447484326,
+        "disk_15": 0.07003887547183231
+      },
+      "best_gaussian": "gaussian_10",
+      "gaussian8_to_best_ratio": 1.0273866650007175
+    },
+    {
+      "beta": 2.7,
+      "amplitude": 1.727272727272727,
+      "component_sd_m_s": [
+        1.9,
+        1.9
+      ],
+      "fields": 12,
+      "common_supported": 11,
+      "gaussian8_supported": 12,
+      "mean_filter_losses": {
+        "identity": 0.9598452274555388,
+        "gaussian_4": 0.38282280968054105,
+        "gaussian_6": 0.2510754613222763,
+        "gaussian_8": 0.1961864746048717,
+        "gaussian_10": 0.18984001292083716,
+        "gaussian_12": 0.21325276017704242,
+        "disk_15": 0.19568655590988815
+      },
+      "best_gaussian": "gaussian_10",
+      "gaussian8_to_best_ratio": 1.0334305797096686
+    },
+    {
+      "beta": 3.1,
+      "amplitude": 0.6363636363636362,
+      "component_sd_m_s": [
+        0.7,
+        0.7
+      ],
+      "fields": 12,
+      "common_supported": 11,
+      "gaussian8_supported": 12,
+      "mean_filter_losses": {
+        "identity": 0.07675008920567522,
+        "gaussian_4": 0.04017334176319238,
+        "gaussian_6": 0.02927926811118037,
+        "gaussian_8": 0.02445019640805608,
+        "gaussian_10": 0.024018040258315453,
+        "gaussian_12": 0.026677142187215456,
+        "disk_15": 0.02461676051196584
+      },
+      "best_gaussian": "gaussian_10",
+      "gaussian8_to_best_ratio": 1.0179929813212385
+    },
+    {
+      "beta": 3.1,
+      "amplitude": 1.0,
+      "component_sd_m_s": [
+        1.1,
+        1.1
+      ],
+      "fields": 12,
+      "common_supported": 10,
+      "gaussian8_supported": 12,
+      "mean_filter_losses": {
+        "identity": 0.18844642019278254,
+        "gaussian_4": 0.09217736911451387,
+        "gaussian_6": 0.06448621778653581,
+        "gaussian_8": 0.051913110288781913,
+        "gaussian_10": 0.050452005908616496,
+        "gaussian_12": 0.05665916263506639,
+        "disk_15": 0.05247571882771669
+      },
+      "best_gaussian": "gaussian_10",
+      "gaussian8_to_best_ratio": 1.0289602832206892
+    },
+    {
+      "beta": 3.1,
+      "amplitude": 1.727272727272727,
+      "component_sd_m_s": [
+        1.9,
+        1.9
+      ],
+      "fields": 12,
+      "common_supported": 11,
+      "gaussian8_supported": 12,
+      "mean_filter_losses": {
+        "identity": 0.5309183339079747,
+        "gaussian_4": 0.2561671131095648,
+        "gaussian_6": 0.17595297334888418,
+        "gaussian_8": 0.14061750611674798,
+        "gaussian_10": 0.138547023558371,
+        "gaussian_12": 0.16014338386660906,
+        "disk_15": 0.14166333510342613
+      },
+      "best_gaussian": "gaussian_10",
+      "gaussian8_to_best_ratio": 1.0149442586726134
+    }
+  ],
+  "e5": [
+    {
+      "rate": "slow",
+      "condition": "transport",
+      "fields": 12,
+      "supported_fields": 12,
+      "fields_at_least20": 12,
+      "mean_features": 114.5,
+      "mean_eligible": 72.66666666666667,
+      "mean_vector_mse": 1.5717054678898308,
+      "vector_rmse": 1.2536767796724284,
+      "median_field_rmse": 1.2147912024739953,
+      "mean_bias": [
+        0.0963942991144107,
+        -0.027446306169154625
+      ],
+      "mean_component_variance": [
+        0.8905343530544475,
+        0.6513294419050301
+      ],
+      "mean_probabilities": [
+        0.09505888307636827,
+        0.0011904761904761904,
+        0.0
+      ],
+      "pooled_counts": [
+        80,
+        1,
+        0
+      ],
+      "pooled_n": 872,
+      "residual_vector_rmse": 0.6915468869544785,
+      "mean_residual_component_variance": [
+        0.2568347133333525,
+        0.19271940600994072
+      ]
+    },
+    {
+      "rate": "slow",
+      "condition": "evolving",
+      "fields": 12,
+      "supported_fields": 12,
+      "fields_at_least20": 12,
+      "mean_features": 113.58333333333333,
+      "mean_eligible": 72.33333333333333,
+      "mean_vector_mse": 2.4679626705374433,
+      "vector_rmse": 1.570975069992342,
+      "median_field_rmse": 1.4535527753753552,
+      "mean_bias": [
+        0.11485492883677734,
+        -0.059834984219766414
+      ],
+      "mean_component_variance": [
+        1.419258534288858,
+        0.9659607850275064
+      ],
+      "mean_probabilities": [
+        0.14791288832549204,
+        0.010119370375233699,
+        0.0
+      ],
+      "pooled_counts": [
+        142,
+        11,
+        0
+      ],
+      "pooled_n": 868,
+      "residual_vector_rmse": 1.1759663513766383,
+      "mean_residual_component_variance": [
+        0.7747256827483994,
+        0.5189860704302968
+      ]
+    },
+    {
+      "rate": "median",
+      "condition": "transport",
+      "fields": 12,
+      "supported_fields": 12,
+      "fields_at_least20": 12,
+      "mean_features": 117.0,
+      "mean_eligible": 74.25,
+      "mean_vector_mse": 1.5578946917916519,
+      "vector_rmse": 1.2481565173453415,
+      "median_field_rmse": 1.271295671652328,
+      "mean_bias": [
+        0.08717169747115516,
+        -0.007514432086220974
+      ],
+      "mean_component_variance": [
+        0.8624873602432163,
+        0.6539492492427058
+      ],
+      "mean_probabilities": [
+        0.09146169505258821,
+        0.0,
+        0.0
+      ],
+      "pooled_counts": [
+        79,
+        0,
+        0
+      ],
+      "pooled_n": 891,
+      "residual_vector_rmse": 0.7200136912493653,
+      "mean_residual_component_variance": [
+        0.2637726249999283,
+        0.23279385314020737
+      ]
+    },
+    {
+      "rate": "median",
+      "condition": "evolving",
+      "fields": 12,
+      "supported_fields": 12,
+      "fields_at_least20": 12,
+      "mean_features": 112.0,
+      "mean_eligible": 69.16666666666667,
+      "mean_vector_mse": 4.2186576009484575,
+      "vector_rmse": 2.053937097612402,
+      "median_field_rmse": 1.6794523703181405,
+      "mean_bias": [
+        0.20464853778187173,
+        -0.0410842199390673
+      ],
+      "mean_component_variance": [
+        2.1859952123782422,
+        1.795500356223072
+      ],
+      "mean_probabilities": [
+        0.20208423633462605,
+        0.017699164927468154,
+        0.0049845141308555935
+      ],
+      "pooled_counts": [
+        182,
+        16,
+        3
+      ],
+      "pooled_n": 830,
+      "residual_vector_rmse": 1.7548100501566386,
+      "mean_residual_component_variance": [
+        1.5353807639282617,
+        1.3185464824876825
+      ]
+    },
+    {
+      "rate": "fast",
+      "condition": "transport",
+      "fields": 12,
+      "supported_fields": 12,
+      "fields_at_least20": 12,
+      "mean_features": 110.91666666666667,
+      "mean_eligible": 69.08333333333333,
+      "mean_vector_mse": 1.4297715792442152,
+      "vector_rmse": 1.1957305629798944,
+      "median_field_rmse": 1.2189521086712272,
+      "mean_bias": [
+        0.002521810166791018,
+        -0.022987503793123656
+      ],
+      "mean_component_variance": [
+        0.787730498697056,
+        0.6243095115748982
+      ],
+      "mean_probabilities": [
+        0.06704469011058367,
+        0.0,
+        0.0
+      ],
+      "pooled_counts": [
+        57,
+        0,
+        0
+      ],
+      "pooled_n": 829,
+      "residual_vector_rmse": 0.6759430508380265,
+      "mean_residual_component_variance": [
+        0.2354040810484682,
+        0.20421321187467176
+      ]
+    },
+    {
+      "rate": "fast",
+      "condition": "evolving",
+      "fields": 12,
+      "supported_fields": 12,
+      "fields_at_least20": 12,
+      "mean_features": 110.25,
+      "mean_eligible": 65.0,
+      "mean_vector_mse": 17.262485614549988,
+      "vector_rmse": 4.154814750930538,
+      "median_field_rmse": 2.5329916539821173,
+      "mean_bias": [
+        -0.057713081283365046,
+        -0.07158185957444328
+      ],
+      "mean_component_variance": [
+        11.733798470641496,
+        4.826077914795085
+      ],
+      "mean_probabilities": [
+        0.30138871427844743,
+        0.06297705292545731,
+        0.017702456575029706
+      ],
+      "pooled_counts": [
+        256,
+        48,
+        12
+      ],
+      "pooled_n": 780,
+      "residual_vector_rmse": 4.021904433288402,
+      "mean_residual_component_variance": [
+        10.919935820202314,
+        4.51628161632379
+      ]
+    }
+  ],
+  "e5_paired_contrasts": [
+    {
+      "rate": "slow",
+      "paired_blocks": 12,
+      "mean_evolving_minus_control_mse": 0.8962572026476124,
+      "median_paired_change": 0.5667465237133671,
+      "bootstrap95": [
+        0.4172288508715019,
+        1.3485495912332872
+      ],
+      "caveat": "Actual feature populations differ between evolved/control pairs; not an additive error-noise decomposition"
+    },
+    {
+      "rate": "median",
+      "paired_blocks": 12,
+      "mean_evolving_minus_control_mse": 2.6607629091568064,
+      "median_paired_change": 1.5357979367993093,
+      "bootstrap95": [
+        1.3223477895124933,
+        3.9092891807050716
+      ],
+      "caveat": "Actual feature populations differ between evolved/control pairs; not an additive error-noise decomposition"
+    },
+    {
+      "rate": "fast",
+      "paired_blocks": 12,
+      "mean_evolving_minus_control_mse": 15.832714035305772,
+      "median_paired_change": 4.802972141364789,
+      "bootstrap95": [
+        5.800261542994591,
+        25.86407829609914
+      ],
+      "caveat": "Actual feature populations differ between evolved/control pairs; not an additive error-noise decomposition"
+    }
+  ],
+  "weighting": "Equal fields within fixed environments; E5 contrasts bootstrap two blocks within each of six environments. Vector RMSE uses sum of squared U/V errors.",
+  "status": "Compact development pilots only; no full-run acceptance, no independent covariance or filter recalibration"
+}

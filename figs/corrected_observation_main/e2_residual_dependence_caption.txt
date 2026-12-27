@@ -1,0 +1,1 @@
+Equal-field/component centred residual-dependence summaries at SD 1.1 m/s. Full U/V cross covariance, directional curves and development-defined rainfall/gradient bins are retained in per-field scores.

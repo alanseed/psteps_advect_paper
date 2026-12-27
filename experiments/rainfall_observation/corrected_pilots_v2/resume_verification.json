@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "unchanged_files": 372,
+  "no_blocks_recomputed": true,
+  "stdout": "Pysteps configuration file found at: /home/alanseed/miniconda3/envs/bom_cases/lib/python3.12/site-packages/pysteps/pystepsrc\n\n",
+  "stderr": ""
+}

@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "direction": "t0 -> t-5, direct backward truth without sign reversal",
+  "e2_pairs": 1728,
+  "e5_pairs": 6912,
+  "observation_checks": 17280,
+  "native_lk_reruns": 78,
+  "full_13_update_evolution_rechecks": 6,
+  "qa_rejections": 0,
+  "legacy_initial_raw_equal_nonreplacement": 160,
+  "maximum_renderer_readback_error": 0.0,
+  "maximum_direct_truth_difference": 0.0,
+  "experiment_sha256": "42a6a7c0cf683671aa29308d3fbba305262912f36d9a7154ff2fb664c964cc2b",
+  "source_sha256": "3ff5be7398ecdbeb17c0ffcfac001406152ceb02d7e2e4003a8c2c19c868d793",
+  "all_masks_qa_packing_scores_checked": true,
+  "derived_analysis": "Ordinary and residual-ranked 95% retained populations; physical and truth-normalized signed budgets; variograms; absolute and median-scaled exceedance",
+  "parts": {
+    "00_records.json": "a956f48868f5623ac78412e3d25752cd278816745275991af1006b6404819fc7",
+    "01_records.json": "b5958176ef5d30ab2678fe054df0f0199ef48fa3b77b8966f8140243572f8431",
+    "02_records.json": "ea255a11d6cb001d95dac87b7642ec9908cb624da74c0f274f0b5a12a15d4c28",
+    "03_records.json": "7cd4e8be29b8b25080bb2d5535857e11245b39949549e2ac37e3b0e672d392fc",
+    "04_records.json": "6e32563c11fc7cdf87687ef47dfbe2f3b784136dab4491cc77fc7ad3598065e3",
+    "05_records.json": "bd0777715a05a4379a60a74634cb6176fce1b08f2dc540f58217f4462c47bc1f"
+  }
+}

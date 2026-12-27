@@ -1,0 +1,1 @@
+Equal-component paired Gaussian8 versus frozen development-calibrated Gaussian loss, with 95% member-block bootstrap intervals. Dashed line: proposed 0.05 engineering margin. Support status in summary governs interpretation; unsupported curves do not establish adequacy.

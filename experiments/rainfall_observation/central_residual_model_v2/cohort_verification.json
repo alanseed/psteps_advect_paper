@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "old_fixed_cohort_matches_sealed_parent": true,
+  "extended_mean_matches_independent_cell_loop": true,
+  "first_last_paired_bootstrap_reproduced": true,
+  "cell_counts": [
+    {
+      "rate": 0,
+      "condition": 0,
+      "fields": 922,
+      "cells": 36
+    },
+    {
+      "rate": 0,
+      "condition": 1,
+      "fields": 903,
+      "cells": 36
+    },
+    {
+      "rate": 1,
+      "condition": 0,
+      "fields": 867,
+      "cells": 36
+    },
+    {
+      "rate": 1,
+      "condition": 1,
+      "fields": 837,
+      "cells": 36
+    },
+    {
+      "rate": 2,
+      "condition": 0,
+      "fields": 772,
+      "cells": 36
+    },
+    {
+      "rate": 2,
+      "condition": 1,
+      "fields": 750,
+      "cells": 36
+    }
+  ],
+  "source_sha256": "7af195f3ad13be958d9f44a4deac2e49c3e44712cb26cf937c7ad6f1a5916470"
+}

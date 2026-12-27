@@ -1,0 +1,11 @@
+{
+  "initial_calibration_tolerance_met": 8,
+  "initial_fields": 12,
+  "nonreplacement_placement_changes": 5,
+  "matched_at_least20": {
+    "slow": 11,
+    "median": 9,
+    "fast": 3
+  },
+  "interpretation": "Realised observed rain fraction differs from generator input and placement may change after storage-equivalent rounding. These are documented, never regeneration criteria."
+}

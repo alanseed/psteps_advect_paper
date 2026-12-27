@@ -1,0 +1,1 @@
+Equal-field/component Gaussian8 signed error budgets at SD 1.1 m/s. Total error equals distortion plus residual plus signed cross term. These quantities retain physical dependence; no independence assumption is made.

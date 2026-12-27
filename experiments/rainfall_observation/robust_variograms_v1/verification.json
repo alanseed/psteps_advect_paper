@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "pairs": 6912,
+  "all_ordinary_and_retained_curves_match_audited_parent": true,
+  "maximum_parent_curve_difference": 0.0,
+  "independent_pair_loop_fields": 72,
+  "independent_ch_median_and_influence_checks": true,
+  "parent_acceptance_unchanged": true,
+  "source_sha256": "3aca55427afe633058f9d51548a2bf7664ef2daf058c41607c65fe3696bcac15"
+}

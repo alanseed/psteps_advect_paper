@@ -1,0 +1,362 @@
+[
+  {
+    "block": "e0_m000",
+    "environment": 0,
+    "replacement": false,
+    "input_rain_fraction": 0.060432,
+    "unplaced_observed_rain_fraction": 0.04376,
+    "centred_observed": {
+      "valid_fraction": 1.0,
+      "rain_fraction_full_domain": 0.038336,
+      "rain_fraction_valid": 0.038336,
+      "wet_mean_dbr": 4.295136160832276,
+      "wet_sd_dbr": 2.945903816819042,
+      "maximum_mm_h": 31.0,
+      "rain_mean_mm_h": 0.13502560000000002,
+      "beta_1": -1.8838678630926473,
+      "beta_2": -3.165395004901836,
+      "spectral_mask_policy": "Declared missing pixels filled with canonical dry solely for full-domain descriptive spectrum; coverage retained separately"
+    },
+    "calibration_distance": 1.970451919933032,
+    "calibration_tolerance": false,
+    "legacy_placement": [
+      -10,
+      -67
+    ],
+    "corrected_placement": [
+      -10,
+      -67
+    ],
+    "legacy_initial_raw_equal": true
+  },
+  {
+    "block": "e0_m001",
+    "environment": 0,
+    "replacement": false,
+    "input_rain_fraction": 0.060432,
+    "unplaced_observed_rain_fraction": 0.044016,
+    "centred_observed": {
+      "valid_fraction": 1.0,
+      "rain_fraction_full_domain": 0.042832,
+      "rain_fraction_valid": 0.042832,
+      "wet_mean_dbr": 4.295192605222872,
+      "wet_sd_dbr": 2.888296973811011,
+      "maximum_mm_h": 31.0,
+      "rain_mean_mm_h": 0.14903840000000002,
+      "beta_1": -2.061244285964264,
+      "beta_2": -3.120201919823195,
+      "spectral_mask_policy": "Declared missing pixels filled with canonical dry solely for full-domain descriptive spectrum; coverage retained separately"
+    },
+    "calibration_distance": 0.8387857368185003,
+    "calibration_tolerance": true,
+    "legacy_placement": [
+      33,
+      -1
+    ],
+    "corrected_placement": [
+      34,
+      -1
+    ],
+    "legacy_initial_raw_equal": true
+  },
+  {
+    "block": "e1_m000",
+    "environment": 1,
+    "replacement": false,
+    "input_rain_fraction": 0.064448,
+    "unplaced_observed_rain_fraction": 0.040192,
+    "centred_observed": {
+      "valid_fraction": 1.0,
+      "rain_fraction_full_domain": 0.040192,
+      "rain_fraction_valid": 0.040192,
+      "wet_mean_dbr": 5.7688973008859925,
+      "wet_sd_dbr": 4.128904708153659,
+      "maximum_mm_h": 134.6,
+      "rain_mean_mm_h": 0.2699264,
+      "beta_1": -2.1057158696186353,
+      "beta_2": -3.3898417230232623,
+      "spectral_mask_policy": "Declared missing pixels filled with canonical dry solely for full-domain descriptive spectrum; coverage retained separately"
+    },
+    "calibration_distance": 0.9394260765002167,
+    "calibration_tolerance": true,
+    "legacy_placement": [
+      61,
+      -2
+    ],
+    "corrected_placement": [
+      61,
+      -2
+    ],
+    "legacy_initial_raw_equal": true
+  },
+  {
+    "block": "e1_m001",
+    "environment": 1,
+    "replacement": false,
+    "input_rain_fraction": 0.064448,
+    "unplaced_observed_rain_fraction": 0.04016,
+    "centred_observed": {
+      "valid_fraction": 1.0,
+      "rain_fraction_full_domain": 0.0356,
+      "rain_fraction_valid": 0.0356,
+      "wet_mean_dbr": 5.770139249644849,
+      "wet_sd_dbr": 4.146184291806585,
+      "maximum_mm_h": 134.6,
+      "rain_mean_mm_h": 0.24301920000000002,
+      "beta_1": -1.7338326700937798,
+      "beta_2": -3.494517650312082,
+      "spectral_mask_policy": "Declared missing pixels filled with canonical dry solely for full-domain descriptive spectrum; coverage retained separately"
+    },
+    "calibration_distance": 0.8780335402200572,
+    "calibration_tolerance": true,
+    "legacy_placement": [
+      76,
+      70
+    ],
+    "corrected_placement": [
+      76,
+      70
+    ],
+    "legacy_initial_raw_equal": true
+  },
+  {
+    "block": "e2_m000",
+    "environment": 2,
+    "replacement": false,
+    "input_rain_fraction": 0.058656,
+    "unplaced_observed_rain_fraction": 0.052416,
+    "centred_observed": {
+      "valid_fraction": 1.0,
+      "rain_fraction_full_domain": 0.0412,
+      "rain_fraction_valid": 0.0412,
+      "wet_mean_dbr": 4.11005892232247,
+      "wet_sd_dbr": 2.494197277995455,
+      "maximum_mm_h": 18.2,
+      "rain_mean_mm_h": 0.1274848,
+      "beta_1": -1.5733379388838005,
+      "beta_2": -3.267741038847174,
+      "spectral_mask_policy": "Declared missing pixels filled with canonical dry solely for full-domain descriptive spectrum; coverage retained separately"
+    },
+    "calibration_distance": 0.7192581126700283,
+    "calibration_tolerance": true,
+    "legacy_placement": [
+      13,
+      -33
+    ],
+    "corrected_placement": [
+      13,
+      -33
+    ],
+    "legacy_initial_raw_equal": true
+  },
+  {
+    "block": "e2_m001",
+    "environment": 2,
+    "replacement": false,
+    "input_rain_fraction": 0.058656,
+    "unplaced_observed_rain_fraction": 0.05312,
+    "centred_observed": {
+      "valid_fraction": 1.0,
+      "rain_fraction_full_domain": 0.051456,
+      "rain_fraction_valid": 0.051456,
+      "wet_mean_dbr": 4.203009228863525,
+      "wet_sd_dbr": 2.4444112073968243,
+      "maximum_mm_h": 18.2,
+      "rain_mean_mm_h": 0.1608128,
+      "beta_1": -1.6809015226283899,
+      "beta_2": -3.2262201384008486,
+      "spectral_mask_policy": "Declared missing pixels filled with canonical dry solely for full-domain descriptive spectrum; coverage retained separately"
+    },
+    "calibration_distance": 0.912839406022023,
+    "calibration_tolerance": true,
+    "legacy_placement": [
+      -44,
+      39
+    ],
+    "corrected_placement": [
+      -44,
+      39
+    ],
+    "legacy_initial_raw_equal": true
+  },
+  {
+    "block": "e3_m000",
+    "environment": 3,
+    "replacement": true,
+    "input_rain_fraction": 0.080048,
+    "unplaced_observed_rain_fraction": 0.063264,
+    "centred_observed": {
+      "valid_fraction": 1.0,
+      "rain_fraction_full_domain": 0.056576,
+      "rain_fraction_valid": 0.056576,
+      "wet_mean_dbr": 6.908464520028448,
+      "wet_sd_dbr": 4.276183649563165,
+      "maximum_mm_h": 154.10000000000002,
+      "rain_mean_mm_h": 0.489384,
+      "beta_1": -2.466455941650292,
+      "beta_2": -3.2164993736586003,
+      "spectral_mask_policy": "Declared missing pixels filled with canonical dry solely for full-domain descriptive spectrum; coverage retained separately"
+    },
+    "calibration_distance": 0.7860074674247377,
+    "calibration_tolerance": true,
+    "legacy_placement": [
+      -30,
+      60
+    ],
+    "corrected_placement": [
+      -29,
+      56
+    ],
+    "legacy_initial_raw_equal": null
+  },
+  {
+    "block": "e3_m001",
+    "environment": 3,
+    "replacement": true,
+    "input_rain_fraction": 0.080048,
+    "unplaced_observed_rain_fraction": 0.063216,
+    "centred_observed": {
+      "valid_fraction": 1.0,
+      "rain_fraction_full_domain": 0.057584,
+      "rain_fraction_valid": 0.057584,
+      "wet_mean_dbr": 6.759545861241014,
+      "wet_sd_dbr": 4.305943667922758,
+      "maximum_mm_h": 154.10000000000002,
+      "rain_mean_mm_h": 0.486912,
+      "beta_1": -2.04376650931948,
+      "beta_2": -3.2909382040648127,
+      "spectral_mask_policy": "Declared missing pixels filled with canonical dry solely for full-domain descriptive spectrum; coverage retained separately"
+    },
+    "calibration_distance": 0.9310866625006355,
+    "calibration_tolerance": true,
+    "legacy_placement": [
+      -61,
+      9
+    ],
+    "corrected_placement": [
+      -59,
+      38
+    ],
+    "legacy_initial_raw_equal": null
+  },
+  {
+    "block": "e4_m000",
+    "environment": 4,
+    "replacement": false,
+    "input_rain_fraction": 0.17528,
+    "unplaced_observed_rain_fraction": 0.124704,
+    "centred_observed": {
+      "valid_fraction": 1.0,
+      "rain_fraction_full_domain": 0.113664,
+      "rain_fraction_valid": 0.113664,
+      "wet_mean_dbr": 4.6888581451352875,
+      "wet_sd_dbr": 3.1085220523087216,
+      "maximum_mm_h": 38.300000000000004,
+      "rain_mean_mm_h": 0.45009600000000005,
+      "beta_1": -2.6774439569606723,
+      "beta_2": -3.361366602733607,
+      "spectral_mask_policy": "Declared missing pixels filled with canonical dry solely for full-domain descriptive spectrum; coverage retained separately"
+    },
+    "calibration_distance": 0.7685037463782772,
+    "calibration_tolerance": true,
+    "legacy_placement": [
+      -37,
+      -12
+    ],
+    "corrected_placement": [
+      -38,
+      -12
+    ],
+    "legacy_initial_raw_equal": true
+  },
+  {
+    "block": "e4_m001",
+    "environment": 4,
+    "replacement": false,
+    "input_rain_fraction": 0.17528,
+    "unplaced_observed_rain_fraction": 0.125888,
+    "centred_observed": {
+      "valid_fraction": 1.0,
+      "rain_fraction_full_domain": 0.094688,
+      "rain_fraction_valid": 0.094688,
+      "wet_mean_dbr": 4.956547761100755,
+      "wet_sd_dbr": 3.136598101289386,
+      "maximum_mm_h": 38.300000000000004,
+      "rain_mean_mm_h": 0.40003039999999995,
+      "beta_1": -2.656440566194887,
+      "beta_2": -3.3682763416862276,
+      "spectral_mask_policy": "Declared missing pixels filled with canonical dry solely for full-domain descriptive spectrum; coverage retained separately"
+    },
+    "calibration_distance": 1.613133453144076,
+    "calibration_tolerance": false,
+    "legacy_placement": [
+      22,
+      60
+    ],
+    "corrected_placement": [
+      22,
+      61
+    ],
+    "legacy_initial_raw_equal": true
+  },
+  {
+    "block": "e5_m000",
+    "environment": 5,
+    "replacement": false,
+    "input_rain_fraction": 0.112192,
+    "unplaced_observed_rain_fraction": 0.085808,
+    "centred_observed": {
+      "valid_fraction": 1.0,
+      "rain_fraction_full_domain": 0.085632,
+      "rain_fraction_valid": 0.085632,
+      "wet_mean_dbr": 5.311845753969614,
+      "wet_sd_dbr": 3.5294790355779373,
+      "maximum_mm_h": 65.7,
+      "rain_mean_mm_h": 0.43026240000000004,
+      "beta_1": -1.7550744621335033,
+      "beta_2": -3.327432483034429,
+      "spectral_mask_policy": "Declared missing pixels filled with canonical dry solely for full-domain descriptive spectrum; coverage retained separately"
+    },
+    "calibration_distance": 1.9263648573217114,
+    "calibration_tolerance": false,
+    "legacy_placement": [
+      6,
+      -10
+    ],
+    "corrected_placement": [
+      5,
+      -10
+    ],
+    "legacy_initial_raw_equal": true
+  },
+  {
+    "block": "e5_m001",
+    "environment": 5,
+    "replacement": false,
+    "input_rain_fraction": 0.112192,
+    "unplaced_observed_rain_fraction": 0.085856,
+    "centred_observed": {
+      "valid_fraction": 1.0,
+      "rain_fraction_full_domain": 0.068064,
+      "rain_fraction_valid": 0.068064,
+      "wet_mean_dbr": 5.370651483171584,
+      "wet_sd_dbr": 3.4384197513044215,
+      "maximum_mm_h": 65.7,
+      "rain_mean_mm_h": 0.33776480000000003,
+      "beta_1": -2.462582725367257,
+      "beta_2": -3.0336080680082946,
+      "spectral_mask_policy": "Declared missing pixels filled with canonical dry solely for full-domain descriptive spectrum; coverage retained separately"
+    },
+    "calibration_distance": 1.9474759742567194,
+    "calibration_tolerance": false,
+    "legacy_placement": [
+      22,
+      84
+    ],
+    "corrected_placement": [
+      23,
+      85
+    ],
+    "legacy_initial_raw_equal": true
+  }
+]

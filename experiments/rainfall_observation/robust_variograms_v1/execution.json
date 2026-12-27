@@ -1,0 +1,13 @@
+{
+  "config_sha256": "143607af8961408e17ab16a585af4e336345456a631ef37ef5a2740524079a48",
+  "sources": {
+    "/home/alanseed/alan/psteps_advect_observation/scripts/analyse_robust_variograms.py": "c855dd9722d8bc6b7e7dfd79f0d69fedab58ee3f63e6fc4a226fe61653941a16",
+    "/home/alanseed/alan/psteps_advect_observation/src/psteps_advect/robust_variograms.py": "de5966fde397deb7cc3441c67eb967ae80491d4f0887e59b7616d844eb19aee8",
+    "/home/alanseed/alan/psteps_advect_observation/src/psteps_advect/response_filters.py": "cdc97cfffe08402a0a09839177ae234ca90fd2fd0f0e585d2719d8d1eab23557",
+    "/home/alanseed/alan/psteps_advect_observation/src/psteps_advect/spatial_structure.py": "743bbeb880da753cd4d7222688e055e6f0b4d5af2b2e1c5e82684f48239db45f"
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  }
+}

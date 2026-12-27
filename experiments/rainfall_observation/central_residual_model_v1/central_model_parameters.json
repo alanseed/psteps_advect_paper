@@ -1,0 +1,423 @@
+{
+  "models": [
+    {
+      "rate": "slow",
+      "condition": "transport",
+      "component": "U",
+      "positive_lag_intercept_m2_s2": 0.07138188411374347,
+      "partial_sill_m2_s2": 0.6125914847778329,
+      "central_sill_m2_s2": 0.6839733688915763,
+      "range95_km": 75.5,
+      "exponential_scale_km": 25.20251915249772,
+      "range95_interval": [
+        57.0,
+        76.75,
+        100.0
+      ],
+      "upper_boundary_fraction": 0.165,
+      "linear_intercept_m2_s2": 0.41702721467761666,
+      "linear_slope_m2_s2_per_km": 0.0030501729637913166,
+      "valid_description_lags_km": [
+        20,
+        100
+      ],
+      "range_interval_interior": false
+    },
+    {
+      "rate": "slow",
+      "condition": "transport",
+      "component": "V",
+      "positive_lag_intercept_m2_s2": 0.02432584453843084,
+      "partial_sill_m2_s2": 0.5423183321754279,
+      "central_sill_m2_s2": 0.5666441767138588,
+      "range95_km": 60.0,
+      "exponential_scale_km": 20.028492041720042,
+      "range95_interval": [
+        48.0,
+        61.0,
+        100.0
+      ],
+      "upper_boundary_fraction": 0.062,
+      "linear_intercept_m2_s2": 0.38747010633965584,
+      "linear_slope_m2_s2_per_km": 0.0021707934569322423,
+      "valid_description_lags_km": [
+        20,
+        100
+      ],
+      "range_interval_interior": false
+    },
+    {
+      "rate": "slow",
+      "condition": "transport",
+      "component": "mean",
+      "positive_lag_intercept_m2_s2": 0.059236887238566904,
+      "partial_sill_m2_s2": 0.5660150906239152,
+      "central_sill_m2_s2": 0.6252519778624821,
+      "range95_km": 69.0,
+      "exponential_scale_km": 23.03276584797805,
+      "range95_interval": [
+        55.5,
+        69.5,
+        100.0
+      ],
+      "upper_boundary_fraction": 0.031,
+      "linear_intercept_m2_s2": 0.4022486605086363,
+      "linear_slope_m2_s2_per_km": 0.00261048321036178,
+      "valid_description_lags_km": [
+        20,
+        100
+      ],
+      "range_interval_interior": false
+    },
+    {
+      "rate": "slow",
+      "condition": "evolving",
+      "component": "U",
+      "positive_lag_intercept_m2_s2": 0.17276178163298983,
+      "partial_sill_m2_s2": 0.9146049049470529,
+      "central_sill_m2_s2": 1.0873666865800429,
+      "range95_km": 81.5,
+      "exponential_scale_km": 27.205368356669727,
+      "range95_interval": [
+        54.5,
+        80.5,
+        100.0
+      ],
+      "upper_boundary_fraction": 0.252,
+      "linear_intercept_m2_s2": 0.6546880728490265,
+      "linear_slope_m2_s2_per_km": 0.004849134085127624,
+      "valid_description_lags_km": [
+        20,
+        100
+      ],
+      "range_interval_interior": false
+    },
+    {
+      "rate": "slow",
+      "condition": "evolving",
+      "component": "V",
+      "positive_lag_intercept_m2_s2": 0.23023098512580198,
+      "partial_sill_m2_s2": 0.7183580838149439,
+      "central_sill_m2_s2": 0.9485890689407459,
+      "range95_km": 72.5,
+      "exponential_scale_km": 24.20109455041172,
+      "range95_interval": [
+        43.0,
+        71.0,
+        100.0
+      ],
+      "upper_boundary_fraction": 0.318,
+      "linear_intercept_m2_s2": 0.6464195350599606,
+      "linear_slope_m2_s2_per_km": 0.0035105924143779233,
+      "valid_description_lags_km": [
+        20,
+        100
+      ],
+      "range_interval_interior": false
+    },
+    {
+      "rate": "slow",
+      "condition": "evolving",
+      "component": "mean",
+      "positive_lag_intercept_m2_s2": 0.2073555435558474,
+      "partial_sill_m2_s2": 0.8109944719156225,
+      "central_sill_m2_s2": 1.0183500154714697,
+      "range95_km": 78.0,
+      "exponential_scale_km": 26.037039654236057,
+      "range95_interval": [
+        50.5,
+        78.0,
+        100.0
+      ],
+      "upper_boundary_fraction": 0.276,
+      "linear_intercept_m2_s2": 0.6505538039544938,
+      "linear_slope_m2_s2_per_km": 0.004179863249752773,
+      "valid_description_lags_km": [
+        20,
+        100
+      ],
+      "range_interval_interior": false
+    },
+    {
+      "rate": "median",
+      "condition": "transport",
+      "component": "U",
+      "positive_lag_intercept_m2_s2": 0.0006613229239994523,
+      "partial_sill_m2_s2": 0.6532111051563162,
+      "central_sill_m2_s2": 0.6538724280803156,
+      "range95_km": 61.0,
+      "exponential_scale_km": 20.36230024241538,
+      "range95_interval": [
+        51.5,
+        64.5,
+        100.0
+      ],
+      "upper_boundary_fraction": 0.058,
+      "linear_intercept_m2_s2": 0.4346268472149194,
+      "linear_slope_m2_s2_per_km": 0.0026366129388030006,
+      "valid_description_lags_km": [
+        20,
+        100
+      ],
+      "range_interval_interior": false
+    },
+    {
+      "rate": "median",
+      "condition": "transport",
+      "component": "V",
+      "positive_lag_intercept_m2_s2": 0.0,
+      "partial_sill_m2_s2": 0.53481332347843,
+      "central_sill_m2_s2": 0.53481332347843,
+      "range95_km": 52.0,
+      "exponential_scale_km": 17.35802643615737,
+      "range95_interval": [
+        43.9875,
+        52.0,
+        67.5
+      ],
+      "upper_boundary_fraction": 0.0,
+      "linear_intercept_m2_s2": 0.39599553594202935,
+      "linear_slope_m2_s2_per_km": 0.0017030673847478234,
+      "valid_description_lags_km": [
+        20,
+        100
+      ],
+      "range_interval_interior": true
+    },
+    {
+      "rate": "median",
+      "condition": "transport",
+      "component": "mean",
+      "positive_lag_intercept_m2_s2": 0.0,
+      "partial_sill_m2_s2": 0.5933383795117825,
+      "central_sill_m2_s2": 0.5933383795117825,
+      "range95_km": 56.5,
+      "exponential_scale_km": 18.860163339286373,
+      "range95_interval": [
+        50.0,
+        57.5,
+        75.5
+      ],
+      "upper_boundary_fraction": 0.002,
+      "linear_intercept_m2_s2": 0.41531119157847424,
+      "linear_slope_m2_s2_per_km": 0.0021698401617754118,
+      "valid_description_lags_km": [
+        20,
+        100
+      ],
+      "range_interval_interior": true
+    },
+    {
+      "rate": "median",
+      "condition": "evolving",
+      "component": "U",
+      "positive_lag_intercept_m2_s2": 0.34457538478639516,
+      "partial_sill_m2_s2": 1.1355936823538708,
+      "central_sill_m2_s2": 1.4801690671402659,
+      "range95_km": 100.0,
+      "exponential_scale_km": 33.38082006953341,
+      "range95_interval": [
+        52.0,
+        100.0,
+        100.0
+      ],
+      "upper_boundary_fraction": 0.58,
+      "linear_intercept_m2_s2": 0.8291641737963964,
+      "linear_slope_m2_s2_per_km": 0.006903690140157924,
+      "valid_description_lags_km": [
+        20,
+        100
+      ],
+      "range_interval_interior": false
+    },
+    {
+      "rate": "median",
+      "condition": "evolving",
+      "component": "V",
+      "positive_lag_intercept_m2_s2": 0.0,
+      "partial_sill_m2_s2": 1.2065519911924047,
+      "central_sill_m2_s2": 1.2065519911924047,
+      "range95_km": 55.5,
+      "exponential_scale_km": 18.52635513859104,
+      "range95_interval": [
+        39.4875,
+        57.0,
+        100.0
+      ],
+      "upper_boundary_fraction": 0.118,
+      "linear_intercept_m2_s2": 0.8565790445275996,
+      "linear_slope_m2_s2_per_km": 0.00426668170703444,
+      "valid_description_lags_km": [
+        20,
+        100
+      ],
+      "range_interval_interior": false
+    },
+    {
+      "rate": "median",
+      "condition": "evolving",
+      "component": "mean",
+      "positive_lag_intercept_m2_s2": 0.26134072887317916,
+      "partial_sill_m2_s2": 1.075050451328901,
+      "central_sill_m2_s2": 1.3363911802020803,
+      "range95_km": 79.0,
+      "exponential_scale_km": 26.37084785493139,
+      "range95_interval": [
+        47.5,
+        78.0,
+        100.0
+      ],
+      "upper_boundary_fraction": 0.312,
+      "linear_intercept_m2_s2": 0.8428716091619979,
+      "linear_slope_m2_s2_per_km": 0.005585185923596182,
+      "valid_description_lags_km": [
+        20,
+        100
+      ],
+      "range_interval_interior": false
+    },
+    {
+      "rate": "fast",
+      "condition": "transport",
+      "component": "U",
+      "positive_lag_intercept_m2_s2": 0.0,
+      "partial_sill_m2_s2": 0.6421550736728284,
+      "central_sill_m2_s2": 0.6421550736728284,
+      "range95_km": 55.0,
+      "exponential_scale_km": 18.359451038243375,
+      "range95_interval": [
+        45.4875,
+        56.5,
+        100.0
+      ],
+      "upper_boundary_fraction": 0.03,
+      "linear_intercept_m2_s2": 0.4589715072053615,
+      "linear_slope_m2_s2_per_km": 0.002231249959540248,
+      "valid_description_lags_km": [
+        20,
+        100
+      ],
+      "range_interval_interior": false
+    },
+    {
+      "rate": "fast",
+      "condition": "transport",
+      "component": "V",
+      "positive_lag_intercept_m2_s2": 0.0,
+      "partial_sill_m2_s2": 0.5149600343407722,
+      "central_sill_m2_s2": 0.5149600343407722,
+      "range95_km": 51.0,
+      "exponential_scale_km": 17.024218235462037,
+      "range95_interval": [
+        42.0,
+        51.5,
+        82.03749999999997
+      ],
+      "upper_boundary_fraction": 0.013,
+      "linear_intercept_m2_s2": 0.3864083202640255,
+      "linear_slope_m2_s2_per_km": 0.001575887146627386,
+      "valid_description_lags_km": [
+        20,
+        100
+      ],
+      "range_interval_interior": true
+    },
+    {
+      "rate": "fast",
+      "condition": "transport",
+      "component": "mean",
+      "positive_lag_intercept_m2_s2": 0.0,
+      "partial_sill_m2_s2": 0.5780867511581345,
+      "central_sill_m2_s2": 0.5780867511581345,
+      "range95_km": 53.0,
+      "exponential_scale_km": 17.691834636852704,
+      "range95_interval": [
+        47.0,
+        54.0,
+        74.5
+      ],
+      "upper_boundary_fraction": 0.006,
+      "linear_intercept_m2_s2": 0.4226899137346935,
+      "linear_slope_m2_s2_per_km": 0.0019035685530838168,
+      "valid_description_lags_km": [
+        20,
+        100
+      ],
+      "range_interval_interior": true
+    },
+    {
+      "rate": "fast",
+      "condition": "evolving",
+      "component": "U",
+      "positive_lag_intercept_m2_s2": 0.0,
+      "partial_sill_m2_s2": 2.9002548234211165,
+      "central_sill_m2_s2": 2.9002548234211165,
+      "range95_km": 52.0,
+      "exponential_scale_km": 17.35802643615737,
+      "range95_interval": [
+        21.5,
+        57.25,
+        100.0
+      ],
+      "upper_boundary_fraction": 0.242,
+      "linear_intercept_m2_s2": 2.092451389040005,
+      "linear_slope_m2_s2_per_km": 0.010273123376473781,
+      "valid_description_lags_km": [
+        20,
+        100
+      ],
+      "range_interval_interior": false
+    },
+    {
+      "rate": "fast",
+      "condition": "evolving",
+      "component": "V",
+      "positive_lag_intercept_m2_s2": 0.0,
+      "partial_sill_m2_s2": 3.666956298178698,
+      "central_sill_m2_s2": 3.666956298178698,
+      "range95_km": 100.0,
+      "exponential_scale_km": 33.38082006953341,
+      "range95_interval": [
+        69.5,
+        100.0,
+        100.0
+      ],
+      "upper_boundary_fraction": 0.835,
+      "linear_intercept_m2_s2": 1.4082025199467612,
+      "linear_slope_m2_s2_per_km": 0.025067626671798304,
+      "valid_description_lags_km": [
+        20,
+        100
+      ],
+      "range_interval_interior": false
+    },
+    {
+      "rate": "fast",
+      "condition": "evolving",
+      "component": "mean",
+      "positive_lag_intercept_m2_s2": 0.5524912106516355,
+      "partial_sill_m2_s2": 2.8499562462628507,
+      "central_sill_m2_s2": 3.4024474569144862,
+      "range95_km": 100.0,
+      "exponential_scale_km": 33.38082006953341,
+      "range95_interval": [
+        42.4875,
+        100.0,
+        100.0
+      ],
+      "upper_boundary_fraction": 0.641,
+      "linear_intercept_m2_s2": 1.7503269544933837,
+      "linear_slope_m2_s2_per_km": 0.017670375024136036,
+      "valid_description_lags_km": [
+        20,
+        100
+      ],
+      "range_interval_interior": false
+    }
+  ],
+  "range_definition": "Structured exponential correlation exp(-log(20)*h/r95); r95 is 95% decorrelation distance, constrained 5-100km. Conventional exponential scale =r95/log(20).",
+  "central_increment_scale_only": true,
+  "validated_post_qc_covariance": false,
+  "scope": "Fixed six rainfall environments and original six motion settings, central residual scale; no detector or operational covariance validation.",
+  "parent_acceptance_sha256": "3c6fda31392809fe73971ff0166014eebc976475b46b190030df2e4410605572"
+}

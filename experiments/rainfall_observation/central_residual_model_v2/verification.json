@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "models": 54,
+  "bootstrap_fits": 54000,
+  "range_minimum_km": 10,
+  "range_maximum_km": 125,
+  "maximum_fitted_lag_km": 125,
+  "independent_nnls_profiles": 162,
+  "independent_profile_grid_fits": 37422,
+  "maximum_sse_difference": 7.105427357601002e-15,
+  "legacy_point_models_reproduced": 18,
+  "recomputed_extended_cohort_and_bootstrap": true,
+  "parent_identity_unchanged": true,
+  "source_sha256": "6bbe1e3deebd820f26a8fe43c06995b973e14882058aa0f423adba510cf661eb"
+}

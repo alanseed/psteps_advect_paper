@@ -1,0 +1,1 @@
+Medians across supported fields of each field's equal-component absolute-residual P95, P99 and maximum, at SD 1.1 m/s. These are field-level tail summaries, not pooled-vector quantiles or independent observations; no trimming is applied.

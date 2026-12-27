@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "models": 18,
+  "bootstrap_fits": 18000,
+  "independent_nnls_profiles": 54,
+  "independent_profile_grid_fits": 10314,
+  "maximum_profile_sse_difference": 4.884981308350689e-15,
+  "parent_inputs_and_identity_verified": true,
+  "range_bound_km": 100,
+  "source_sha256": "00f08de294d6f1dc01516345139fc13dc6aede8972513bcba799b7e201531a81"
+}
