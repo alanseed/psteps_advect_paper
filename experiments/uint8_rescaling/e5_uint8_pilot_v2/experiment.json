@@ -1,0 +1,810 @@
+{
+  "schema": 1,
+  "created_utc": "2026-11-30T23:29:05.612056+00:00",
+  "parent": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1",
+  "parent_config_sha256": "14740ced668b119b91789e144bdcb8e9179b65f80bb35769b862d4dc622ee4b7",
+  "parent_audit_sha256": "73930ed30a7ffc7510a1fa305c28531a87768fd292576ccb7065db0d9ae4c074",
+  "inputs": [
+    {
+      "key": "e0_m000_b2.7_a0.75_slow_transport",
+      "block": "e0_m000",
+      "environment": 0,
+      "rate": "slow",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e0_m000_b2.7_a0.75_slow_transport.npz",
+      "sha256": "42d13c9661fb7ceeeb6bf3349599244f16a6228649e5c478ad8d904d9801f5ba",
+      "record_sha256": "cd633c4ee28998ec62f22a5da4aa6a8bcad10e9be1d3ba0b0657ca7ca4425836"
+    },
+    {
+      "key": "e0_m000_b2.7_a0.75_slow_evolving",
+      "block": "e0_m000",
+      "environment": 0,
+      "rate": "slow",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e0_m000_b2.7_a0.75_slow_evolving.npz",
+      "sha256": "9295151a3d9c2b4f04a66381d3d6e699e08bdc6f8e66d69e70724622e47dca2b",
+      "record_sha256": "1792e77f43873fafd49ef3a130977baaa4cc7cf2e28e476c4f5e406faf1d0772"
+    },
+    {
+      "key": "e0_m000_b2.7_a0.75_median_transport",
+      "block": "e0_m000",
+      "environment": 0,
+      "rate": "median",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e0_m000_b2.7_a0.75_median_transport.npz",
+      "sha256": "0844b131b19e1089a029d0396d0a66cb2a74957b374746dcfa1819930a6484ba",
+      "record_sha256": "4f9ad499c3e21249f747339dd7324f7a1b3fc87d7d9685a3dd4df5ad5d633509"
+    },
+    {
+      "key": "e0_m000_b2.7_a0.75_median_evolving",
+      "block": "e0_m000",
+      "environment": 0,
+      "rate": "median",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e0_m000_b2.7_a0.75_median_evolving.npz",
+      "sha256": "0af7395eefbef8c18d1d2421b4eb0f1c5565a0c2345ac9f5f15b9abfd598d0ab",
+      "record_sha256": "50785b93851983322d35e3a50a91bb77c1a963fa009cd1c67ed44a92c99af971"
+    },
+    {
+      "key": "e0_m000_b2.7_a0.75_fast_transport",
+      "block": "e0_m000",
+      "environment": 0,
+      "rate": "fast",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e0_m000_b2.7_a0.75_fast_transport.npz",
+      "sha256": "9d18bd38d1466205b26c290b59d4aa7f785521554d638ffac51ad68132fb4761",
+      "record_sha256": "55c9294cec656cb8d3845c66113508618395fbd808ee08179035d6d67ac83276"
+    },
+    {
+      "key": "e0_m000_b2.7_a0.75_fast_evolving",
+      "block": "e0_m000",
+      "environment": 0,
+      "rate": "fast",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e0_m000_b2.7_a0.75_fast_evolving.npz",
+      "sha256": "0e783a47dc59ac26514c1f2588f53ae3b91d5e8356343397423a912e9703b00c",
+      "record_sha256": "babad32bd356fb922d0df099b0ae4e10bc1423ded400bb82fa6367a0806e2f43"
+    },
+    {
+      "key": "e0_m001_b2.7_a0.75_slow_transport",
+      "block": "e0_m001",
+      "environment": 0,
+      "rate": "slow",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e0_m001_b2.7_a0.75_slow_transport.npz",
+      "sha256": "9a344bede3d831b66add5944b825cf03a894daff9694dc4b86157bd13343df6c",
+      "record_sha256": "bec5a6ac5d4418d19cd4c741cd6fc37794b101fb73e30ff12492d05e02c84737"
+    },
+    {
+      "key": "e0_m001_b2.7_a0.75_slow_evolving",
+      "block": "e0_m001",
+      "environment": 0,
+      "rate": "slow",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e0_m001_b2.7_a0.75_slow_evolving.npz",
+      "sha256": "29aafde1ef226911cad3cb8e48e44b004e266a78769386fb4d2f2ca25e093e9b",
+      "record_sha256": "6bbd1ff78fda3d19f5117e49ba04a3c4ccce2495a66f69d0424f236041109fdd"
+    },
+    {
+      "key": "e0_m001_b2.7_a0.75_median_transport",
+      "block": "e0_m001",
+      "environment": 0,
+      "rate": "median",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e0_m001_b2.7_a0.75_median_transport.npz",
+      "sha256": "088a5dfdb768ee91c0e0cbdeaf595f172a72b33550a03e39644d04baaabd79d3",
+      "record_sha256": "0cfb34db728e0fbe9becc592102c3ae41089e05da511474ace07f1e603490441"
+    },
+    {
+      "key": "e0_m001_b2.7_a0.75_median_evolving",
+      "block": "e0_m001",
+      "environment": 0,
+      "rate": "median",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e0_m001_b2.7_a0.75_median_evolving.npz",
+      "sha256": "73e2ed8e226009bd47d53e827204e5d1e3848738aafd2b3018770bbd742dcb7a",
+      "record_sha256": "8aa82a482ec193f02b45c9fb4dcbe5decf8853872e945ec59b4a5982757c0e2b"
+    },
+    {
+      "key": "e0_m001_b2.7_a0.75_fast_transport",
+      "block": "e0_m001",
+      "environment": 0,
+      "rate": "fast",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e0_m001_b2.7_a0.75_fast_transport.npz",
+      "sha256": "39e15c830b076eb26656a8233c4f00581cfde9e6b89ea946c34328f8815c1a7c",
+      "record_sha256": "9b03ff7041b9cc852acbe75ef74afbe0e0109e2cb3f10edb34edf84bc3616a07"
+    },
+    {
+      "key": "e0_m001_b2.7_a0.75_fast_evolving",
+      "block": "e0_m001",
+      "environment": 0,
+      "rate": "fast",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e0_m001_b2.7_a0.75_fast_evolving.npz",
+      "sha256": "4fad23dfd0cd4880665ab84b885897bafd6f3ab6888255ecb1a13704d6c66301",
+      "record_sha256": "0fcd1f609bb2a0fd6207fef5ba9f5cda643ec7c2fe3cc3c898b0b8e91de8b17c"
+    },
+    {
+      "key": "e1_m000_b2.7_a0.75_slow_transport",
+      "block": "e1_m000",
+      "environment": 1,
+      "rate": "slow",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e1_m000_b2.7_a0.75_slow_transport.npz",
+      "sha256": "8244c9b378b15907d8b4394b7ecc34827dca773b38160340b7e744c72c186c00",
+      "record_sha256": "185a0f89d30c21785debe27f0cc589af8e279a8c664c879814db9e8aed7b4fa5"
+    },
+    {
+      "key": "e1_m000_b2.7_a0.75_slow_evolving",
+      "block": "e1_m000",
+      "environment": 1,
+      "rate": "slow",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e1_m000_b2.7_a0.75_slow_evolving.npz",
+      "sha256": "ee21537fa5ceaa29e0d81a204f8d5ab895af4715bcbccb97a350e6d3d6a4bf6e",
+      "record_sha256": "f1c2e51ed91ac7c79f764c61c5f883fe15a3b31fc8245330575da2b25b50ed8a"
+    },
+    {
+      "key": "e1_m000_b2.7_a0.75_median_transport",
+      "block": "e1_m000",
+      "environment": 1,
+      "rate": "median",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e1_m000_b2.7_a0.75_median_transport.npz",
+      "sha256": "c035ad430f3102a5b6637d446cdcaef415456fb286a5949a4a2f73e38ebe7c53",
+      "record_sha256": "9e821153d2b59e1049f0414670433a69ed04b68f05d94c28ebbc2fcc3dc20714"
+    },
+    {
+      "key": "e1_m000_b2.7_a0.75_median_evolving",
+      "block": "e1_m000",
+      "environment": 1,
+      "rate": "median",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e1_m000_b2.7_a0.75_median_evolving.npz",
+      "sha256": "705385239d526d70c66056aaa9bfd5b69cab8ee8c3e54f3c86535a9c9c629af8",
+      "record_sha256": "ad5468b51c66768243f907860f5347b8331e031236abfccc5a763b5821bf1a34"
+    },
+    {
+      "key": "e1_m000_b2.7_a0.75_fast_transport",
+      "block": "e1_m000",
+      "environment": 1,
+      "rate": "fast",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e1_m000_b2.7_a0.75_fast_transport.npz",
+      "sha256": "10505d7fb27c18784b6ccb2f78f70428989af51ae9b644687238559bc1ef4256",
+      "record_sha256": "295fa08471ff4b265f65146be0390dedf8849b376d1e40551f864c6011c58e72"
+    },
+    {
+      "key": "e1_m000_b2.7_a0.75_fast_evolving",
+      "block": "e1_m000",
+      "environment": 1,
+      "rate": "fast",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e1_m000_b2.7_a0.75_fast_evolving.npz",
+      "sha256": "5d5c4d14a6917eca33994006af803e7bb7f10c99b673be1a22fe10fff0e53ee8",
+      "record_sha256": "0a990f45685fccd2ae803cf6f60a20374c50571adb5f8792801d4fca4d0c38cb"
+    },
+    {
+      "key": "e1_m001_b2.7_a0.75_slow_transport",
+      "block": "e1_m001",
+      "environment": 1,
+      "rate": "slow",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e1_m001_b2.7_a0.75_slow_transport.npz",
+      "sha256": "f9ac49d94a04471002536b09d0c27bc19023e56a6bf516156f7699bfb104dba3",
+      "record_sha256": "efa4e0dc1a83df17f32719bb03b568dc7f6ea94df48f98d6e8517c4867f36f97"
+    },
+    {
+      "key": "e1_m001_b2.7_a0.75_slow_evolving",
+      "block": "e1_m001",
+      "environment": 1,
+      "rate": "slow",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e1_m001_b2.7_a0.75_slow_evolving.npz",
+      "sha256": "471bf79bee3a1076971d4e034211ec76b46cfcf7313497c83a171f7f00607aa6",
+      "record_sha256": "d8e52035da7a36aa063cea68eed85b9b1025ab87db5e1e8319a484b01e330bed"
+    },
+    {
+      "key": "e1_m001_b2.7_a0.75_median_transport",
+      "block": "e1_m001",
+      "environment": 1,
+      "rate": "median",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e1_m001_b2.7_a0.75_median_transport.npz",
+      "sha256": "1331a992faed25d6c8b2290a9247b3b62fd980856dbda988becfaf40111e396d",
+      "record_sha256": "06ea25370722077231dfde4a862d0d4d1e1d11ab12fef6fe52af66b21a2c549b"
+    },
+    {
+      "key": "e1_m001_b2.7_a0.75_median_evolving",
+      "block": "e1_m001",
+      "environment": 1,
+      "rate": "median",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e1_m001_b2.7_a0.75_median_evolving.npz",
+      "sha256": "761a89aaa38f7f7682296a433a9f9e40c3959eabb70df8914c6745c799b095a6",
+      "record_sha256": "b89b4ae7af3f8f9e9ccb4f7724dce0a728384f4f54176ef66a42e42889caf602"
+    },
+    {
+      "key": "e1_m001_b2.7_a0.75_fast_transport",
+      "block": "e1_m001",
+      "environment": 1,
+      "rate": "fast",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e1_m001_b2.7_a0.75_fast_transport.npz",
+      "sha256": "6a914199b5764a195625c56503abe64df26a1d201d8a37c1ace3ea42134209b7",
+      "record_sha256": "1b2bff89a9ee3192e203b3141d2c93242b670431b6cd9c74052119373dabc301"
+    },
+    {
+      "key": "e1_m001_b2.7_a0.75_fast_evolving",
+      "block": "e1_m001",
+      "environment": 1,
+      "rate": "fast",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e1_m001_b2.7_a0.75_fast_evolving.npz",
+      "sha256": "b78bb44d90f65cc86b452bdd737f9015493dbcc7f181aefc5b5b7dfb7138bfbb",
+      "record_sha256": "4dd34eef5c6362a1f4c32b2a0c4b327685747241243dfb56a4bf270f31a68b7b"
+    },
+    {
+      "key": "e2_m000_b2.7_a0.75_slow_transport",
+      "block": "e2_m000",
+      "environment": 2,
+      "rate": "slow",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e2_m000_b2.7_a0.75_slow_transport.npz",
+      "sha256": "99e9a0dd6a7eca25eb37283c4bec44e2091290fa3339752be6959cb9fd9e3187",
+      "record_sha256": "c033610b7a619a3f673ade4830207b0cb1f1913ab34d24d92569b1424ed8b3ea"
+    },
+    {
+      "key": "e2_m000_b2.7_a0.75_slow_evolving",
+      "block": "e2_m000",
+      "environment": 2,
+      "rate": "slow",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e2_m000_b2.7_a0.75_slow_evolving.npz",
+      "sha256": "7ee09be33baf375dc4cb56702eca3dd98d6aee40ea0efaa6341aa19d077ae049",
+      "record_sha256": "f0df009b5ad43fca5715eec3f9d3954f9e52061455a74cbdf372c9d989bd74b9"
+    },
+    {
+      "key": "e2_m000_b2.7_a0.75_median_transport",
+      "block": "e2_m000",
+      "environment": 2,
+      "rate": "median",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e2_m000_b2.7_a0.75_median_transport.npz",
+      "sha256": "19414b84d11fc2e65dbcaa7b434ba34c92f2cdc9e2d6763cb3511414cb7109a8",
+      "record_sha256": "3b19068dec9f9fef7489e188b4205313586f5ada1eec31b13f737cb46097fb76"
+    },
+    {
+      "key": "e2_m000_b2.7_a0.75_median_evolving",
+      "block": "e2_m000",
+      "environment": 2,
+      "rate": "median",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e2_m000_b2.7_a0.75_median_evolving.npz",
+      "sha256": "0367b9bd7ec31e48b3c4f6715a6fcdb4a783a1751a21127e5efdacee8d59ccc1",
+      "record_sha256": "e92cebb1590d7b515fe7380f790362c08fd4162188b93d9dc4e0797315c77966"
+    },
+    {
+      "key": "e2_m000_b2.7_a0.75_fast_transport",
+      "block": "e2_m000",
+      "environment": 2,
+      "rate": "fast",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e2_m000_b2.7_a0.75_fast_transport.npz",
+      "sha256": "a60e570502be738cd9945b0acce79a1d0541a82854d7253f9c59451e541db60f",
+      "record_sha256": "23823582d758fb1177aec051f9164fccff1ab909db757164e685f9bf3c78dbe1"
+    },
+    {
+      "key": "e2_m000_b2.7_a0.75_fast_evolving",
+      "block": "e2_m000",
+      "environment": 2,
+      "rate": "fast",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e2_m000_b2.7_a0.75_fast_evolving.npz",
+      "sha256": "09b179314205c66d1704159b24484206ebdde808ee5896df344e01fcc033aac4",
+      "record_sha256": "693d32d2ddbe79f440733f08e1f4b8a1a1f0a831717595692c92fa8f0a62df05"
+    },
+    {
+      "key": "e2_m001_b2.7_a0.75_slow_transport",
+      "block": "e2_m001",
+      "environment": 2,
+      "rate": "slow",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e2_m001_b2.7_a0.75_slow_transport.npz",
+      "sha256": "a2f1aea1285dc2febd79fc2abdba49e1b7c24c28ec023830a817dc0d0585f37e",
+      "record_sha256": "008c9270251b2c294e99b088355de0ac4fb617b51fa86ea1a5daf45e9f20ed77"
+    },
+    {
+      "key": "e2_m001_b2.7_a0.75_slow_evolving",
+      "block": "e2_m001",
+      "environment": 2,
+      "rate": "slow",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e2_m001_b2.7_a0.75_slow_evolving.npz",
+      "sha256": "281ef19c5ad48377c2aa02126079bd180cb3d0fb415318435e5d20712d30ea5f",
+      "record_sha256": "8464a07823097b3c5809310e8988ac26403f1b42214753bb56584bcc0d20e355"
+    },
+    {
+      "key": "e2_m001_b2.7_a0.75_median_transport",
+      "block": "e2_m001",
+      "environment": 2,
+      "rate": "median",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e2_m001_b2.7_a0.75_median_transport.npz",
+      "sha256": "77fb96aadf2c371140d26e375f19f4be70ee95f0ff4428c4663e6eec0c5d300d",
+      "record_sha256": "afbac2d4faaea99c37e3762f2c6541fefcabee688d40e5796e017adc20df68e9"
+    },
+    {
+      "key": "e2_m001_b2.7_a0.75_median_evolving",
+      "block": "e2_m001",
+      "environment": 2,
+      "rate": "median",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e2_m001_b2.7_a0.75_median_evolving.npz",
+      "sha256": "f45a2c52f2d52f8df66305dd2474a74a2abd13491f2e16a33a4c45446abf5365",
+      "record_sha256": "457aaef82446d3600dfd76622b796a425a67e5186beb40d2ecce01e85ce0de37"
+    },
+    {
+      "key": "e2_m001_b2.7_a0.75_fast_transport",
+      "block": "e2_m001",
+      "environment": 2,
+      "rate": "fast",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e2_m001_b2.7_a0.75_fast_transport.npz",
+      "sha256": "c6246f39e5b52ecad11b9fbf9b9e55fd2ef50a368d20a1b752c3fc224d960f33",
+      "record_sha256": "2c38d79d6110433390ed40eda2aaff6f468e748b73c3cafa468ae2d57befc50c"
+    },
+    {
+      "key": "e2_m001_b2.7_a0.75_fast_evolving",
+      "block": "e2_m001",
+      "environment": 2,
+      "rate": "fast",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e2_m001_b2.7_a0.75_fast_evolving.npz",
+      "sha256": "380c7f46b4f32547887e89ec287b35dab30fb279ccddd4f28a74a4ab384fe6de",
+      "record_sha256": "1f9175e32bc33675287b8ebae5d3793ee8caaadb0ab65c73861e8f428a59305b"
+    },
+    {
+      "key": "e3_m000_b2.7_a0.75_slow_transport",
+      "block": "e3_m000",
+      "environment": 3,
+      "rate": "slow",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e3_m000_b2.7_a0.75_slow_transport.npz",
+      "sha256": "13da413dd69fe08d6664436cc1b9af3928414d90edd6fab10a1c9aae697aeeea",
+      "record_sha256": "58607ceb838bbf30cde7a2ef95ec6bd834dab2c87600fb94bdf9009858f3c801"
+    },
+    {
+      "key": "e3_m000_b2.7_a0.75_slow_evolving",
+      "block": "e3_m000",
+      "environment": 3,
+      "rate": "slow",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e3_m000_b2.7_a0.75_slow_evolving.npz",
+      "sha256": "a084f9a4c9cb0c6dbaf85db12a755facbed2c0eaa32d458f2baa6c516363c39d",
+      "record_sha256": "0f9f27c13258b9cc1da45bfe8ab806e0890e6c46675a657c1bab92a16725dcc0"
+    },
+    {
+      "key": "e3_m000_b2.7_a0.75_median_transport",
+      "block": "e3_m000",
+      "environment": 3,
+      "rate": "median",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e3_m000_b2.7_a0.75_median_transport.npz",
+      "sha256": "60358c5d9cf95798f80e4a1fc81d122ba8508974942cdeebd12aeae850f588bf",
+      "record_sha256": "12415cef886e92d2252ba9dae070ed913eae145914742865cf057a2580716e51"
+    },
+    {
+      "key": "e3_m000_b2.7_a0.75_median_evolving",
+      "block": "e3_m000",
+      "environment": 3,
+      "rate": "median",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e3_m000_b2.7_a0.75_median_evolving.npz",
+      "sha256": "a6a1f7b4649a52b51f8665510a944675613af877fd9fc074701c692ca327db5d",
+      "record_sha256": "7a2aaa1bf999eafd083a30e1f6128dd02b2f6a073b57c1b32cadc586daec9a1f"
+    },
+    {
+      "key": "e3_m000_b2.7_a0.75_fast_transport",
+      "block": "e3_m000",
+      "environment": 3,
+      "rate": "fast",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e3_m000_b2.7_a0.75_fast_transport.npz",
+      "sha256": "8d3dd970eea097e8ad10a1ab7cecd10bf8a87ff300ac8ae3e330b19ccf2f4b6d",
+      "record_sha256": "c3eccaac5fc2ca684e217b973d4ac54a4611accd32eccf438d0bed9ea747bfe4"
+    },
+    {
+      "key": "e3_m000_b2.7_a0.75_fast_evolving",
+      "block": "e3_m000",
+      "environment": 3,
+      "rate": "fast",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e3_m000_b2.7_a0.75_fast_evolving.npz",
+      "sha256": "3603b5eb9c6f440eb0a0e4eb875eef01294a9d7de34739265f54472ab2e32461",
+      "record_sha256": "6e18eac4f8992dfed0dbf03511220aa6b99690c0f59f080dde084ba1ab5acd36"
+    },
+    {
+      "key": "e3_m001_b2.7_a0.75_slow_transport",
+      "block": "e3_m001",
+      "environment": 3,
+      "rate": "slow",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e3_m001_b2.7_a0.75_slow_transport.npz",
+      "sha256": "e15c2688666ca8b4f49a100ed8a1defbd7bcd9db50dc0a6f33e2f15cbc56400c",
+      "record_sha256": "5d2967addc326f066a1ea5ea59394bad9ec3bf96b95ac0093cc4df57cb1cb023"
+    },
+    {
+      "key": "e3_m001_b2.7_a0.75_slow_evolving",
+      "block": "e3_m001",
+      "environment": 3,
+      "rate": "slow",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e3_m001_b2.7_a0.75_slow_evolving.npz",
+      "sha256": "bb8748651481feeec32c8f783891e73262989df0dc4a55c08cfc8cb357ae57ab",
+      "record_sha256": "e2b411c724e60f450a17aa0e3a7b5e9e35fe19ef90798ee41e225303726bdd67"
+    },
+    {
+      "key": "e3_m001_b2.7_a0.75_median_transport",
+      "block": "e3_m001",
+      "environment": 3,
+      "rate": "median",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e3_m001_b2.7_a0.75_median_transport.npz",
+      "sha256": "0d463ee6b016c2c14733390151e20e22b03128dfb3e3b75b2e19fb0ae15135d3",
+      "record_sha256": "7026c1527939467a0562ac0601e0ac78fa6174c08c67b232a081c429d4d5e71b"
+    },
+    {
+      "key": "e3_m001_b2.7_a0.75_median_evolving",
+      "block": "e3_m001",
+      "environment": 3,
+      "rate": "median",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e3_m001_b2.7_a0.75_median_evolving.npz",
+      "sha256": "16f0806a028e243d33e1f0b522e89b7d6812070ad5227ed3b932bd30a6878361",
+      "record_sha256": "b57cf3ab2d09d52252388055e45340559fc415e2010338ec10e602d682ac9cd3"
+    },
+    {
+      "key": "e3_m001_b2.7_a0.75_fast_transport",
+      "block": "e3_m001",
+      "environment": 3,
+      "rate": "fast",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e3_m001_b2.7_a0.75_fast_transport.npz",
+      "sha256": "8044529a45c3df44144211d04604331c19179ee8ea6b84e8290ef240fdf486f1",
+      "record_sha256": "adedae9d544b2c50e449cf94421384dd708bd8520bcda755c11199aa1938c569"
+    },
+    {
+      "key": "e3_m001_b2.7_a0.75_fast_evolving",
+      "block": "e3_m001",
+      "environment": 3,
+      "rate": "fast",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e3_m001_b2.7_a0.75_fast_evolving.npz",
+      "sha256": "7a976a8221e234547629f8b420f76fe67674f278ef1afd003d96c1917a5c76d9",
+      "record_sha256": "6c71295b7dc9e330d8a6061be92172723fcd4339c575c5e68c9d39e4096bc7eb"
+    },
+    {
+      "key": "e4_m000_b2.7_a0.75_slow_transport",
+      "block": "e4_m000",
+      "environment": 4,
+      "rate": "slow",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e4_m000_b2.7_a0.75_slow_transport.npz",
+      "sha256": "943449469f1de96c6f2c79dca4de472b6d3b318bcee4ab414c53a5d39cb582cf",
+      "record_sha256": "24ad17373c2b06a588efb45cfecdf0ab15aaae772eef40e30b2546a952532bea"
+    },
+    {
+      "key": "e4_m000_b2.7_a0.75_slow_evolving",
+      "block": "e4_m000",
+      "environment": 4,
+      "rate": "slow",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e4_m000_b2.7_a0.75_slow_evolving.npz",
+      "sha256": "9861d7f7412aad71631c19afca8043b1a750c6738bab951dbf7dcfe7395e0c55",
+      "record_sha256": "ea9f292443a0961192154766f65447e8b061a6e2759baec7d73d3df3d101651c"
+    },
+    {
+      "key": "e4_m000_b2.7_a0.75_median_transport",
+      "block": "e4_m000",
+      "environment": 4,
+      "rate": "median",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e4_m000_b2.7_a0.75_median_transport.npz",
+      "sha256": "5134ef1c213a6cbe6fec72d4f9bbfc582165578b76e88ffcff48edaec4a4bc08",
+      "record_sha256": "f91b986c9694cd5b132bb038113b09f7b242d7aabb06d267df59ef1e2e4ca17f"
+    },
+    {
+      "key": "e4_m000_b2.7_a0.75_median_evolving",
+      "block": "e4_m000",
+      "environment": 4,
+      "rate": "median",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e4_m000_b2.7_a0.75_median_evolving.npz",
+      "sha256": "7ec6b5403813efc88c4d5b2f65affbd9a870e8edf6ee7a1909b62cedf1fe4ee3",
+      "record_sha256": "cfc4595e58a43711c9820daba0dc7c116d8091c0a12fcd53ed259dea3e16a89d"
+    },
+    {
+      "key": "e4_m000_b2.7_a0.75_fast_transport",
+      "block": "e4_m000",
+      "environment": 4,
+      "rate": "fast",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e4_m000_b2.7_a0.75_fast_transport.npz",
+      "sha256": "cd9df96c4202d05ab411533b7439ba1696f070f5ca2b0cee02221ccfbfa0655e",
+      "record_sha256": "e4a673e5c65056bfb52a4683e05731a0fd161d4ea4647da7d0818b61ec5fdd9e"
+    },
+    {
+      "key": "e4_m000_b2.7_a0.75_fast_evolving",
+      "block": "e4_m000",
+      "environment": 4,
+      "rate": "fast",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e4_m000_b2.7_a0.75_fast_evolving.npz",
+      "sha256": "655001445dd4df90ef44598b9821521dfdbde036b9269ccd7ffcfa1d1a1dbf7c",
+      "record_sha256": "b86499f0eca43c9fa0892de6fafa558356d25a2c98fd2ac4c216fc6dbe165394"
+    },
+    {
+      "key": "e4_m001_b2.7_a0.75_slow_transport",
+      "block": "e4_m001",
+      "environment": 4,
+      "rate": "slow",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e4_m001_b2.7_a0.75_slow_transport.npz",
+      "sha256": "7756036bc150c3d3aeebaec298567a4dc7de8c5f1d2d916b8cf95615ebd02b0a",
+      "record_sha256": "8a9c76f37eed71cdff789c0f085b28f2bcb590411a4a633596c1ba3d3322d078"
+    },
+    {
+      "key": "e4_m001_b2.7_a0.75_slow_evolving",
+      "block": "e4_m001",
+      "environment": 4,
+      "rate": "slow",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e4_m001_b2.7_a0.75_slow_evolving.npz",
+      "sha256": "729f83038826859f83d7bcc4b834992b4208a82e7dd12a5205f1e70263e3f043",
+      "record_sha256": "1bf1450da65d5caef94edb8ad568aae0d6fd5b9dce12197b6ebbb070bbe464ae"
+    },
+    {
+      "key": "e4_m001_b2.7_a0.75_median_transport",
+      "block": "e4_m001",
+      "environment": 4,
+      "rate": "median",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e4_m001_b2.7_a0.75_median_transport.npz",
+      "sha256": "d31fc253320abe8081749ceaee29539545d6713998744e4d4cb2e36e82dc7950",
+      "record_sha256": "5b6606372f451cb90a11f4b073e3726c5c046945e22937edf5a20d9c775847c9"
+    },
+    {
+      "key": "e4_m001_b2.7_a0.75_median_evolving",
+      "block": "e4_m001",
+      "environment": 4,
+      "rate": "median",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e4_m001_b2.7_a0.75_median_evolving.npz",
+      "sha256": "1a3fd7e154c653c0d0a7f14a4e7ffbcc69f5e56978920f551bab30d80845f60e",
+      "record_sha256": "7e8d334fa1f46e4d4c2b74f853512e396588470737617cd64646d099cea44ae1"
+    },
+    {
+      "key": "e4_m001_b2.7_a0.75_fast_transport",
+      "block": "e4_m001",
+      "environment": 4,
+      "rate": "fast",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e4_m001_b2.7_a0.75_fast_transport.npz",
+      "sha256": "13acebd07a802082873bfc4536a347629a9ca96c498084e9c6454ea50c4e61c4",
+      "record_sha256": "edb4292cd8226fdc12c1f2fb49c1cfec6c3ffb157efc5c8b2ec33547fa545575"
+    },
+    {
+      "key": "e4_m001_b2.7_a0.75_fast_evolving",
+      "block": "e4_m001",
+      "environment": 4,
+      "rate": "fast",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e4_m001_b2.7_a0.75_fast_evolving.npz",
+      "sha256": "b23cc64f647e34c379257d1878a8ba9a57f93f850b45939fd0e35dc14086329b",
+      "record_sha256": "17e707d31c36dab3fb4dc753f9376a8959a10f2752948189056b61f79723c3a1"
+    },
+    {
+      "key": "e5_m000_b2.7_a0.75_slow_transport",
+      "block": "e5_m000",
+      "environment": 5,
+      "rate": "slow",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e5_m000_b2.7_a0.75_slow_transport.npz",
+      "sha256": "965e167a1a09da6a6e09d586d861aa1dc22aae38b0de0343a7c3ecdd2e21ce58",
+      "record_sha256": "b2e28344d90160d3123160c2157fd97156b8e16060fbc70c8335ae52b34e8009"
+    },
+    {
+      "key": "e5_m000_b2.7_a0.75_slow_evolving",
+      "block": "e5_m000",
+      "environment": 5,
+      "rate": "slow",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e5_m000_b2.7_a0.75_slow_evolving.npz",
+      "sha256": "f461dfe300b3e1153535555134979aff76fdddc29d426e3fe41866c67c905a01",
+      "record_sha256": "09b374045fe07371ccd78f22f02dcf43dbe86df2571465c831c4e55ce4042aed"
+    },
+    {
+      "key": "e5_m000_b2.7_a0.75_median_transport",
+      "block": "e5_m000",
+      "environment": 5,
+      "rate": "median",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e5_m000_b2.7_a0.75_median_transport.npz",
+      "sha256": "2713af0b48b8ce9126db6e6cc8e3668ffb903a01a5c3a4741c468567d1d8796b",
+      "record_sha256": "cd23586e9d80c154a73c4c542a6a38fa7112bb7fbdb2f9b9ecac093ef6a090f8"
+    },
+    {
+      "key": "e5_m000_b2.7_a0.75_median_evolving",
+      "block": "e5_m000",
+      "environment": 5,
+      "rate": "median",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e5_m000_b2.7_a0.75_median_evolving.npz",
+      "sha256": "9c343303601b36be585b4f44e7630ff3c3c0fca94c65e815c09bf721c0720969",
+      "record_sha256": "ede67efdde7870fc7c7f6e6f0e74986210f9238bc90147accddc3dd426c1f01a"
+    },
+    {
+      "key": "e5_m000_b2.7_a0.75_fast_transport",
+      "block": "e5_m000",
+      "environment": 5,
+      "rate": "fast",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e5_m000_b2.7_a0.75_fast_transport.npz",
+      "sha256": "a7ae45c0571afa631ea94b18935d72fdb7b8f13b2a02786d7fa96c22a082a63c",
+      "record_sha256": "0c56e4c4aa952eb3c9e4f4350ea222482b7bfac752d048491212c28e69ce37c9"
+    },
+    {
+      "key": "e5_m000_b2.7_a0.75_fast_evolving",
+      "block": "e5_m000",
+      "environment": 5,
+      "rate": "fast",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e5_m000_b2.7_a0.75_fast_evolving.npz",
+      "sha256": "8f87e65f031a73fc44eff21bddebab513bec2b6f7e16fc29ad751f062ce1046b",
+      "record_sha256": "5ffaa875f47a6b9900abf5b5e612dbc9421edbf1ad4bc489a5488d3689735f4f"
+    },
+    {
+      "key": "e5_m001_b2.7_a0.75_slow_transport",
+      "block": "e5_m001",
+      "environment": 5,
+      "rate": "slow",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e5_m001_b2.7_a0.75_slow_transport.npz",
+      "sha256": "cc17f9c81b7eb973afa829c498cdae32b30194fbfddb9496ecf5c5b253636a2d",
+      "record_sha256": "80693f5ecef4125cbc4dc8b4608718dd2997cb08281f08b423e2202141caf2eb"
+    },
+    {
+      "key": "e5_m001_b2.7_a0.75_slow_evolving",
+      "block": "e5_m001",
+      "environment": 5,
+      "rate": "slow",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e5_m001_b2.7_a0.75_slow_evolving.npz",
+      "sha256": "c3e4cbe349eea4a055f3e01b761d8282ccc51be70b418ea66874c440c9eb4196",
+      "record_sha256": "36ca88c93b99a359eff99972b1f48b7045650096d7a79a00f745a2fdc7ff0b73"
+    },
+    {
+      "key": "e5_m001_b2.7_a0.75_median_transport",
+      "block": "e5_m001",
+      "environment": 5,
+      "rate": "median",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e5_m001_b2.7_a0.75_median_transport.npz",
+      "sha256": "f526e4e3b54bf1b661e01605fc207873dee39106812bc633f855f3a8419d9295",
+      "record_sha256": "72548a68c200f9350c9996f718e094246a7ef47e0406d2175757a6e235d7d7fe"
+    },
+    {
+      "key": "e5_m001_b2.7_a0.75_median_evolving",
+      "block": "e5_m001",
+      "environment": 5,
+      "rate": "median",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e5_m001_b2.7_a0.75_median_evolving.npz",
+      "sha256": "29201a44fce3261f9e2e7eac04009168dda70e1a898e1a0d3f5d175f91720238",
+      "record_sha256": "a176a4aadc87913c0dc7054d6fac6aba407531d8bba671e4d65d75f3e549749c"
+    },
+    {
+      "key": "e5_m001_b2.7_a0.75_fast_transport",
+      "block": "e5_m001",
+      "environment": 5,
+      "rate": "fast",
+      "condition": "transport",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e5_m001_b2.7_a0.75_fast_transport.npz",
+      "sha256": "f1d6188e822deb1b56f7f5cf21ac935c440ad86e5b83dda6fffbf15f030e130c",
+      "record_sha256": "959488ba8fe1a28835b84d6cc1128d49fedb2e4d5af81cfbf9bd477507ed5125"
+    },
+    {
+      "key": "e5_m001_b2.7_a0.75_fast_evolving",
+      "block": "e5_m001",
+      "environment": 5,
+      "rate": "fast",
+      "condition": "evolving",
+      "path": "/mnt/project/alan/psteps_advect_data/runs/paper/lk_response/e5_evolution_main_v1/pairs/e5_m001_b2.7_a0.75_fast_evolving.npz",
+      "sha256": "5277b6a285714e21aacab456681cb2f33b07782c428b447088a5afa7008d9956",
+      "record_sha256": "26335dd5fe1c02e3e774631d08dbf8da9cea5c129a4474ff14f0dfa59a89c9c5"
+    }
+  ],
+  "independent_blocks": 12,
+  "images": 72,
+  "tracking_runs": 360,
+  "selection": "First two block identifiers in each of six environments; beta=2.7 amplitude=.75; no LK outcome selection",
+  "methods": [
+    "independent",
+    "shared_pair",
+    "fixed_20",
+    "fixed_30",
+    "fixed_40"
+  ],
+  "fixed_lower_dbr": -25.0,
+  "fixed_upper_dbr": [
+    20.0,
+    30.0,
+    40.0
+  ],
+  "native_prepared_input_range": {
+    "minimum_dbr": -21.318537572529983,
+    "maximum_dbr": 25.553278710145086
+  },
+  "fixed_bound_basis": "Input-only audit found native negative tracking texture down to -21.31854 dBR; freeze a lower bound -25 dBR. Upper bounds 20/30/40 correspond to 100/1000/10000 mm/h. Development v1 used an inappropriate -.1 lower bound and is retained only as a texture-clipping diagnostic. No error-based bound optimisation.",
+  "lk_parameters": {
+    "lk_kwargs": {
+      "winsize": [
+        31,
+        31
+      ],
+      "nr_levels": 3,
+      "min_eig_thr": 3e-05
+    },
+    "fd_method": "shitomasi",
+    "fd_kwargs": {
+      "max_corners": 1000,
+      "quality_level": 0.025,
+      "min_distance": 5
+    },
+    "interp_method": "idwinterp2d",
+    "interp_kwargs": {
+      "k": 8,
+      "power": 1.25
+    },
+    "nr_std_outlier": 3.5,
+    "k_outlier": 20,
+    "decl_scale": 8,
+    "size_opening": 3
+  },
+  "interval_seconds": 300.0,
+  "pixel_metres": 1000.0,
+  "nominal_chi30": {
+    "slow": 0.04675479981513171,
+    "median": 0.07624246552839521,
+    "fast": 0.12764078750388377
+  },
+  "tracking_direction": "backward, [after_dbr,before_dbr]; exact frozen original detections per image pair",
+  "image_preparation": "Native 3-pixel opening before encoding; same original masks and per-image-minimum invalid fill for every method; no core edits",
+  "quantisation": "Truncate toward zero, native uint8 cast; fixed mappings clip explicitly before conversion, never wrap",
+  "eligibility": "Native outlier rejection; finite interval and Gaussian8 truth; finite endpoints and >=10km endpoint clearance, matching E5 Gaussian8 support",
+  "populations": [
+    "pre",
+    "accepted",
+    "common_pre",
+    "common_accepted"
+  ],
+  "common_support": "Intersection of eligible pre-filter or accepted locations across all five mappings within each image pair; never intersect different evolution/control pairs",
+  "failure_denominator": "All frozen detected source points; no failed displacement is scored as zero error",
+  "error_thresholds_m_s": [
+    2.0,
+    5.0,
+    10.0
+  ],
+  "lag_edges_km": [
+    5.0,
+    15.0,
+    30.0,
+    60.0,
+    100.0
+  ],
+  "estimator": "Physical total errors to interval truth and residuals to fixed unit-gain Gaussian8; component population variance ddof=0 and separate bias; vector-norm exceedances",
+  "inference": "Equal-block/equal-environment means; stratified paired bootstrap of two blocks within each of six environments, same draws across methods/rates/conditions; exploratory pilot, no multiplicity correction",
+  "limitations": "Not an independent population validation. Moderate-tail screen, not precision rare-tail estimation. E5 uses older motion moments and its native dBR evolution/transport; no new stochastic generation."
+}

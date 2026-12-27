@@ -1,0 +1,938 @@
+[
+  {
+    "key": "e0_m000_b2.7_a0.75_slow_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      14.86993505940032,
+      14.910862036861559
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e0_m000_b2.7_a0.75_slow_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      14.910862036861559,
+      14.910862036861559
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e0_m000_b2.7_a0.75_median_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      14.896297853751054,
+      14.910862036861559
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e0_m000_b2.7_a0.75_median_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      14.910862036861559,
+      14.910862036861559
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e0_m000_b2.7_a0.75_fast_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      14.897648501765543,
+      14.910862036861559
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e0_m000_b2.7_a0.75_fast_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      14.910862036861559,
+      14.910862036861559
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e0_m001_b2.7_a0.75_slow_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      14.84027035327944,
+      14.910862036861559
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e0_m001_b2.7_a0.75_slow_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      14.910862036861559,
+      14.910862036861559
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e0_m001_b2.7_a0.75_median_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      14.776704380955103,
+      14.910862036861559
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e0_m001_b2.7_a0.75_median_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      14.910862036861559,
+      14.910862036861559
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e0_m001_b2.7_a0.75_fast_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      14.902395403703485,
+      14.910862036861559
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e0_m001_b2.7_a0.75_fast_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      14.910862036861559,
+      14.910862036861559
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e1_m000_b2.7_a0.75_slow_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      21.279214287879178,
+      21.29049799210329
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e1_m000_b2.7_a0.75_slow_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      21.29049799210329,
+      21.29049799210329
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e1_m000_b2.7_a0.75_median_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      21.29049799210329,
+      21.29049799210329
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e1_m000_b2.7_a0.75_median_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      21.29049799210329,
+      21.29049799210329
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e1_m000_b2.7_a0.75_fast_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      21.28958261334796,
+      21.29049799210329
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e1_m000_b2.7_a0.75_fast_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      21.29049799210329,
+      21.29049799210329
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e1_m001_b2.7_a0.75_slow_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      21.29049799210329,
+      21.29049799210329
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e1_m001_b2.7_a0.75_slow_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      21.29049799210329,
+      21.29049799210329
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e1_m001_b2.7_a0.75_median_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      21.274939598366743,
+      21.29049799210329
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e1_m001_b2.7_a0.75_median_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      21.29049799210329,
+      21.29049799210329
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e1_m001_b2.7_a0.75_fast_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      21.29049799210329,
+      21.29049799210329
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e1_m001_b2.7_a0.75_fast_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      21.29049799210329,
+      21.29049799210329
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e2_m000_b2.7_a0.75_slow_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      12.569886729823658,
+      12.606723776674801
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e2_m000_b2.7_a0.75_slow_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      12.606723776674801,
+      12.606723776674801
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e2_m000_b2.7_a0.75_median_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      12.411788572105078,
+      12.606723776674801
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e2_m000_b2.7_a0.75_median_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      12.606723776674801,
+      12.606723776674801
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e2_m000_b2.7_a0.75_fast_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      12.426192501597896,
+      12.606723776674801
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e2_m000_b2.7_a0.75_fast_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      12.606723776674801,
+      12.606723776674801
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e2_m001_b2.7_a0.75_slow_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      12.54878136009425,
+      12.606723776674801
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e2_m001_b2.7_a0.75_slow_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      12.606723776674801,
+      12.606723776674801
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e2_m001_b2.7_a0.75_median_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      12.552732561620697,
+      12.606723776674801
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e2_m001_b2.7_a0.75_median_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      12.606723776674801,
+      12.606723776674801
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e2_m001_b2.7_a0.75_fast_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      12.491983837732018,
+      12.606723776674801
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e2_m001_b2.7_a0.75_fast_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      12.606723776674801,
+      12.606723776674801
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e3_m000_b2.7_a0.75_slow_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      25.440397141481263,
+      25.553278710145086
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e3_m000_b2.7_a0.75_slow_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      25.553278710145086,
+      25.553278710145086
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e3_m000_b2.7_a0.75_median_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      25.553278710145086,
+      25.553278710145086
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e3_m000_b2.7_a0.75_median_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      25.553278710145086,
+      25.553278710145086
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e3_m000_b2.7_a0.75_fast_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      25.532859403237474,
+      25.553278710145086
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e3_m000_b2.7_a0.75_fast_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      25.553278710145086,
+      25.553278710145086
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e3_m001_b2.7_a0.75_slow_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      25.532804214956236,
+      25.553278710145086
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e3_m001_b2.7_a0.75_slow_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      25.553278710145086,
+      25.553278710145086
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e3_m001_b2.7_a0.75_median_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      25.553278710145086,
+      25.553278710145086
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e3_m001_b2.7_a0.75_median_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      25.553278710145086,
+      25.553278710145086
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e3_m001_b2.7_a0.75_fast_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      25.439485903868096,
+      25.553278710145086
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e3_m001_b2.7_a0.75_fast_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      25.553278710145086,
+      25.553278710145086
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e4_m000_b2.7_a0.75_slow_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      15.828454860620273,
+      15.828454860620273
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e4_m000_b2.7_a0.75_slow_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      15.828454860620273,
+      15.828454860620273
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e4_m000_b2.7_a0.75_median_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      15.828454860620273,
+      15.828454860620273
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e4_m000_b2.7_a0.75_median_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      15.828454860620273,
+      15.828454860620273
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e4_m000_b2.7_a0.75_fast_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      15.828454860620273,
+      15.828454860620273
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e4_m000_b2.7_a0.75_fast_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      15.828454860620273,
+      15.828454860620273
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e4_m001_b2.7_a0.75_slow_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      15.828454860620273,
+      15.828454860620273
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e4_m001_b2.7_a0.75_slow_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      15.828454860620273,
+      15.828454860620273
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e4_m001_b2.7_a0.75_median_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      15.828454860620273,
+      15.828454860620273
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e4_m001_b2.7_a0.75_median_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      15.828454860620273,
+      15.828454860620273
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e4_m001_b2.7_a0.75_fast_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      15.828454860620273,
+      15.828454860620273
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e4_m001_b2.7_a0.75_fast_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      15.828454860620273,
+      15.828454860620273
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e5_m000_b2.7_a0.75_slow_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      18.174677933067528,
+      18.176231875099667
+    ],
+    "encoded_images_identical": false
+  },
+  {
+    "key": "e5_m000_b2.7_a0.75_slow_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      18.176231875099667,
+      18.176231875099667
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e5_m000_b2.7_a0.75_median_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      18.176231875099667,
+      18.176231875099667
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e5_m000_b2.7_a0.75_median_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      18.176231875099667,
+      18.176231875099667
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e5_m000_b2.7_a0.75_fast_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      18.176231875099667,
+      18.176231875099667
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e5_m000_b2.7_a0.75_fast_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      18.176231875099667,
+      18.176231875099667
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e5_m001_b2.7_a0.75_slow_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      18.176231875099667,
+      18.176231875099667
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e5_m001_b2.7_a0.75_slow_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      18.176231875099667,
+      18.176231875099667
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e5_m001_b2.7_a0.75_median_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      18.176231875099667,
+      18.176231875099667
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e5_m001_b2.7_a0.75_median_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      18.176231875099667,
+      18.176231875099667
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e5_m001_b2.7_a0.75_fast_transport",
+    "condition": "transport",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      18.176231875099667,
+      18.176231875099667
+    ],
+    "encoded_images_identical": true
+  },
+  {
+    "key": "e5_m001_b2.7_a0.75_fast_evolving",
+    "condition": "evolving",
+    "minima": [
+      -0.1,
+      -0.1
+    ],
+    "maxima": [
+      18.176231875099667,
+      18.176231875099667
+    ],
+    "encoded_images_identical": true
+  }
+]

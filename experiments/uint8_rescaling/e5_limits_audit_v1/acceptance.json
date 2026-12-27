@@ -1,0 +1,44 @@
+{
+  "completed_utc": "2026-12-01T00:02:01.704403+00:00",
+  "verified": true,
+  "validation_sample": false,
+  "scope": "Four outcome-selected cases, 128 diagnostic tracking runs; separate input-only representation audit of all 72 pairs",
+  "tests_passed": 8,
+  "verification": {
+    "passed": true,
+    "cases": 4,
+    "diagnostic_runs": 128,
+    "native_reproductions": 8,
+    "all_own_population_errors_verified": true,
+    "source_and_payload_hashes_verified": true,
+    "normal_quantile_upper_limits_verified": true,
+    "no_infinite_input_values": true,
+    "observed_independent_vs_shared_identical_pairs": {
+      "transport": 16,
+      "evolving": 36
+    },
+    "matched_pyramid_comparison": true
+  },
+  "branch": "experiment/uint8-rescaling",
+  "publication": "Local uncommitted analysis; no push",
+  "files": {
+    "all72_observed_range_audit.json": "0630b652316c8205c988a433f87526441cc6175cc8498457dcb8b78761e067ed",
+    "cases.json": "160ac73a5e1a3db5a3c1f61891047f9db91853fbce2591e6faad9be9ed111759",
+    "counterfactuals.json": "370a3e82109258fb98a516acf78460c6aacfc53aeae1995f506c0fb8bce039ef",
+    "diagnostics.npz": "007f3846651ecdc4220b58d451099cd6d3b4f7c12fa10e43b2a88007d8d8cc04",
+    "experiment.json": "ba5a6c568b27fd5011214071314ddc657f48ea550d08becda90f8f2eb2d33b7b",
+    "frozen_source/00_audit_e5_observation_limits.py": "aa3bb8a310452affe2fca2c2d1202985645d486736aa77b55ae55a4f21266269",
+    "frozen_source/01_uint8_tracking.py": "00dca31f4cf841c8df36544c87da25ce6d34d3f3bb53e8ecf1a4f830207bd542",
+    "frozen_source/02_cleansing.py": "5300783ee4fc22e4cebacaed914f64e7c079b82832a0e6a26ef83a30214fca3f",
+    "frozen_source/03__sparse_lk.py": "d53fea8a4bb2fd7bf4c59b35d686d12f9d7efb887344f05b9025fc0638045b2e",
+    "frozen_source/04_transformer.py": "8693d646602538cd75332cd4367170b4387c9844102b011b7090dae033482703",
+    "matched_pyramid_comparison.json": "42505bc3b938d203feea35b2cce1c46634f4428307b9944b138a7121c7cd38cc",
+    "readback.log": "d69c4cbb6247430ff6dfdf8f63d0c3e4c13478d85f757bb58d7efb9500677c9a",
+    "readback_source.py": "7a544c9d0ff1433790257f8f7ba4b501c1c99d2f3b713322137547504a5b092f",
+    "review/docs/e5_observation_limits_audit.md": "28c12c9add0fe3c32a16df2d104fb948329c6895804f2928b2cd6a266a57a77d",
+    "review/scripts/audit_e5_observation_limits.py": "aa3bb8a310452affe2fca2c2d1202985645d486736aa77b55ae55a4f21266269",
+    "review/scripts/report_e5_limits_audit.py": "7a544c9d0ff1433790257f8f7ba4b501c1c99d2f3b713322137547504a5b092f",
+    "review/tests/test_e5_observation_limits.py": "3305214b26676e53dd25bdf8f828ad766892104dcd9bc0eecc690e6b24462369",
+    "verification.json": "bacdeba7fbddecaa0ce7bc4ad4e2be893b0285759986b8d4ae7973e98e6b2591"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "pairs": 72,
+  "mappings": 5,
+  "tracking_runs": 360,
+  "metric_rows": 1440,
+  "archived_baseline_tracks_outliers_and_support_exact": true,
+  "archived_truth_and_gaussian8_references_verified": true,
+  "independent_opencv_reruns": 30,
+  "independent_outlier_reruns": 30,
+  "error_bias_variance_tails_and_common_masks_verified": true,
+  "aggregate_moments_and_contrasts_verified": true,
+  "maximum_lower_clip_fraction": 0.0,
+  "maximum_upper_clip_fraction": 0.00072,
+  "source_parent_and_payload_hashes_verified": true
+}

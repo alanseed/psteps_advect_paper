@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "cases": 4,
+  "diagnostic_runs": 128,
+  "native_reproductions": 8,
+  "all_own_population_errors_verified": true,
+  "source_and_payload_hashes_verified": true,
+  "normal_quantile_upper_limits_verified": true,
+  "no_infinite_input_values": true,
+  "observed_independent_vs_shared_identical_pairs": {
+    "transport": 16,
+    "evolving": 36
+  },
+  "matched_pyramid_comparison": true
+}

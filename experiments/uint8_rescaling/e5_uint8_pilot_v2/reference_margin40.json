@@ -1,0 +1,4682 @@
+[
+  {
+    "block": "e0_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "independent",
+    "n": 108,
+    "vector_mse": 1.1329894117944062,
+    "exceedance_probabilities": [
+      0.018518518518518517,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 108,
+    "vector_mse": 1.0796735630414322,
+    "exceedance_probabilities": [
+      0.018518518518518517,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 108,
+    "vector_mse": 1.073787194484123,
+    "exceedance_probabilities": [
+      0.018518518518518517,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 108,
+    "vector_mse": 1.0685234507860193,
+    "exceedance_probabilities": [
+      0.018518518518518517,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 108,
+    "vector_mse": 1.0763565001364055,
+    "exceedance_probabilities": [
+      0.018518518518518517,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 100,
+    "vector_mse": 4.8639949343193996,
+    "exceedance_probabilities": [
+      0.2,
+      0.05,
+      0.01
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 100,
+    "vector_mse": 2.729670220312063,
+    "exceedance_probabilities": [
+      0.18,
+      0.01,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 100,
+    "vector_mse": 2.6358293577089187,
+    "exceedance_probabilities": [
+      0.17,
+      0.01,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 100,
+    "vector_mse": 2.6097406383355373,
+    "exceedance_probabilities": [
+      0.18,
+      0.01,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 100,
+    "vector_mse": 2.664054169378102,
+    "exceedance_probabilities": [
+      0.18,
+      0.01,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "independent",
+    "n": 97,
+    "vector_mse": 477.67516451330397,
+    "exceedance_probabilities": [
+      0.14432989690721648,
+      0.061855670103092786,
+      0.061855670103092786
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 97,
+    "vector_mse": 1.2134933338299672,
+    "exceedance_probabilities": [
+      0.05154639175257732,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 97,
+    "vector_mse": 1.2139182171308214,
+    "exceedance_probabilities": [
+      0.041237113402061855,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 97,
+    "vector_mse": 1.2468674393541226,
+    "exceedance_probabilities": [
+      0.05154639175257732,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 97,
+    "vector_mse": 1.2372292703703294,
+    "exceedance_probabilities": [
+      0.041237113402061855,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 92,
+    "vector_mse": 6.182004665091786,
+    "exceedance_probabilities": [
+      0.29347826086956524,
+      0.06521739130434782,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 92,
+    "vector_mse": 6.164934816796015,
+    "exceedance_probabilities": [
+      0.29347826086956524,
+      0.06521739130434782,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 92,
+    "vector_mse": 6.23371382607235,
+    "exceedance_probabilities": [
+      0.29347826086956524,
+      0.06521739130434782,
+      0.010869565217391304
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 92,
+    "vector_mse": 6.102550833743828,
+    "exceedance_probabilities": [
+      0.2826086956521739,
+      0.06521739130434782,
+      0.010869565217391304
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 92,
+    "vector_mse": 5.894969877249596,
+    "exceedance_probabilities": [
+      0.2717391304347826,
+      0.06521739130434782,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "independent",
+    "n": 68,
+    "vector_mse": 307.1322288064457,
+    "exceedance_probabilities": [
+      0.14705882352941177,
+      0.07352941176470588,
+      0.07352941176470588
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 68,
+    "vector_mse": 0.9909085579057278,
+    "exceedance_probabilities": [
+      0.014705882352941176,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 68,
+    "vector_mse": 0.9946835512784951,
+    "exceedance_probabilities": [
+      0.014705882352941176,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 68,
+    "vector_mse": 0.9868965526332714,
+    "exceedance_probabilities": [
+      0.014705882352941176,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 68,
+    "vector_mse": 0.9876267649915381,
+    "exceedance_probabilities": [
+      0.014705882352941176,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 61,
+    "vector_mse": 107.17234483346601,
+    "exceedance_probabilities": [
+      0.4098360655737705,
+      0.11475409836065574,
+      0.03278688524590164
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 61,
+    "vector_mse": 16.00470561262891,
+    "exceedance_probabilities": [
+      0.45901639344262296,
+      0.13114754098360656,
+      0.04918032786885246
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 61,
+    "vector_mse": 15.728186139458181,
+    "exceedance_probabilities": [
+      0.4426229508196721,
+      0.13114754098360656,
+      0.04918032786885246
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 61,
+    "vector_mse": 17.073446882643793,
+    "exceedance_probabilities": [
+      0.4426229508196721,
+      0.11475409836065574,
+      0.04918032786885246
+    ]
+  },
+  {
+    "block": "e0_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 61,
+    "vector_mse": 14.458470847116784,
+    "exceedance_probabilities": [
+      0.45901639344262296,
+      0.13114754098360656,
+      0.04918032786885246
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "independent",
+    "n": 124,
+    "vector_mse": 194.58828935112533,
+    "exceedance_probabilities": [
+      0.11290322580645161,
+      0.008064516129032258,
+      0.008064516129032258
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 124,
+    "vector_mse": 2.036873628033168,
+    "exceedance_probabilities": [
+      0.12903225806451613,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 124,
+    "vector_mse": 2.0436593966897685,
+    "exceedance_probabilities": [
+      0.12903225806451613,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 124,
+    "vector_mse": 2.0349979059237624,
+    "exceedance_probabilities": [
+      0.13709677419354838,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 124,
+    "vector_mse": 2.037324393537305,
+    "exceedance_probabilities": [
+      0.12903225806451613,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 119,
+    "vector_mse": 71.8050406634864,
+    "exceedance_probabilities": [
+      0.226890756302521,
+      0.06722689075630252,
+      0.058823529411764705
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 119,
+    "vector_mse": 57.163102668516956,
+    "exceedance_probabilities": [
+      0.226890756302521,
+      0.04201680672268908,
+      0.025210084033613446
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 119,
+    "vector_mse": 65.93461827533817,
+    "exceedance_probabilities": [
+      0.226890756302521,
+      0.05042016806722689,
+      0.025210084033613446
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 119,
+    "vector_mse": 60.653331507134475,
+    "exceedance_probabilities": [
+      0.226890756302521,
+      0.058823529411764705,
+      0.03361344537815126
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 119,
+    "vector_mse": 61.25932895968635,
+    "exceedance_probabilities": [
+      0.226890756302521,
+      0.058823529411764705,
+      0.04201680672268908
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "independent",
+    "n": 106,
+    "vector_mse": 1.7976766050522253,
+    "exceedance_probabilities": [
+      0.10377358490566038,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 106,
+    "vector_mse": 1.6903484171245748,
+    "exceedance_probabilities": [
+      0.07547169811320754,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 106,
+    "vector_mse": 1.6919585186800594,
+    "exceedance_probabilities": [
+      0.07547169811320754,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 106,
+    "vector_mse": 1.6830810544419645,
+    "exceedance_probabilities": [
+      0.07547169811320754,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 106,
+    "vector_mse": 1.689734225650484,
+    "exceedance_probabilities": [
+      0.07547169811320754,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 99,
+    "vector_mse": 96.60788158254304,
+    "exceedance_probabilities": [
+      0.3333333333333333,
+      0.10101010101010101,
+      0.0707070707070707
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 99,
+    "vector_mse": 16.44098333674528,
+    "exceedance_probabilities": [
+      0.26262626262626265,
+      0.0707070707070707,
+      0.020202020202020204
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 99,
+    "vector_mse": 11.672652651033058,
+    "exceedance_probabilities": [
+      0.25252525252525254,
+      0.0707070707070707,
+      0.020202020202020204
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 99,
+    "vector_mse": 22.605717447818925,
+    "exceedance_probabilities": [
+      0.2828282828282828,
+      0.09090909090909091,
+      0.030303030303030304
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 99,
+    "vector_mse": 21.22305256849412,
+    "exceedance_probabilities": [
+      0.2727272727272727,
+      0.08080808080808081,
+      0.050505050505050504
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "independent",
+    "n": 94,
+    "vector_mse": 277.444692157969,
+    "exceedance_probabilities": [
+      0.13829787234042554,
+      0.05319148936170213,
+      0.0425531914893617
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 94,
+    "vector_mse": 1.5075951084845307,
+    "exceedance_probabilities": [
+      0.0851063829787234,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 94,
+    "vector_mse": 1.507927497126427,
+    "exceedance_probabilities": [
+      0.0851063829787234,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 94,
+    "vector_mse": 1.5083216598425833,
+    "exceedance_probabilities": [
+      0.06382978723404255,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 94,
+    "vector_mse": 1.5104316149134274,
+    "exceedance_probabilities": [
+      0.0851063829787234,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 96,
+    "vector_mse": 83.06693938676213,
+    "exceedance_probabilities": [
+      0.4375,
+      0.13541666666666666,
+      0.07291666666666667
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 96,
+    "vector_mse": 24.972672962343704,
+    "exceedance_probabilities": [
+      0.3958333333333333,
+      0.14583333333333334,
+      0.0625
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 96,
+    "vector_mse": 21.782984690053585,
+    "exceedance_probabilities": [
+      0.3958333333333333,
+      0.15625,
+      0.041666666666666664
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 96,
+    "vector_mse": 22.133023732236524,
+    "exceedance_probabilities": [
+      0.3854166666666667,
+      0.15625,
+      0.041666666666666664
+    ]
+  },
+  {
+    "block": "e0_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 96,
+    "vector_mse": 23.483543666684394,
+    "exceedance_probabilities": [
+      0.40625,
+      0.13541666666666666,
+      0.052083333333333336
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "independent",
+    "n": 124,
+    "vector_mse": 37.8577933654913,
+    "exceedance_probabilities": [
+      0.14516129032258066,
+      0.008064516129032258,
+      0.008064516129032258
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 124,
+    "vector_mse": 2.093831071549558,
+    "exceedance_probabilities": [
+      0.14516129032258066,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 124,
+    "vector_mse": 2.0964990530946954,
+    "exceedance_probabilities": [
+      0.14516129032258066,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 124,
+    "vector_mse": 2.0981533875013927,
+    "exceedance_probabilities": [
+      0.14516129032258066,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 124,
+    "vector_mse": 2.093751313666669,
+    "exceedance_probabilities": [
+      0.14516129032258066,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 145,
+    "vector_mse": 18.08405171388413,
+    "exceedance_probabilities": [
+      0.25517241379310346,
+      0.020689655172413793,
+      0.013793103448275862
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 145,
+    "vector_mse": 203.08269725906464,
+    "exceedance_probabilities": [
+      0.27586206896551724,
+      0.05517241379310345,
+      0.04827586206896552
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 145,
+    "vector_mse": 187.80063601684068,
+    "exceedance_probabilities": [
+      0.27586206896551724,
+      0.05517241379310345,
+      0.04827586206896552
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 145,
+    "vector_mse": 220.4740873977271,
+    "exceedance_probabilities": [
+      0.2827586206896552,
+      0.06206896551724138,
+      0.04827586206896552
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 145,
+    "vector_mse": 158.96922130237175,
+    "exceedance_probabilities": [
+      0.2827586206896552,
+      0.041379310344827586,
+      0.034482758620689655
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "independent",
+    "n": 107,
+    "vector_mse": 124.65139885445961,
+    "exceedance_probabilities": [
+      0.21495327102803738,
+      0.009345794392523364,
+      0.009345794392523364
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 107,
+    "vector_mse": 2.1406160852429212,
+    "exceedance_probabilities": [
+      0.17757009345794392,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 107,
+    "vector_mse": 2.139225256982744,
+    "exceedance_probabilities": [
+      0.17757009345794392,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 107,
+    "vector_mse": 2.1357564676267873,
+    "exceedance_probabilities": [
+      0.17757009345794392,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 107,
+    "vector_mse": 2.1385387507143894,
+    "exceedance_probabilities": [
+      0.17757009345794392,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 122,
+    "vector_mse": 186.2275836948822,
+    "exceedance_probabilities": [
+      0.36885245901639346,
+      0.09836065573770492,
+      0.06557377049180328
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 122,
+    "vector_mse": 126.34190905049957,
+    "exceedance_probabilities": [
+      0.36065573770491804,
+      0.07377049180327869,
+      0.040983606557377046
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 122,
+    "vector_mse": 128.54836444923262,
+    "exceedance_probabilities": [
+      0.36885245901639346,
+      0.08196721311475409,
+      0.040983606557377046
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 122,
+    "vector_mse": 124.61255922668113,
+    "exceedance_probabilities": [
+      0.3524590163934426,
+      0.09016393442622951,
+      0.04918032786885246
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 122,
+    "vector_mse": 106.14496752841943,
+    "exceedance_probabilities": [
+      0.36065573770491804,
+      0.09016393442622951,
+      0.04918032786885246
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "independent",
+    "n": 81,
+    "vector_mse": 1172.8317311574901,
+    "exceedance_probabilities": [
+      0.2839506172839506,
+      0.12345679012345678,
+      0.12345679012345678
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 81,
+    "vector_mse": 2.145545683293274,
+    "exceedance_probabilities": [
+      0.09876543209876543,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 81,
+    "vector_mse": 2.201949465576618,
+    "exceedance_probabilities": [
+      0.1111111111111111,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 81,
+    "vector_mse": 2.205648185362919,
+    "exceedance_probabilities": [
+      0.1111111111111111,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 81,
+    "vector_mse": 2.1490243476146813,
+    "exceedance_probabilities": [
+      0.09876543209876543,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 97,
+    "vector_mse": 476.2115909703711,
+    "exceedance_probabilities": [
+      0.41237113402061853,
+      0.15463917525773196,
+      0.09278350515463918
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 97,
+    "vector_mse": 149.0129826270633,
+    "exceedance_probabilities": [
+      0.3711340206185567,
+      0.10309278350515463,
+      0.061855670103092786
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 97,
+    "vector_mse": 139.3461352190916,
+    "exceedance_probabilities": [
+      0.38144329896907214,
+      0.10309278350515463,
+      0.061855670103092786
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 97,
+    "vector_mse": 159.2230831913338,
+    "exceedance_probabilities": [
+      0.4020618556701031,
+      0.12371134020618557,
+      0.061855670103092786
+    ]
+  },
+  {
+    "block": "e1_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 97,
+    "vector_mse": 155.1896563755842,
+    "exceedance_probabilities": [
+      0.36082474226804123,
+      0.1134020618556701,
+      0.061855670103092786
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "independent",
+    "n": 147,
+    "vector_mse": 1.286970934825267,
+    "exceedance_probabilities": [
+      0.04081632653061224,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 147,
+    "vector_mse": 1.2741545134583296,
+    "exceedance_probabilities": [
+      0.061224489795918366,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 147,
+    "vector_mse": 1.2718077392460734,
+    "exceedance_probabilities": [
+      0.05442176870748299,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 147,
+    "vector_mse": 1.2720736039810803,
+    "exceedance_probabilities": [
+      0.05442176870748299,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 147,
+    "vector_mse": 1.2721306778494483,
+    "exceedance_probabilities": [
+      0.05442176870748299,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 125,
+    "vector_mse": 44.59572605130505,
+    "exceedance_probabilities": [
+      0.128,
+      0.008,
+      0.008
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 125,
+    "vector_mse": 1.708158334589663,
+    "exceedance_probabilities": [
+      0.112,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 125,
+    "vector_mse": 1.7132648652288023,
+    "exceedance_probabilities": [
+      0.112,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 125,
+    "vector_mse": 1.7236659438805835,
+    "exceedance_probabilities": [
+      0.104,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 125,
+    "vector_mse": 1.7000786948348012,
+    "exceedance_probabilities": [
+      0.112,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "independent",
+    "n": 111,
+    "vector_mse": 40.14034922111783,
+    "exceedance_probabilities": [
+      0.06306306306306306,
+      0.018018018018018018,
+      0.018018018018018018
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 111,
+    "vector_mse": 1.2559970506883864,
+    "exceedance_probabilities": [
+      0.05405405405405406,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 111,
+    "vector_mse": 1.2540897421671273,
+    "exceedance_probabilities": [
+      0.05405405405405406,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 111,
+    "vector_mse": 1.2550585358038227,
+    "exceedance_probabilities": [
+      0.05405405405405406,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 111,
+    "vector_mse": 1.253907499384902,
+    "exceedance_probabilities": [
+      0.05405405405405406,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 97,
+    "vector_mse": 468.0583845651824,
+    "exceedance_probabilities": [
+      0.17525773195876287,
+      0.061855670103092786,
+      0.05154639175257732
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 97,
+    "vector_mse": 2.0776691559443337,
+    "exceedance_probabilities": [
+      0.10309278350515463,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 97,
+    "vector_mse": 2.1020784884161916,
+    "exceedance_probabilities": [
+      0.09278350515463918,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 97,
+    "vector_mse": 2.197602218191472,
+    "exceedance_probabilities": [
+      0.10309278350515463,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 97,
+    "vector_mse": 2.029317791311561,
+    "exceedance_probabilities": [
+      0.10309278350515463,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "independent",
+    "n": 82,
+    "vector_mse": 36.46649193282499,
+    "exceedance_probabilities": [
+      0.06097560975609756,
+      0.024390243902439025,
+      0.024390243902439025
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 82,
+    "vector_mse": 1.0722363971586897,
+    "exceedance_probabilities": [
+      0.04878048780487805,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 82,
+    "vector_mse": 1.0626440854183539,
+    "exceedance_probabilities": [
+      0.04878048780487805,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 82,
+    "vector_mse": 1.0659085816603333,
+    "exceedance_probabilities": [
+      0.04878048780487805,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 82,
+    "vector_mse": 1.0655920938597092,
+    "exceedance_probabilities": [
+      0.04878048780487805,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 66,
+    "vector_mse": 198.5115435867991,
+    "exceedance_probabilities": [
+      0.2878787878787879,
+      0.09090909090909091,
+      0.07575757575757576
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 66,
+    "vector_mse": 9.934793081689927,
+    "exceedance_probabilities": [
+      0.30303030303030304,
+      0.030303030303030304,
+      0.015151515151515152
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 66,
+    "vector_mse": 9.797969381018884,
+    "exceedance_probabilities": [
+      0.3181818181818182,
+      0.030303030303030304,
+      0.015151515151515152
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 66,
+    "vector_mse": 9.612094538402244,
+    "exceedance_probabilities": [
+      0.3181818181818182,
+      0.030303030303030304,
+      0.015151515151515152
+    ]
+  },
+  {
+    "block": "e1_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 66,
+    "vector_mse": 9.641507853054605,
+    "exceedance_probabilities": [
+      0.3333333333333333,
+      0.030303030303030304,
+      0.015151515151515152
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "independent",
+    "n": 81,
+    "vector_mse": 1.7406462851644036,
+    "exceedance_probabilities": [
+      0.08641975308641975,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 81,
+    "vector_mse": 1.385743709699708,
+    "exceedance_probabilities": [
+      0.07407407407407407,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 81,
+    "vector_mse": 1.38582136329549,
+    "exceedance_probabilities": [
+      0.07407407407407407,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 81,
+    "vector_mse": 1.3911518665249039,
+    "exceedance_probabilities": [
+      0.07407407407407407,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 81,
+    "vector_mse": 1.3887545604935605,
+    "exceedance_probabilities": [
+      0.07407407407407407,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 79,
+    "vector_mse": 2.333414744943761,
+    "exceedance_probabilities": [
+      0.11392405063291139,
+      0.012658227848101266,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 79,
+    "vector_mse": 2.151185780695227,
+    "exceedance_probabilities": [
+      0.11392405063291139,
+      0.012658227848101266,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 79,
+    "vector_mse": 2.2223716723180984,
+    "exceedance_probabilities": [
+      0.11392405063291139,
+      0.012658227848101266,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 79,
+    "vector_mse": 2.2653013278181198,
+    "exceedance_probabilities": [
+      0.12658227848101267,
+      0.012658227848101266,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 79,
+    "vector_mse": 2.1169965030479845,
+    "exceedance_probabilities": [
+      0.10126582278481013,
+      0.012658227848101266,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "independent",
+    "n": 83,
+    "vector_mse": 1.9194734178396617,
+    "exceedance_probabilities": [
+      0.10843373493975904,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 83,
+    "vector_mse": 1.4252581257070154,
+    "exceedance_probabilities": [
+      0.0963855421686747,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 83,
+    "vector_mse": 1.4244679880550977,
+    "exceedance_probabilities": [
+      0.0963855421686747,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 83,
+    "vector_mse": 1.4224782239686566,
+    "exceedance_probabilities": [
+      0.0963855421686747,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 83,
+    "vector_mse": 1.419281016066336,
+    "exceedance_probabilities": [
+      0.0963855421686747,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 76,
+    "vector_mse": 3.6897773097838646,
+    "exceedance_probabilities": [
+      0.15789473684210525,
+      0.013157894736842105,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 76,
+    "vector_mse": 3.443193878351746,
+    "exceedance_probabilities": [
+      0.17105263157894737,
+      0.013157894736842105,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 76,
+    "vector_mse": 3.2472692626746977,
+    "exceedance_probabilities": [
+      0.17105263157894737,
+      0.013157894736842105,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 76,
+    "vector_mse": 3.5522445907623257,
+    "exceedance_probabilities": [
+      0.17105263157894737,
+      0.013157894736842105,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 76,
+    "vector_mse": 3.0511174791340814,
+    "exceedance_probabilities": [
+      0.15789473684210525,
+      0.013157894736842105,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "independent",
+    "n": 60,
+    "vector_mse": 297.21536692831864,
+    "exceedance_probabilities": [
+      0.13333333333333333,
+      0.03333333333333333,
+      0.03333333333333333
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 60,
+    "vector_mse": 1.2073329800749797,
+    "exceedance_probabilities": [
+      0.06666666666666667,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 60,
+    "vector_mse": 1.2071528522550545,
+    "exceedance_probabilities": [
+      0.06666666666666667,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 60,
+    "vector_mse": 1.212332948747514,
+    "exceedance_probabilities": [
+      0.06666666666666667,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 60,
+    "vector_mse": 1.2063238146184647,
+    "exceedance_probabilities": [
+      0.06666666666666667,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 57,
+    "vector_mse": 33.82935044620383,
+    "exceedance_probabilities": [
+      0.43859649122807015,
+      0.15789473684210525,
+      0.10526315789473684
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 57,
+    "vector_mse": 33.94247428551607,
+    "exceedance_probabilities": [
+      0.43859649122807015,
+      0.15789473684210525,
+      0.10526315789473684
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 57,
+    "vector_mse": 33.796077241425216,
+    "exceedance_probabilities": [
+      0.43859649122807015,
+      0.14035087719298245,
+      0.10526315789473684
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 57,
+    "vector_mse": 36.345454154270094,
+    "exceedance_probabilities": [
+      0.45614035087719296,
+      0.17543859649122806,
+      0.12280701754385964
+    ]
+  },
+  {
+    "block": "e2_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 57,
+    "vector_mse": 38.409244069534694,
+    "exceedance_probabilities": [
+      0.43859649122807015,
+      0.17543859649122806,
+      0.12280701754385964
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "independent",
+    "n": 121,
+    "vector_mse": 1.9229925395875684,
+    "exceedance_probabilities": [
+      0.1487603305785124,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 121,
+    "vector_mse": 1.743698611616735,
+    "exceedance_probabilities": [
+      0.11570247933884298,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 121,
+    "vector_mse": 1.7426549898833876,
+    "exceedance_probabilities": [
+      0.11570247933884298,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 121,
+    "vector_mse": 1.7400985857348317,
+    "exceedance_probabilities": [
+      0.11570247933884298,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 121,
+    "vector_mse": 1.745423891899133,
+    "exceedance_probabilities": [
+      0.11570247933884298,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 114,
+    "vector_mse": 4.187520856734098,
+    "exceedance_probabilities": [
+      0.20175438596491227,
+      0.008771929824561403,
+      0.008771929824561403
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 114,
+    "vector_mse": 5.839843801985666,
+    "exceedance_probabilities": [
+      0.23684210526315788,
+      0.008771929824561403,
+      0.008771929824561403
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 114,
+    "vector_mse": 5.794359396080207,
+    "exceedance_probabilities": [
+      0.23684210526315788,
+      0.008771929824561403,
+      0.008771929824561403
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 114,
+    "vector_mse": 6.117144691528665,
+    "exceedance_probabilities": [
+      0.23684210526315788,
+      0.008771929824561403,
+      0.008771929824561403
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 114,
+    "vector_mse": 5.576308973394892,
+    "exceedance_probabilities": [
+      0.22807017543859648,
+      0.008771929824561403,
+      0.008771929824561403
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "independent",
+    "n": 113,
+    "vector_mse": 1.6768480623218462,
+    "exceedance_probabilities": [
+      0.10619469026548672,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 113,
+    "vector_mse": 1.4135261923195905,
+    "exceedance_probabilities": [
+      0.04424778761061947,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 113,
+    "vector_mse": 1.4130012759117296,
+    "exceedance_probabilities": [
+      0.04424778761061947,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 113,
+    "vector_mse": 1.411467428444803,
+    "exceedance_probabilities": [
+      0.05309734513274336,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 113,
+    "vector_mse": 1.4193032453307517,
+    "exceedance_probabilities": [
+      0.07079646017699115,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 88,
+    "vector_mse": 7.745471725887381,
+    "exceedance_probabilities": [
+      0.2159090909090909,
+      0.03409090909090909,
+      0.011363636363636364
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 88,
+    "vector_mse": 9.36141436702909,
+    "exceedance_probabilities": [
+      0.25,
+      0.056818181818181816,
+      0.011363636363636364
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 88,
+    "vector_mse": 9.261749019661316,
+    "exceedance_probabilities": [
+      0.23863636363636365,
+      0.056818181818181816,
+      0.011363636363636364
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 88,
+    "vector_mse": 9.077694307321897,
+    "exceedance_probabilities": [
+      0.2159090909090909,
+      0.045454545454545456,
+      0.011363636363636364
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 88,
+    "vector_mse": 9.06479387671289,
+    "exceedance_probabilities": [
+      0.2159090909090909,
+      0.03409090909090909,
+      0.011363636363636364
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "independent",
+    "n": 94,
+    "vector_mse": 1.5247025222037962,
+    "exceedance_probabilities": [
+      0.05319148936170213,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 94,
+    "vector_mse": 1.3824629985346013,
+    "exceedance_probabilities": [
+      0.05319148936170213,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 94,
+    "vector_mse": 1.3833227300934683,
+    "exceedance_probabilities": [
+      0.05319148936170213,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 94,
+    "vector_mse": 1.381192400662561,
+    "exceedance_probabilities": [
+      0.05319148936170213,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 94,
+    "vector_mse": 1.3822842609545882,
+    "exceedance_probabilities": [
+      0.0425531914893617,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 72,
+    "vector_mse": 54.13212959070617,
+    "exceedance_probabilities": [
+      0.4166666666666667,
+      0.19444444444444445,
+      0.08333333333333333
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 72,
+    "vector_mse": 52.89985782681764,
+    "exceedance_probabilities": [
+      0.4166666666666667,
+      0.19444444444444445,
+      0.08333333333333333
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 72,
+    "vector_mse": 52.24885650468052,
+    "exceedance_probabilities": [
+      0.4027777777777778,
+      0.19444444444444445,
+      0.08333333333333333
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 72,
+    "vector_mse": 55.32700171567894,
+    "exceedance_probabilities": [
+      0.375,
+      0.20833333333333334,
+      0.08333333333333333
+    ]
+  },
+  {
+    "block": "e2_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 72,
+    "vector_mse": 53.558012519837966,
+    "exceedance_probabilities": [
+      0.375,
+      0.18055555555555555,
+      0.08333333333333333
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "independent",
+    "n": 207,
+    "vector_mse": 282.5266650425964,
+    "exceedance_probabilities": [
+      0.1497584541062802,
+      0.057971014492753624,
+      0.057971014492753624
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 207,
+    "vector_mse": 36.58268356352955,
+    "exceedance_probabilities": [
+      0.13043478260869565,
+      0.024154589371980676,
+      0.024154589371980676
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 207,
+    "vector_mse": 35.385289727279236,
+    "exceedance_probabilities": [
+      0.13043478260869565,
+      0.024154589371980676,
+      0.024154589371980676
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 207,
+    "vector_mse": 35.57753992070821,
+    "exceedance_probabilities": [
+      0.13043478260869565,
+      0.024154589371980676,
+      0.024154589371980676
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 207,
+    "vector_mse": 35.193594727297636,
+    "exceedance_probabilities": [
+      0.12560386473429952,
+      0.024154589371980676,
+      0.024154589371980676
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 193,
+    "vector_mse": 85.96178319740318,
+    "exceedance_probabilities": [
+      0.29533678756476683,
+      0.09326424870466321,
+      0.05699481865284974
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 193,
+    "vector_mse": 282.0400572914677,
+    "exceedance_probabilities": [
+      0.3160621761658031,
+      0.12435233160621761,
+      0.08290155440414508
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 193,
+    "vector_mse": 290.55448392588994,
+    "exceedance_probabilities": [
+      0.3160621761658031,
+      0.12435233160621761,
+      0.08290155440414508
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 193,
+    "vector_mse": 276.76724189379877,
+    "exceedance_probabilities": [
+      0.3160621761658031,
+      0.11917098445595854,
+      0.07772020725388601
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 193,
+    "vector_mse": 290.4325925735218,
+    "exceedance_probabilities": [
+      0.32124352331606215,
+      0.12435233160621761,
+      0.08290155440414508
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "independent",
+    "n": 182,
+    "vector_mse": 644.4422852121187,
+    "exceedance_probabilities": [
+      0.17032967032967034,
+      0.09340659340659341,
+      0.09340659340659341
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 182,
+    "vector_mse": 216.53104637501727,
+    "exceedance_probabilities": [
+      0.14285714285714285,
+      0.054945054945054944,
+      0.054945054945054944
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 182,
+    "vector_mse": 207.9567728268823,
+    "exceedance_probabilities": [
+      0.14285714285714285,
+      0.054945054945054944,
+      0.054945054945054944
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 182,
+    "vector_mse": 210.1660073000322,
+    "exceedance_probabilities": [
+      0.13736263736263737,
+      0.054945054945054944,
+      0.054945054945054944
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 182,
+    "vector_mse": 216.7887128067039,
+    "exceedance_probabilities": [
+      0.13736263736263737,
+      0.054945054945054944,
+      0.054945054945054944
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 164,
+    "vector_mse": 868.8915148137615,
+    "exceedance_probabilities": [
+      0.3780487804878049,
+      0.16463414634146342,
+      0.1402439024390244
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 164,
+    "vector_mse": 196.38330399864597,
+    "exceedance_probabilities": [
+      0.34146341463414637,
+      0.1402439024390244,
+      0.0975609756097561
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 164,
+    "vector_mse": 200.76057757617983,
+    "exceedance_probabilities": [
+      0.3475609756097561,
+      0.1402439024390244,
+      0.0975609756097561
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 164,
+    "vector_mse": 227.7390196588348,
+    "exceedance_probabilities": [
+      0.3475609756097561,
+      0.1402439024390244,
+      0.0975609756097561
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 164,
+    "vector_mse": 222.9297687605819,
+    "exceedance_probabilities": [
+      0.35365853658536583,
+      0.1402439024390244,
+      0.0975609756097561
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "independent",
+    "n": 139,
+    "vector_mse": 411.93356155594705,
+    "exceedance_probabilities": [
+      0.20863309352517986,
+      0.07194244604316546,
+      0.07194244604316546
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 139,
+    "vector_mse": 1.8439260169992506,
+    "exceedance_probabilities": [
+      0.1366906474820144,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 139,
+    "vector_mse": 1.8441350502323997,
+    "exceedance_probabilities": [
+      0.1366906474820144,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 139,
+    "vector_mse": 1.8425316471752766,
+    "exceedance_probabilities": [
+      0.1366906474820144,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 139,
+    "vector_mse": 1.841063841981768,
+    "exceedance_probabilities": [
+      0.1366906474820144,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 128,
+    "vector_mse": 87.50977332217998,
+    "exceedance_probabilities": [
+      0.453125,
+      0.1953125,
+      0.109375
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 128,
+    "vector_mse": 124.04685042537164,
+    "exceedance_probabilities": [
+      0.453125,
+      0.1953125,
+      0.109375
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 128,
+    "vector_mse": 126.53946371910655,
+    "exceedance_probabilities": [
+      0.453125,
+      0.1953125,
+      0.1015625
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 128,
+    "vector_mse": 126.17856573046816,
+    "exceedance_probabilities": [
+      0.453125,
+      0.1953125,
+      0.109375
+    ]
+  },
+  {
+    "block": "e3_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 128,
+    "vector_mse": 127.55838616705634,
+    "exceedance_probabilities": [
+      0.453125,
+      0.1953125,
+      0.1015625
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "independent",
+    "n": 179,
+    "vector_mse": 1.3600885004080636,
+    "exceedance_probabilities": [
+      0.05027932960893855,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 179,
+    "vector_mse": 1.1804392444727683,
+    "exceedance_probabilities": [
+      0.03910614525139665,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 179,
+    "vector_mse": 1.1825265920971673,
+    "exceedance_probabilities": [
+      0.03910614525139665,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 179,
+    "vector_mse": 1.180119808297024,
+    "exceedance_probabilities": [
+      0.03910614525139665,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 179,
+    "vector_mse": 1.176077247441707,
+    "exceedance_probabilities": [
+      0.03910614525139665,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 201,
+    "vector_mse": 2.212056485902646,
+    "exceedance_probabilities": [
+      0.12437810945273632,
+      0.004975124378109453,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 201,
+    "vector_mse": 2.2863740235465406,
+    "exceedance_probabilities": [
+      0.12437810945273632,
+      0.004975124378109453,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 201,
+    "vector_mse": 2.260483488239835,
+    "exceedance_probabilities": [
+      0.12437810945273632,
+      0.004975124378109453,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 201,
+    "vector_mse": 2.3057254992232243,
+    "exceedance_probabilities": [
+      0.12437810945273632,
+      0.009950248756218905,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 201,
+    "vector_mse": 2.249205773205705,
+    "exceedance_probabilities": [
+      0.12935323383084577,
+      0.004975124378109453,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "independent",
+    "n": 166,
+    "vector_mse": 165.24499883857024,
+    "exceedance_probabilities": [
+      0.18072289156626506,
+      0.03614457831325301,
+      0.03614457831325301
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 166,
+    "vector_mse": 1.522174805897433,
+    "exceedance_probabilities": [
+      0.0783132530120482,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 166,
+    "vector_mse": 1.5248132064264273,
+    "exceedance_probabilities": [
+      0.0783132530120482,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 166,
+    "vector_mse": 1.5227054256111072,
+    "exceedance_probabilities": [
+      0.0783132530120482,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 166,
+    "vector_mse": 1.523205530731306,
+    "exceedance_probabilities": [
+      0.07228915662650602,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 172,
+    "vector_mse": 76.91510444544565,
+    "exceedance_probabilities": [
+      0.2616279069767442,
+      0.05813953488372093,
+      0.01744186046511628
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 172,
+    "vector_mse": 3.392867478719534,
+    "exceedance_probabilities": [
+      0.20348837209302326,
+      0.023255813953488372,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 172,
+    "vector_mse": 3.3867906368867584,
+    "exceedance_probabilities": [
+      0.20348837209302326,
+      0.023255813953488372,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 172,
+    "vector_mse": 3.3467982775493055,
+    "exceedance_probabilities": [
+      0.20348837209302326,
+      0.01744186046511628,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 172,
+    "vector_mse": 3.501680961273103,
+    "exceedance_probabilities": [
+      0.20348837209302326,
+      0.023255813953488372,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "independent",
+    "n": 132,
+    "vector_mse": 55.829144577162346,
+    "exceedance_probabilities": [
+      0.09090909090909091,
+      0.007575757575757576,
+      0.007575757575757576
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 132,
+    "vector_mse": 1.3823240684883864,
+    "exceedance_probabilities": [
+      0.06060606060606061,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 132,
+    "vector_mse": 1.3817516026180154,
+    "exceedance_probabilities": [
+      0.06060606060606061,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 132,
+    "vector_mse": 1.3809544290293405,
+    "exceedance_probabilities": [
+      0.06060606060606061,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 132,
+    "vector_mse": 1.3831852909658073,
+    "exceedance_probabilities": [
+      0.06060606060606061,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 150,
+    "vector_mse": 17.630324010550478,
+    "exceedance_probabilities": [
+      0.47333333333333333,
+      0.07333333333333333,
+      0.013333333333333334
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 150,
+    "vector_mse": 7.983491869898253,
+    "exceedance_probabilities": [
+      0.4666666666666667,
+      0.07333333333333333,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 150,
+    "vector_mse": 8.217518569564652,
+    "exceedance_probabilities": [
+      0.4866666666666667,
+      0.06666666666666667,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 150,
+    "vector_mse": 8.000295948246572,
+    "exceedance_probabilities": [
+      0.4866666666666667,
+      0.07333333333333333,
+      0.0
+    ]
+  },
+  {
+    "block": "e3_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 150,
+    "vector_mse": 8.055883071882615,
+    "exceedance_probabilities": [
+      0.48,
+      0.07333333333333333,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "independent",
+    "n": 248,
+    "vector_mse": 1.4082087420121188,
+    "exceedance_probabilities": [
+      0.06048387096774194,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 248,
+    "vector_mse": 1.230458443992126,
+    "exceedance_probabilities": [
+      0.04435483870967742,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 248,
+    "vector_mse": 1.2320925427195264,
+    "exceedance_probabilities": [
+      0.04435483870967742,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 248,
+    "vector_mse": 1.2287707884649706,
+    "exceedance_probabilities": [
+      0.04435483870967742,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 248,
+    "vector_mse": 1.232626194729339,
+    "exceedance_probabilities": [
+      0.04032258064516129,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 252,
+    "vector_mse": 11.247924491700266,
+    "exceedance_probabilities": [
+      0.29365079365079366,
+      0.05952380952380952,
+      0.015873015873015872
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 252,
+    "vector_mse": 4.381168387066178,
+    "exceedance_probabilities": [
+      0.21428571428571427,
+      0.015873015873015872,
+      0.003968253968253968
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 252,
+    "vector_mse": 4.35078696911056,
+    "exceedance_probabilities": [
+      0.21825396825396826,
+      0.015873015873015872,
+      0.003968253968253968
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 252,
+    "vector_mse": 4.361905994975272,
+    "exceedance_probabilities": [
+      0.21031746031746032,
+      0.01984126984126984,
+      0.003968253968253968
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 252,
+    "vector_mse": 4.455094135033356,
+    "exceedance_probabilities": [
+      0.21031746031746032,
+      0.015873015873015872,
+      0.007936507936507936
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "independent",
+    "n": 234,
+    "vector_mse": 52.55591589370661,
+    "exceedance_probabilities": [
+      0.2692307692307692,
+      0.01282051282051282,
+      0.01282051282051282
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 234,
+    "vector_mse": 1.2973833418614253,
+    "exceedance_probabilities": [
+      0.05128205128205128,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 234,
+    "vector_mse": 1.2958893377270402,
+    "exceedance_probabilities": [
+      0.05128205128205128,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 234,
+    "vector_mse": 1.2946594678852672,
+    "exceedance_probabilities": [
+      0.05128205128205128,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 234,
+    "vector_mse": 1.2938778064972802,
+    "exceedance_probabilities": [
+      0.05128205128205128,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 244,
+    "vector_mse": 7.021070370629635,
+    "exceedance_probabilities": [
+      0.2827868852459016,
+      0.05327868852459016,
+      0.012295081967213115
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 244,
+    "vector_mse": 5.819234589062084,
+    "exceedance_probabilities": [
+      0.26639344262295084,
+      0.045081967213114756,
+      0.012295081967213115
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 244,
+    "vector_mse": 5.63143471871872,
+    "exceedance_probabilities": [
+      0.27049180327868855,
+      0.036885245901639344,
+      0.012295081967213115
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 244,
+    "vector_mse": 5.8679098550452276,
+    "exceedance_probabilities": [
+      0.27459016393442626,
+      0.040983606557377046,
+      0.012295081967213115
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 244,
+    "vector_mse": 5.957155560282117,
+    "exceedance_probabilities": [
+      0.27459016393442626,
+      0.045081967213114756,
+      0.012295081967213115
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "independent",
+    "n": 181,
+    "vector_mse": 98.51751088422859,
+    "exceedance_probabilities": [
+      0.2154696132596685,
+      0.027624309392265192,
+      0.022099447513812154
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 181,
+    "vector_mse": 1.3034777097783146,
+    "exceedance_probabilities": [
+      0.049723756906077346,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 181,
+    "vector_mse": 1.303962071171531,
+    "exceedance_probabilities": [
+      0.049723756906077346,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 181,
+    "vector_mse": 1.3012584534233742,
+    "exceedance_probabilities": [
+      0.049723756906077346,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 181,
+    "vector_mse": 1.3054306510680953,
+    "exceedance_probabilities": [
+      0.049723756906077346,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 210,
+    "vector_mse": 9.889126329231939,
+    "exceedance_probabilities": [
+      0.48095238095238096,
+      0.09047619047619047,
+      0.004761904761904762
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 210,
+    "vector_mse": 9.828401777076488,
+    "exceedance_probabilities": [
+      0.47619047619047616,
+      0.0761904761904762,
+      0.014285714285714285
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 210,
+    "vector_mse": 9.808390942304149,
+    "exceedance_probabilities": [
+      0.47619047619047616,
+      0.0761904761904762,
+      0.014285714285714285
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 210,
+    "vector_mse": 10.235339711535545,
+    "exceedance_probabilities": [
+      0.47619047619047616,
+      0.09047619047619047,
+      0.01904761904761905
+    ]
+  },
+  {
+    "block": "e4_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 210,
+    "vector_mse": 10.051008156571328,
+    "exceedance_probabilities": [
+      0.4714285714285714,
+      0.09523809523809523,
+      0.01904761904761905
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "independent",
+    "n": 280,
+    "vector_mse": 2.0189823166522283,
+    "exceedance_probabilities": [
+      0.1357142857142857,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 280,
+    "vector_mse": 1.3679251048025496,
+    "exceedance_probabilities": [
+      0.04285714285714286,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 280,
+    "vector_mse": 1.3647862557353947,
+    "exceedance_probabilities": [
+      0.04285714285714286,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 280,
+    "vector_mse": 1.3639514999216156,
+    "exceedance_probabilities": [
+      0.04285714285714286,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 280,
+    "vector_mse": 1.3712076515519878,
+    "exceedance_probabilities": [
+      0.039285714285714285,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 275,
+    "vector_mse": 5.74815628448071,
+    "exceedance_probabilities": [
+      0.2509090909090909,
+      0.02909090909090909,
+      0.01090909090909091
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 275,
+    "vector_mse": 2.102169024795691,
+    "exceedance_probabilities": [
+      0.13818181818181818,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 275,
+    "vector_mse": 2.1215094250500424,
+    "exceedance_probabilities": [
+      0.14545454545454545,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 275,
+    "vector_mse": 2.066901337422692,
+    "exceedance_probabilities": [
+      0.13454545454545455,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 275,
+    "vector_mse": 2.109153276529773,
+    "exceedance_probabilities": [
+      0.14545454545454545,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "independent",
+    "n": 265,
+    "vector_mse": 2.6161358069058447,
+    "exceedance_probabilities": [
+      0.2,
+      0.0037735849056603774,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 265,
+    "vector_mse": 1.3880590418639474,
+    "exceedance_probabilities": [
+      0.05660377358490566,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 265,
+    "vector_mse": 1.3874036908915894,
+    "exceedance_probabilities": [
+      0.05660377358490566,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 265,
+    "vector_mse": 1.3892902475670805,
+    "exceedance_probabilities": [
+      0.05660377358490566,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 265,
+    "vector_mse": 1.3932033467277056,
+    "exceedance_probabilities": [
+      0.05660377358490566,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 241,
+    "vector_mse": 3.9821428201900266,
+    "exceedance_probabilities": [
+      0.27800829875518673,
+      0.016597510373443983,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 241,
+    "vector_mse": 3.8735913121094563,
+    "exceedance_probabilities": [
+      0.2697095435684647,
+      0.02074688796680498,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 241,
+    "vector_mse": 3.8580620744367105,
+    "exceedance_probabilities": [
+      0.26556016597510373,
+      0.02074688796680498,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 241,
+    "vector_mse": 3.8209438370455926,
+    "exceedance_probabilities": [
+      0.2572614107883817,
+      0.016597510373443983,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 241,
+    "vector_mse": 3.77737442134421,
+    "exceedance_probabilities": [
+      0.26141078838174275,
+      0.02074688796680498,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "independent",
+    "n": 199,
+    "vector_mse": 3.3250679154500977,
+    "exceedance_probabilities": [
+      0.22613065326633167,
+      0.010050251256281407,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 199,
+    "vector_mse": 1.5004451716696665,
+    "exceedance_probabilities": [
+      0.05025125628140704,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 199,
+    "vector_mse": 1.4999072066918395,
+    "exceedance_probabilities": [
+      0.05025125628140704,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 199,
+    "vector_mse": 1.498461269539971,
+    "exceedance_probabilities": [
+      0.05025125628140704,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 199,
+    "vector_mse": 1.501639105567293,
+    "exceedance_probabilities": [
+      0.05527638190954774,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 212,
+    "vector_mse": 15.257127570947548,
+    "exceedance_probabilities": [
+      0.4716981132075472,
+      0.10849056603773585,
+      0.018867924528301886
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 212,
+    "vector_mse": 11.01342510745699,
+    "exceedance_probabilities": [
+      0.4669811320754717,
+      0.11320754716981132,
+      0.014150943396226415
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 212,
+    "vector_mse": 11.288162746367117,
+    "exceedance_probabilities": [
+      0.4669811320754717,
+      0.11320754716981132,
+      0.018867924528301886
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 212,
+    "vector_mse": 11.490202084826826,
+    "exceedance_probabilities": [
+      0.46226415094339623,
+      0.12264150943396226,
+      0.018867924528301886
+    ]
+  },
+  {
+    "block": "e4_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 212,
+    "vector_mse": 11.045437767971055,
+    "exceedance_probabilities": [
+      0.4669811320754717,
+      0.1179245283018868,
+      0.014150943396226415
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "independent",
+    "n": 194,
+    "vector_mse": 0.9327786464701582,
+    "exceedance_probabilities": [
+      0.010309278350515464,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 194,
+    "vector_mse": 0.6669129240317474,
+    "exceedance_probabilities": [
+      0.005154639175257732,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 194,
+    "vector_mse": 0.6680749915471166,
+    "exceedance_probabilities": [
+      0.005154639175257732,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 194,
+    "vector_mse": 0.6667243175468757,
+    "exceedance_probabilities": [
+      0.005154639175257732,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 194,
+    "vector_mse": 0.6697324068782519,
+    "exceedance_probabilities": [
+      0.005154639175257732,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 180,
+    "vector_mse": 2.0623294961051966,
+    "exceedance_probabilities": [
+      0.1388888888888889,
+      0.005555555555555556,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 180,
+    "vector_mse": 2.165908906453035,
+    "exceedance_probabilities": [
+      0.16111111111111112,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 180,
+    "vector_mse": 2.1380735111739493,
+    "exceedance_probabilities": [
+      0.15555555555555556,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 180,
+    "vector_mse": 2.124639174647536,
+    "exceedance_probabilities": [
+      0.1388888888888889,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 180,
+    "vector_mse": 2.1395697211698046,
+    "exceedance_probabilities": [
+      0.1388888888888889,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "independent",
+    "n": 165,
+    "vector_mse": 1.4151030690769122,
+    "exceedance_probabilities": [
+      0.07878787878787878,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 165,
+    "vector_mse": 0.8169776114982668,
+    "exceedance_probabilities": [
+      0.006060606060606061,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 165,
+    "vector_mse": 0.8193270392348058,
+    "exceedance_probabilities": [
+      0.006060606060606061,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 165,
+    "vector_mse": 0.8156774084794062,
+    "exceedance_probabilities": [
+      0.006060606060606061,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 165,
+    "vector_mse": 0.8173215719533786,
+    "exceedance_probabilities": [
+      0.006060606060606061,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 146,
+    "vector_mse": 2.8753458615312493,
+    "exceedance_probabilities": [
+      0.19863013698630136,
+      0.00684931506849315,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 146,
+    "vector_mse": 3.5174642602838464,
+    "exceedance_probabilities": [
+      0.2671232876712329,
+      0.0136986301369863,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 146,
+    "vector_mse": 3.5249489422472378,
+    "exceedance_probabilities": [
+      0.2534246575342466,
+      0.0136986301369863,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 146,
+    "vector_mse": 3.551480707686941,
+    "exceedance_probabilities": [
+      0.2671232876712329,
+      0.0136986301369863,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 146,
+    "vector_mse": 3.5513162134015155,
+    "exceedance_probabilities": [
+      0.2465753424657534,
+      0.0136986301369863,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "independent",
+    "n": 149,
+    "vector_mse": 1.5836740556925915,
+    "exceedance_probabilities": [
+      0.08053691275167785,
+      0.006711409395973154,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 149,
+    "vector_mse": 0.7984330525738423,
+    "exceedance_probabilities": [
+      0.020134228187919462,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 149,
+    "vector_mse": 0.8009235593002952,
+    "exceedance_probabilities": [
+      0.020134228187919462,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 149,
+    "vector_mse": 0.7983185017149799,
+    "exceedance_probabilities": [
+      0.020134228187919462,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 149,
+    "vector_mse": 0.7966925107831975,
+    "exceedance_probabilities": [
+      0.020134228187919462,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 138,
+    "vector_mse": 5.48662637918207,
+    "exceedance_probabilities": [
+      0.3115942028985507,
+      0.021739130434782608,
+      0.007246376811594203
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 138,
+    "vector_mse": 10.165740716353458,
+    "exceedance_probabilities": [
+      0.3333333333333333,
+      0.09420289855072464,
+      0.021739130434782608
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 138,
+    "vector_mse": 10.02924145671044,
+    "exceedance_probabilities": [
+      0.34057971014492755,
+      0.09420289855072464,
+      0.021739130434782608
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 138,
+    "vector_mse": 9.999090249750614,
+    "exceedance_probabilities": [
+      0.34057971014492755,
+      0.09420289855072464,
+      0.021739130434782608
+    ]
+  },
+  {
+    "block": "e5_m000",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 138,
+    "vector_mse": 10.146800679032268,
+    "exceedance_probabilities": [
+      0.34782608695652173,
+      0.09420289855072464,
+      0.021739130434782608
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "independent",
+    "n": 206,
+    "vector_mse": 1.3528494223983554,
+    "exceedance_probabilities": [
+      0.07281553398058252,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 206,
+    "vector_mse": 1.2732822635053158,
+    "exceedance_probabilities": [
+      0.05825242718446602,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 206,
+    "vector_mse": 1.2766997019699844,
+    "exceedance_probabilities": [
+      0.05825242718446602,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 206,
+    "vector_mse": 1.2756254579417217,
+    "exceedance_probabilities": [
+      0.05825242718446602,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "slow",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 206,
+    "vector_mse": 1.2740054280321707,
+    "exceedance_probabilities": [
+      0.05825242718446602,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 200,
+    "vector_mse": 15.38382127812454,
+    "exceedance_probabilities": [
+      0.11,
+      0.02,
+      0.005
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 200,
+    "vector_mse": 1.5688894240727007,
+    "exceedance_probabilities": [
+      0.07,
+      0.005,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 200,
+    "vector_mse": 1.5381178565768727,
+    "exceedance_probabilities": [
+      0.07,
+      0.005,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 200,
+    "vector_mse": 1.7298572356259942,
+    "exceedance_probabilities": [
+      0.07,
+      0.01,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "slow",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 200,
+    "vector_mse": 1.647567227141714,
+    "exceedance_probabilities": [
+      0.07,
+      0.005,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "independent",
+    "n": 200,
+    "vector_mse": 42.341535793891545,
+    "exceedance_probabilities": [
+      0.105,
+      0.015,
+      0.015
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 200,
+    "vector_mse": 1.2483376311218752,
+    "exceedance_probabilities": [
+      0.055,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 200,
+    "vector_mse": 1.2475764714748565,
+    "exceedance_probabilities": [
+      0.055,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 200,
+    "vector_mse": 1.249793664730056,
+    "exceedance_probabilities": [
+      0.055,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "median",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 200,
+    "vector_mse": 1.2507602964663906,
+    "exceedance_probabilities": [
+      0.055,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 183,
+    "vector_mse": 5.2632503086075255,
+    "exceedance_probabilities": [
+      0.10382513661202186,
+      0.01092896174863388,
+      0.00546448087431694
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 183,
+    "vector_mse": 3.324010389086049,
+    "exceedance_probabilities": [
+      0.09836065573770492,
+      0.01639344262295082,
+      0.01092896174863388
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 183,
+    "vector_mse": 3.4405505685488977,
+    "exceedance_probabilities": [
+      0.10382513661202186,
+      0.01639344262295082,
+      0.01092896174863388
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 183,
+    "vector_mse": 3.008574589697194,
+    "exceedance_probabilities": [
+      0.09836065573770492,
+      0.01639344262295082,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "median",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 183,
+    "vector_mse": 3.513407750467648,
+    "exceedance_probabilities": [
+      0.09836065573770492,
+      0.02185792349726776,
+      0.01092896174863388
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "independent",
+    "n": 171,
+    "vector_mse": 1.6432155188423587,
+    "exceedance_probabilities": [
+      0.06432748538011696,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "shared_pair",
+    "n": 171,
+    "vector_mse": 1.314627643914489,
+    "exceedance_probabilities": [
+      0.07017543859649122,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_20",
+    "n": 171,
+    "vector_mse": 1.3152805823330043,
+    "exceedance_probabilities": [
+      0.07017543859649122,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_30",
+    "n": 171,
+    "vector_mse": 1.3108827451401668,
+    "exceedance_probabilities": [
+      0.07017543859649122,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "fast",
+    "condition": "transport",
+    "method": "fixed_40",
+    "n": 171,
+    "vector_mse": 1.3155290814795453,
+    "exceedance_probabilities": [
+      0.07602339181286549,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "independent",
+    "n": 154,
+    "vector_mse": 20.380738222464608,
+    "exceedance_probabilities": [
+      0.2922077922077922,
+      0.05194805194805195,
+      0.025974025974025976
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "shared_pair",
+    "n": 154,
+    "vector_mse": 6.167455041287553,
+    "exceedance_probabilities": [
+      0.2662337662337662,
+      0.045454545454545456,
+      0.012987012987012988
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_20",
+    "n": 154,
+    "vector_mse": 6.346224194821599,
+    "exceedance_probabilities": [
+      0.2662337662337662,
+      0.045454545454545456,
+      0.012987012987012988
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_30",
+    "n": 154,
+    "vector_mse": 6.368629007410578,
+    "exceedance_probabilities": [
+      0.2662337662337662,
+      0.03896103896103896,
+      0.012987012987012988
+    ]
+  },
+  {
+    "block": "e5_m001",
+    "rate": "fast",
+    "condition": "evolving",
+    "method": "fixed_40",
+    "n": 154,
+    "vector_mse": 6.0064534687573685,
+    "exceedance_probabilities": [
+      0.2597402597402597,
+      0.03896103896103896,
+      0.012987012987012988
+    ]
+  }
+]

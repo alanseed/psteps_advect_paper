@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-11-30T23:56:53.591788+00:00",
+  "pilot": "/home/alanseed/data/alan/psteps_advect_data/runs/paper/lk_rescaling/e5_uint8_pilot_v2",
+  "pilot_config_sha256": "21c411c5e984a98d6b9d2bb37e61b728537016c30c62021924798606a5d14d1d",
+  "native_tracking_reproductions": 8,
+  "source_hashes": {
+    "/home/alanseed/alan/psteps_advect_rescaling/scripts/audit_e5_observation_limits.py": "aa3bb8a310452affe2fca2c2d1202985645d486736aa77b55ae55a4f21266269",
+    "/home/alanseed/alan/psteps_advect_rescaling/src/psteps_advect/uint8_tracking.py": "00dca31f4cf841c8df36544c87da25ce6d34d3f3bb53e8ecf1a4f830207bd542",
+    "/home/alanseed/miniconda3/envs/bom_cases/lib/python3.12/site-packages/pysteps/utils/cleansing.py": "5300783ee4fc22e4cebacaed914f64e7c079b82832a0e6a26ef83a30214fca3f",
+    "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/advection/_sparse_lk.py": "d53fea8a4bb2fd7bf4c59b35d686d12f9d7efb887344f05b9025fc0638045b2e",
+    "/home/alanseed/wrnz/pysteps_param/src/pysteps_param/transformer.py": "8693d646602538cd75332cd4367170b4387c9844102b011b7090dae033482703"
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pysteps": "1.21.5",
+    "pysteps-param": "2.0.post1.dev10+gb67c30833",
+    "opencv-python": "5.0.0"
+  },
+  "cases": [
+    "e1_m000_b2.7_a0.75_slow_evolving",
+    "e1_m000_b2.7_a0.75_slow_transport",
+    "e3_m000_b2.7_a0.75_slow_evolving",
+    "e3_m000_b2.7_a0.75_slow_transport"
+  ],
+  "conditions": 128,
+  "purpose": "Four-case diagnostic, selected because two evolving cases worsen slow mean error; outcome-selected, not validation",
+  "observation_operator": "Exact DBTransformer(threshold=1).inverse_transform then transform. Preserve NaNs. Internal evolution histories untouched.",
+  "interpretation": "Thresholding only saved scored images is an observation sensitivity, not a regenerated rainfall-constrained E5 experiment. Pyramid-depth counterfactuals are diagnostics, not new validated settings.",
+  "eligibility": "Finite interval truth and 10km endpoints; NO Gaussian8 completeness requirement for newly detected points. Counts/errors are not directly interchangeable with prior Gaussian8 populations.",
+  "payload_sha256": "007f3846651ecdc4220b58d451099cd6d3b4f7c12fa10e43b2a88007d8d8cc04"
+}
